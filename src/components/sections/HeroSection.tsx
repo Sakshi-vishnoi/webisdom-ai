@@ -1,105 +1,189 @@
 "use client";
-import { useState, useEffect } from "react";
-import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles } from "lucide-react";
-import { DemoRequestDialog } from "@/components/forms/DemoRequestDialog";
-import { AuditRequestDialog } from "@/components/forms/AuditRequestDialog";
+
+import React from "react";
 import ParticlesBackground from "@/components/visuals/ParticlesBackground";
 
 const HeroSection = () => {
-  const [currentTagline, setCurrentTagline] = useState(0);
-  const [isDemoDialogOpen, setIsDemoDialogOpen] = useState(false);
-  const [isAuditDialogOpen, setIsAuditDialogOpen] = useState(false);
-  
-  const taglines = [
-    "Where Businesses Meet Their AI Future",
-    "Intelligence that transforms industries",
-    "AI Lab Solutions Custom AI built for every industry",
-    "Smart. Scalable. Future-ready.",
-    "AI solutions built for real business impact"
-  ];
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentTagline((prev) => (prev + 1) % taglines.length);
-    }, 4000);
-
-    return () => clearInterval(interval);
-  }, [taglines.length]);
-
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black">
-      
-      {/* 1. BACKGROUND LAYER: Particles isolated to Hero only */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
+    <section className="relative min-h-[calc(100vh-100px)] overflow-hidden">
+
+      {/* =====================================================
+          PARTICLE BACKGROUND
+      ===================================================== */}
+
+      <div className="pointer-events-none absolute inset-0 z-0">
         <ParticlesBackground />
-        {/* Subtle overlay to ensure text readability */}
+
+        {/* Keep particles subtle */}
         <div className="absolute inset-0 bg-black/20" />
       </div>
-      
-      {/* 2. DECORATIVE LAYER: Glows */}
-      <div className="absolute top-20 right-20 w-72 h-72 bg-accent/10 rounded-full blur-[120px] animate-float z-0" />
-      <div className="absolute bottom-20 left-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px] animate-float z-0" style={{ animationDelay: "2s" }} />
-      
-      {/* 3. CONTENT LAYER */}
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center max-w-4xl mx-auto">
-          {/* Badge */}
-          <div className="inline-flex items-center space-x-2 bg-accent/5 backdrop-blur-md border border-accent/20 rounded-full px-4 py-2 mb-8 animate-fade-in">
-            <Sparkles className="h-4 w-4 text-accent" />
-            <span className="text-sm font-medium text-accent">AI Solutions for Enterprise</span>
+
+      {/* =====================================================
+          BACKGROUND GLOWS
+      ===================================================== */}
+
+      <div
+        className="
+          pointer-events-none
+          absolute
+          right-[5%]
+          top-[15%]
+          z-0
+          h-[500px]
+          w-[500px]
+          rounded-full
+          bg-indigo-500/[0.05]
+          blur-[140px]
+        "
+      />
+
+      <div
+        className="
+          pointer-events-none
+          absolute
+          bottom-[-15%]
+          left-[5%]
+          z-0
+          h-[450px]
+          w-[450px]
+          rounded-full
+          bg-blue-500/[0.04]
+          blur-[140px]
+        "
+      />
+
+      {/* =====================================================
+          HERO CONTENT
+      ===================================================== */}
+
+      <div
+        className="
+          relative
+          z-10
+          flex
+          min-h-[calc(100vh-100px)]
+          items-center
+        "
+      >
+        <div
+          className="
+            w-full
+            px-8
+            pb-20
+            pt-36
+            sm:px-12
+            sm:pt-40
+            md:px-16
+            md:pt-44
+            lg:px-12
+            lg:pt-48
+            xl:px-14
+          "
+        >
+
+          {/* Announcement */}
+          <div
+            className="
+              mb-8
+              inline-flex
+              items-center
+              gap-2
+              rounded-full
+              border
+              border-white/20
+              bg-white/[0.07]
+              px-3
+              py-2
+              backdrop-blur-md
+            "
+          >
+            <span
+              className="
+                rounded-full
+                bg-white
+                px-2
+                py-0.5
+                text-[10px]
+                font-bold
+                uppercase
+                tracking-wide
+                text-black
+              "
+            >
+              New
+            </span>
+
+            <span className="text-xs text-white/75 sm:text-sm">
+              Latest integration just arrived
+            </span>
           </div>
 
-          {/* Main Headline - Flex centered to prevent jumping */}
-          <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold mb-6 leading-tight min-h-[1.2em] lg:min-h-[2.4em] flex items-center justify-center">
-            <span 
-              key={currentTagline}
-              className="block text-gradient animate-fade-in"
-            >
-              {taglines[currentTagline]}
-            </span>
+          {/* Heading */}
+          <h1
+            className="
+              max-w-[850px]
+              text-5xl
+              font-medium
+              leading-[1.02]
+              tracking-[-0.045em]
+              text-white
+              sm:text-6xl
+              md:text-7xl
+              lg:text-[72px]
+              xl:text-[84px]
+            "
+          >
+            Transform Your
+            <br />
+            Workflow with AI
           </h1>
 
-          {/* Subheadline - Changed to absolute white */}
-          <p className="text-xl sm:text-2xl text-white mb-8 max-w-2xl mx-auto animate-slide-in-right font-light">
-            Domain-specific AI products and services across Hospitality, Fintech, and Healthcare
+          {/* Description */}
+          <p
+            className="
+              mt-8
+              max-w-[620px]
+              text-base
+              leading-7
+              text-white/55
+              sm:text-lg
+              sm:leading-8
+            "
+          >
+            Transform your workflow with AI by automating tasks. Our system
+            streamlines processes and helps you move faster.
           </p>
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12 animate-fade-in" style={{ animationDelay: "0.3s" }}>
-            <Button size="lg" className="btn-hero-primary" onClick={() => setIsDemoDialogOpen(true)}>
-              Book a Demo
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
-            <Button size="lg" variant="outline" className="btn-hero-secondary" onClick={() => setIsAuditDialogOpen(true)}>
-              Request an AI Audit
-            </Button>
+          {/* CTA */}
+          <div className="mt-9">
+            <a
+              href="#get-started"
+              className="
+                inline-flex
+                items-center
+                rounded-full
+                border
+                border-white/10
+                bg-black/80
+                px-7
+                py-3.5
+                text-sm
+                font-medium
+                text-white
+                shadow-[0_0_25px_rgba(255,255,255,0.06)]
+                backdrop-blur-md
+                transition-all
+                duration-300
+                hover:bg-white
+                hover:text-black
+              "
+            >
+              Get Started
+            </a>
           </div>
 
-          {/* Domain Pills - Changed text and border to absolute white variations */}
-          <div className="flex flex-wrap justify-center gap-4 mb-16 animate-fade-in" style={{ animationDelay: "0.6s" }}>
-            {["Hospitality", "Fintech", "Healthcare"].map((domain, index) => (
-              <div 
-                key={domain}
-                className="px-6 py-3 bg-white/5 backdrop-blur-md border border-white/30 rounded-full text-sm font-semibold text-white hover:bg-white/20 transition-all duration-300 hover:scale-105 cursor-default shadow-lg"
-                style={{ animationDelay: `${0.8 + index * 0.1}s` }}
-              >
-                {domain}
-              </div>
-            ))}
-          </div>
         </div>
       </div>
-
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce z-10">
-        <div className="w-6 h-10 border-2 border-white/20 rounded-full flex justify-center">
-          <div className="w-1 h-3 bg-white/40 rounded-full mt-2 animate-pulse" />
-        </div>
-      </div>
-
-      <DemoRequestDialog open={isDemoDialogOpen} onOpenChange={setIsDemoDialogOpen} />
-      <AuditRequestDialog open={isAuditDialogOpen} onOpenChange={setIsAuditDialogOpen} />
     </section>
   );
 };
