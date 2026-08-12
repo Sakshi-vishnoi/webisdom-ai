@@ -27,8 +27,7 @@ import ProductDetail from "./pages/ProductDetail";
 
 import Industries from "./pages/Industries";
 import IndustryDetail from "./pages/IndustryDetail";
-
-import Technology from "./pages/technology";
+import Technology from "./pages/Technology";
 import Consulting from "./pages/Consulting";
 
 import AIDigitalTransformation from "./pages/AIDigitalTransformation";
