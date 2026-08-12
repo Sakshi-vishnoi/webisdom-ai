@@ -5,7 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Target, Eye, Users, ChevronRight, TrendingUp, Building2, Heart, ArrowUpRight } from "lucide-react";
+import { Target, Eye, Users, ChevronRight, TrendingUp, Building2, Heart, ArrowUpRight, ShieldCheck, Sparkles } from "lucide-react";
 import ParticlesBackground from "@/components/visuals/ParticlesBackground";
 
 const About = () => {
@@ -802,7 +802,328 @@ const About = () => {
   </div>
 </section>
 
+{/* Intelligent AI Solutions Section */}
+<section className="relative overflow-hidden bg-white py-20 sm:py-24 lg:py-28">
 
+  {/* Background Glow */}
+  <div className="pointer-events-none absolute inset-0">
+
+    <div className="absolute left-[-180px] top-20 h-[400px] w-[400px] rounded-full bg-cyan-100/60 blur-[120px]" />
+
+    <div className="absolute bottom-[-180px] right-[-100px] h-[450px] w-[450px] rounded-full bg-indigo-100/50 blur-[130px]" />
+
+  </div>
+
+
+  <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+
+    <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
+
+
+      {/* LEFT CONTENT */}
+      <motion.div
+        initial={{ opacity: 0, x: -40 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.7 }}
+        className="max-w-xl"
+      >
+
+        {/* Label */}
+        <div className="mb-6 flex items-center gap-3">
+
+          <span className="h-px w-10 bg-cyan-500" />
+
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-600">
+            Intelligent Solutions
+          </span>
+
+        </div>
+
+
+        {/* Heading */}
+        <h2 className="text-4xl font-semibold leading-[1.08] tracking-[-0.05em] text-slate-950 sm:text-5xl lg:text-6xl">
+
+          You focus on your
+          <br />
+
+          <span className="bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 bg-clip-text text-transparent">
+            business,
+          </span>
+
+          <br />
+
+          we make it intelligent.
+
+        </h2>
+
+
+        {/* Description */}
+        <p className="mt-7 max-w-lg text-base leading-8 text-slate-500 sm:text-lg">
+          Turn complex business challenges into intelligent opportunities.
+          Our AI solutions help you automate processes, understand your
+          data, and make smarter decisions with confidence.
+        </p>
+
+
+        {/* CTA */}
+        <motion.button
+          whileHover={{
+            y: -2,
+            scale: 1.02,
+          }}
+          whileTap={{
+            scale: 0.98,
+          }}
+          className="group mt-8 inline-flex items-center gap-3 rounded-xl bg-slate-950 px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-slate-200 transition-all duration-300 hover:bg-cyan-500"
+        >
+
+          Explore AI Solutions
+
+          <ArrowUpRight
+            className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+          />
+
+        </motion.button>
+
+      </motion.div>
+
+
+      {/* RIGHT FEATURES */}
+      <div className="relative">
+
+        {/* Feature 01 */}
+        <motion.div
+          initial={{ opacity: 0, x: 40 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{
+            duration: 0.6,
+            delay: 0.1,
+          }}
+          className="group relative flex items-start gap-5 pb-8"
+        >
+
+          {/* Icon */}
+          <motion.div
+            whileHover={{
+              scale: 1.08,
+              rotate: 4,
+            }}
+            className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-500 transition-all duration-300 group-hover:bg-cyan-500 group-hover:text-white"
+          >
+
+            <Sparkles
+              className="h-6 w-6"
+              strokeWidth={1.8}
+            />
+
+          </motion.div>
+
+
+          <div className="pt-1">
+
+            <h3 className="text-xl font-semibold tracking-[-0.02em] text-slate-900">
+              Intelligent Automation
+            </h3>
+
+            <p className="mt-2 max-w-md text-sm leading-7 text-slate-500">
+              Automate repetitive workflows and free your teams to focus
+              on work that creates real value.
+            </p>
+
+          </div>
+
+        </motion.div>
+
+
+        {/* Feature 02 - Highlighted */}
+        <motion.div
+          initial={{ opacity: 0, x: 40 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{
+            duration: 0.6,
+            delay: 0.25,
+          }}
+          whileHover={{
+            y: -4,
+          }}
+          className="group relative mb-8 rounded-[24px] border border-slate-200 bg-slate-50 p-6 shadow-sm transition-all duration-500 hover:border-cyan-200 hover:shadow-xl hover:shadow-slate-200/60 sm:p-7"
+        >
+
+          <div className="flex items-start gap-5">
+
+            {/* Icon */}
+            <motion.div
+              whileHover={{
+                scale: 1.08,
+                rotate: -4,
+              }}
+              className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-cyan-500 text-white shadow-lg shadow-cyan-100"
+            >
+
+              <ShieldCheck
+                className="h-6 w-6"
+                strokeWidth={1.8}
+              />
+
+            </motion.div>
+
+
+            <div className="pt-1">
+
+              <div className="flex items-center gap-3">
+
+                <h3 className="text-xl font-semibold tracking-[-0.02em] text-slate-900">
+                  Secure by Design
+                </h3>
+
+                <span className="rounded-full bg-cyan-50 px-2.5 py-1 text-[9px] font-bold uppercase tracking-wider text-cyan-600">
+                  Trusted
+                </span>
+
+              </div>
+
+
+              <p className="mt-2 max-w-md text-sm leading-7 text-slate-500">
+                Build intelligent systems with security, reliability,
+                and responsible AI at the core of every solution.
+              </p>
+
+            </div>
+
+          </div>
+
+        </motion.div>
+
+
+        {/* Feature 03 */}
+        <motion.div
+          initial={{ opacity: 0, x: 40 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{
+            duration: 0.6,
+            delay: 0.4,
+          }}
+          className="group relative flex items-start gap-5"
+        >
+
+          {/* Icon */}
+          <motion.div
+            whileHover={{
+              scale: 1.08,
+              rotate: -4,
+            }}
+            className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-500 transition-all duration-300 group-hover:bg-indigo-500 group-hover:text-white"
+          >
+
+            <TrendingUp
+              className="h-6 w-6"
+              strokeWidth={1.8}
+            />
+
+          </motion.div>
+
+
+          <div className="pt-1">
+
+            <h3 className="text-xl font-semibold tracking-[-0.02em] text-slate-900">
+              Decisions Powered by Data
+            </h3>
+
+            <p className="mt-2 max-w-md text-sm leading-7 text-slate-500">
+              Transform your data into actionable intelligence that
+              helps your business respond faster and grow smarter.
+            </p>
+
+          </div>
+
+        </motion.div>
+
+
+        {/* Decorative Connection */}
+        <motion.div
+          initial={{ height: 0 }}
+          whileInView={{ height: "72%" }}
+          viewport={{ once: true }}
+          transition={{
+            duration: 1.2,
+            delay: 0.3,
+          }}
+          className="absolute left-[27px] top-[62px] -z-10 hidden w-px bg-gradient-to-b from-cyan-200 via-cyan-100 to-transparent sm:block"
+        />
+
+      </div>
+
+    </div>
+
+
+    {/* Bottom Stats */}
+    <motion.div
+      initial={{ opacity: 0, y: 25 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{
+        duration: 0.6,
+        delay: 0.3,
+      }}
+      className="mt-16 border-t border-slate-200 pt-8"
+    >
+
+      <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
+
+        <div>
+          <p className="text-2xl font-bold tracking-tight text-slate-950">
+            AI
+          </p>
+
+          <p className="mt-1 text-xs uppercase tracking-wider text-slate-400">
+            Powered
+          </p>
+        </div>
+
+
+        <div>
+          <p className="text-2xl font-bold tracking-tight text-slate-950">
+            Data
+          </p>
+
+          <p className="mt-1 text-xs uppercase tracking-wider text-slate-400">
+            Driven
+          </p>
+        </div>
+
+
+        <div>
+          <p className="text-2xl font-bold tracking-tight text-slate-950">
+            Smart
+          </p>
+
+          <p className="mt-1 text-xs uppercase tracking-wider text-slate-400">
+            Automation
+          </p>
+        </div>
+
+
+        <div>
+          <p className="text-2xl font-bold tracking-tight text-slate-950">
+            Secure
+          </p>
+
+          <p className="mt-1 text-xs uppercase tracking-wider text-slate-400">
+            By Design
+          </p>
+        </div>
+
+      </div>
+
+    </motion.div>
+
+  </div>
+
+</section>
 {/* Industries We Transform */}
 <section className="relative overflow-hidden bg-white py-20 sm:py-24">
 

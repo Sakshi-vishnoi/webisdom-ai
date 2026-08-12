@@ -7,6 +7,7 @@ import Footer from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+
 import {
   Search,
   MapPin,
@@ -21,7 +22,17 @@ import {
   ArrowLeft,
   Clock,
   Share2,
-  Zap
+  Zap,
+  Link,
+  ArrowUpRight,
+  Code2,
+  BarChart3,
+  Cloud,
+  Workflow,
+  Lightbulb,
+  BrainCircuit,
+  Target,
+  Users
 } from "lucide-react";
 import { AuditRequestDialog } from "@/components/forms/AuditRequestDialog";
 import { DemoRequestDialog } from "@/components/forms/DemoRequestDialog";
@@ -30,7 +41,7 @@ import ParticlesBackground from "@/components/visuals/ParticlesBackground";
 const Services = () => {
   const [isAuditDialogOpen, setIsAuditDialogOpen] = useState(false);
   const [isDemoDialogOpen, setIsDemoDialogOpen] = useState(false);
-  const [selectedBlog, setSelectedBlog] = useState(null); 
+  const [selectedBlog, setSelectedBlog] = useState(null);
   const [searchParams] = useSearchParams();
   const section = searchParams.get("section");
 
@@ -108,21 +119,21 @@ const Services = () => {
         <p class="text-[17px] text-slate-600 mb-6 leading-relaxed">
           We moved beyond simple chatbots by building a <strong>Retrieval-Augmented Generation (RAG)</strong> pipeline. This ensures the AI doesn't "hallucinate" (make things up). Instead, it acts as a librarian, searching through a verified collection of property documents before speaking.
         </p>
-        
+
         <div class="bg-slate-900 text-slate-300 p-6 rounded-2xl font-mono text-sm mb-8 shadow-inner">
           <span class="text-slate-500">// Step 1: Query Embedding generation</span><br/>
           const queryVector = await embeddings.embedQuery(guestInput);<br/><br/>
-          
+
           <span class="text-slate-500">// Step 2: Semantic search in Pinecone Vector DB</span><br/>
           const contextBlocks = await vectorStore.similaritySearch(queryVector, 3);<br/><br/>
-          
+
           <span class="text-slate-500">// Step 3: Prompt Engineering with Context Injection</span><br/>
           const finalPrompt = \`Use this context: \${contextBlocks} to answer: \${guestInput}\`;<br/>
           const response = await llm.call(finalPrompt);
         </div>
       </section>
 
-      
+
 
       <section id="rag-deep-dive" class="mb-12">
         <h2 class="text-xl font-black text-slate-900 mb-4 uppercase">4. RAG vs. Fine-Tuning: Why We Chose RAG</h2>
@@ -153,15 +164,15 @@ const Services = () => {
         <p class="text-slate-600 mb-4 italic">Quantifying the success of the implementation:</p>
         <ul class="list-none text-slate-600 space-y-4">
           <li class="flex items-start gap-2">
-            <span class="text-red-700 font-bold">90%</span> 
+            <span class="text-red-700 font-bold">90%</span>
             <span>Reduction in front-desk call volume during peak hours.</span>
           </li>
           <li class="flex items-start gap-2">
-            <span class="text-red-700 font-bold">15+</span> 
+            <span class="text-red-700 font-bold">15+</span>
             <span>Languages supported natively, including Marathi, Hindi, and Spanish.</span>
           </li>
           <li class="flex items-start gap-2">
-            <span class="text-red-700 font-bold">24/7</span> 
+            <span class="text-red-700 font-bold">24/7</span>
             <span>Availability with zero downtime during the 6-month pilot phase.</span>
           </li>
         </ul>
@@ -216,7 +227,7 @@ const Services = () => {
         </ul>
       </section>
 
-      
+
 
       <section id="architecture" class="mb-12">
         <h2 class="text-xl font-black text-slate-900 mb-4 uppercase">3. The Technical Architecture</h2>
@@ -235,7 +246,7 @@ const Services = () => {
       <section id="integration" class="mb-12">
         <h2 class="text-xl font-black text-slate-900 mb-4 uppercase">4. The Google Sheets Database Solution</h2>
         <p class="text-[17px] text-slate-600 mb-6 leading-relaxed">
-          One of the core innovations for this project was the "Zero-Budget Database." Instead of charging the client for expensive SQL servers, we utilized <strong>Google Sheets as a real-time relational database</strong>. 
+          One of the core innovations for this project was the "Zero-Budget Database." Instead of charging the client for expensive SQL servers, we utilized <strong>Google Sheets as a real-time relational database</strong>.
         </p>
         <p class="text-[17px] text-slate-600 mb-6 leading-relaxed">
           Using <strong>Google Apps Script Webhooks</strong>, the AI instantly pushes every order into a central spreadsheet. This sheet is mounted on a tablet in the kitchen, serving as a live Order Management System (OMS) that the chefs can update in real-time.
@@ -315,7 +326,7 @@ const Services = () => {
         </ul>
       </section>
 
-      
+
 
       <section id="lead-gen" class="mb-12">
         <h2 class="text-xl font-black text-slate-900 mb-4 uppercase">4. Conversational Lead Capture</h2>
@@ -388,132 +399,1350 @@ const Services = () => {
     <div className="min-h-screen bg-[#f8fafc] text-slate-800 selection:bg-blue-200 relative overflow-x-hidden">
       <Header />
       <main className="relative">
-        
+
         {/* HERO SECTION */}
-        <section className="relative pt-48 pb-40 text-center overflow-hidden min-h-[70vh] flex items-center bg-[#020617]">
-          <div className="absolute inset-0 z-0">
-             <motion.div initial={{ scale: 1.1, opacity: 0 }} animate={{ scale: 1, opacity: 0.7 }} transition={{ duration: 1.5 }} className="absolute inset-0 bg-center bg-cover" style={{ backgroundImage: `url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=2000&auto=format&fit=crop')`, filter: 'brightness(0.8) contrast(1.2)' }} />
-             <div className="absolute inset-0 pointer-events-none opacity-50"><ParticlesBackground /></div>
-             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#f8fafc] pointer-events-none" />
+<section className="relative min-h-[760px] overflow-hidden bg-[#020617]">
+
+  {/* Particle Background */}
+  <div className="absolute inset-0">
+    <ParticlesBackground />
+
+    {/* Dark Overlay */}
+    <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_45%,rgba(79,70,229,0.18),transparent_35%)]" />
+
+    <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_80%,rgba(6,182,212,0.10),transparent_30%)]" />
+
+    {/* Bottom Fade */}
+    <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#f8fafc] to-transparent" />
+  </div>
+
+
+  {/* Main Content */}
+  <div className="relative z-10 mx-auto flex min-h-[760px] max-w-7xl items-center px-5 py-32 sm:px-8 lg:px-12">
+
+    <div className="grid w-full grid-cols-1 items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+
+
+      {/* LEFT CONTENT */}
+      <motion.div
+        initial={{ opacity: 0, x: -40 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 0.8 }}
+        className="max-w-2xl"
+      >
+
+        {/* Label */}
+        <motion.div
+          initial={{ opacity: 0, y: 15 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.15 }}
+          className="mb-7"
+        >
+          <Badge
+            variant="outline"
+            className="border-indigo-400/30 bg-indigo-500/10 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-indigo-300 backdrop-blur-xl"
+          >
+            Webisdom AI Solutions
+          </Badge>
+        </motion.div>
+
+
+        {/* Heading */}
+        <motion.h1
+          initial={{ opacity: 0, y: 25 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="text-5xl font-semibold leading-[1.02] tracking-[-0.055em] text-white sm:text-6xl lg:text-7xl"
+        >
+          Building the future with
+
+          <span className="mt-2 block bg-gradient-to-r from-indigo-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent">
+            Intelligent AI.
+          </span>
+        </motion.h1>
+
+
+        {/* Description */}
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.35 }}
+          className="mt-7 max-w-xl text-base leading-8 text-slate-400 sm:text-lg"
+        >
+          Pioneering AI-driven business transformation with
+          domain-specific solutions designed to solve real-world
+          challenges and create measurable impact.
+        </motion.p>
+
+
+        {/* CTA */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.45 }}
+          className="mt-9 flex flex-wrap items-center gap-4"
+        >
+
+          <button className="group inline-flex items-center gap-3 rounded-xl bg-white px-6 py-3.5 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-1 hover:bg-indigo-500 hover:text-white hover:shadow-xl hover:shadow-indigo-500/20">
+            Explore Our Solutions
+
+            <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+          </button>
+
+
+          <button className="rounded-xl border border-white/10 bg-white/[0.04] px-6 py-3.5 text-sm font-medium text-slate-300 backdrop-blur-md transition-all duration-300 hover:border-white/20 hover:bg-white/[0.08] hover:text-white">
+            Discover Our Story
+          </button>
+
+        </motion.div>
+
+
+        {/* Small Stats */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.6 }}
+          className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-5 border-t border-white/10 pt-7"
+        >
+
+          <div>
+            <p className="text-xl font-semibold text-white">
+              AI
+            </p>
+
+            <p className="mt-1 text-[10px] uppercase tracking-[0.16em] text-slate-500">
+              Powered
+            </p>
           </div>
 
-          <div className="container mx-auto px-4 max-w-4xl relative z-10">
-            <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-              <Badge variant="outline" className="mb-6 border-blue-400/30 text-blue-400 uppercase tracking-widest py-1.5 px-6 bg-blue-500/10 backdrop-blur-md">
-                <span className="flex items-center font-medium"><Sparkles className="w-4 h-4 mr-2" /> Expertise & Innovation</span>
-              </Badge>
-              <h1 className="text-6xl md:text-8xl font-bold mb-8 tracking-tighter text-white">Enterprise <span className="text-blue-500">AI Solutions</span></h1>
-              <p className="text-xl text-blue-100/60 max-w-2xl mx-auto leading-relaxed">Empowering global businesses with high-fidelity auditing and strategic neural automation.</p>
-              
-              <div className="flex flex-wrap justify-center gap-6 mt-12">
-                <Button size="lg" className="h-14 px-10 text-md rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-2xl transition-all" onClick={() => scrollToSection('ai-solutions')}>
-                  Explore Solutions <ChevronRight className="ml-2 w-5 h-5" />
-                </Button>
-                <Button size="lg" variant="outline" className="h-14 px-10 text-md rounded-full border-white/40 text-white bg-white/5 hover:bg-white/10 backdrop-blur-md transition-all" onClick={() => scrollToSection('case-studies')}>
-                  View Case Studies
-                </Button>
+
+          <div className="h-8 w-px bg-white/10" />
+
+
+          <div>
+            <p className="text-xl font-semibold text-white">
+              03
+            </p>
+
+            <p className="mt-1 text-[10px] uppercase tracking-[0.16em] text-slate-500">
+              Core Industries
+            </p>
+          </div>
+
+
+          <div className="h-8 w-px bg-white/10" />
+
+
+          <div>
+            <p className="text-xl font-semibold text-white">
+              Impact
+            </p>
+
+            <p className="mt-1 text-[10px] uppercase tracking-[0.16em] text-slate-500">
+              Driven
+            </p>
+          </div>
+
+        </motion.div>
+
+      </motion.div>
+
+
+      {/* RIGHT AI VISUAL */}
+      <motion.div
+        initial={{ opacity: 0, scale: 0.85, x: 40 }}
+        animate={{ opacity: 1, scale: 1, x: 0 }}
+        transition={{ duration: 1, delay: 0.2 }}
+        className="relative flex min-h-[500px] items-center justify-center"
+      >
+
+        {/* Glow */}
+        <div className="absolute h-[360px] w-[360px] rounded-full bg-indigo-600/20 blur-[100px]" />
+
+        <div className="relative flex h-[430px] w-[430px] items-center justify-center">
+
+
+          {/* Outer Ring */}
+          <motion.div
+            animate={{ rotate: 360 }}
+            transition={{
+              duration: 28,
+              repeat: Infinity,
+              ease: "linear",
+            }}
+            className="absolute h-[390px] w-[390px] rounded-full border border-indigo-400/10"
+          >
+            <span className="absolute left-1/2 top-0 h-2 w-2 -translate-x-1/2 rounded-full bg-indigo-400 shadow-[0_0_18px_rgba(129,140,248,0.9)]" />
+
+            <span className="absolute bottom-[18%] right-0 h-1.5 w-1.5 rounded-full bg-cyan-400 shadow-[0_0_15px_rgba(34,211,238,0.8)]" />
+          </motion.div>
+
+
+          {/* Middle Ring */}
+          <motion.div
+            animate={{ rotate: -360 }}
+            transition={{
+              duration: 20,
+              repeat: Infinity,
+              ease: "linear",
+            }}
+            className="absolute h-[290px] w-[290px] rounded-full border border-cyan-400/10"
+          >
+            <span className="absolute bottom-0 left-1/2 h-2 w-2 -translate-x-1/2 rounded-full bg-cyan-400 shadow-[0_0_18px_rgba(34,211,238,0.8)]" />
+          </motion.div>
+
+
+          {/* Inner Ring */}
+          <motion.div
+            animate={{
+              scale: [1, 1.04, 1],
+            }}
+            transition={{
+              duration: 4,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="absolute h-[190px] w-[190px] rounded-full border border-indigo-400/10 bg-indigo-500/[0.03]"
+          />
+
+
+          {/* AI Core */}
+          <motion.div
+            animate={{
+              scale: [1, 1.05, 1],
+              boxShadow: [
+                "0 0 40px rgba(79,70,229,0.15)",
+                "0 0 90px rgba(79,70,229,0.3)",
+                "0 0 40px rgba(79,70,229,0.15)",
+              ],
+            }}
+            transition={{
+              duration: 3.5,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="relative z-10 flex h-32 w-32 items-center justify-center rounded-[36px] border border-white/10 bg-white/[0.07] backdrop-blur-2xl"
+          >
+
+            <div className="absolute inset-3 rounded-[28px] border border-white/5" />
+
+            <div className="text-center">
+
+              <span className="block text-5xl font-black tracking-[-0.08em] text-white">
+                AI
+              </span>
+
+              <span className="mt-1 block text-[8px] font-semibold uppercase tracking-[0.3em] text-indigo-300">
+                Intelligence
+              </span>
+
+            </div>
+
+          </motion.div>
+
+
+          {/* Floating Card - Top */}
+          <motion.div
+            animate={{ y: [0, -8, 0] }}
+            transition={{
+              duration: 3.5,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="absolute right-0 top-10 rounded-2xl border border-white/10 bg-white/[0.06] px-5 py-4 shadow-2xl backdrop-blur-xl"
+          >
+
+            <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-slate-500">
+              Intelligence
+            </p>
+
+            <p className="mt-1 text-sm font-semibold text-white">
+              Adaptive AI
+            </p>
+
+          </motion.div>
+
+
+          {/* Floating Card - Left */}
+          <motion.div
+            animate={{ y: [0, 7, 0] }}
+            transition={{
+              duration: 4,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="absolute left-0 top-[40%] rounded-2xl border border-white/10 bg-white/[0.06] px-5 py-4 shadow-2xl backdrop-blur-xl"
+          >
+
+            <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-slate-500">
+              Solutions
+            </p>
+
+            <p className="mt-1 text-sm font-semibold text-white">
+              Industry AI
+            </p>
+
+          </motion.div>
+
+
+          {/* Floating Card - Bottom */}
+          <motion.div
+            animate={{ y: [0, -7, 0] }}
+            transition={{
+              duration: 3.8,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="absolute bottom-8 right-10 rounded-2xl border border-white/10 bg-white/[0.06] px-5 py-4 shadow-2xl backdrop-blur-xl"
+          >
+
+            <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-slate-500">
+              Impact
+            </p>
+
+            <p className="mt-1 text-sm font-semibold text-white">
+              Measurable
+            </p>
+
+          </motion.div>
+
+        </div>
+
+      </motion.div>
+
+    </div>
+
+  </div>
+
+</section>
+
+   {/* AI SOLUTIONS SECTION */}
+<section
+  id="ai-solutions"
+  className="relative overflow-hidden bg-white py-20 sm:py-24 lg:py-28"
+>
+  {/* Background decoration */}
+  <div className="pointer-events-none absolute inset-0 overflow-hidden">
+    <div className="absolute -left-40 -top-40 h-[420px] w-[420px] rounded-full bg-indigo-50 blur-3xl" />
+
+    <div className="absolute -bottom-40 -right-40 h-[420px] w-[420px] rounded-full bg-cyan-50 blur-3xl" />
+  </div>
+
+  <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+
+    {/* SECTION HEADER */}
+    <motion.div
+      initial={{ opacity: 0, y: 25 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.7 }}
+      className="mb-14"
+    >
+      <div className="mb-5 flex items-center gap-3">
+        <span className="h-px w-10 bg-cyan-500" />
+
+        <span className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-600">
+          AI Capabilities
+        </span>
+      </div>
+
+      <div className="grid gap-8 lg:grid-cols-2 lg:items-end">
+
+        <div>
+          <h2 className="text-4xl font-semibold leading-[1.05] tracking-[-0.05em] text-slate-950 sm:text-5xl lg:text-6xl">
+            Intelligence built
+            <br />
+
+            <span className="bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-500 bg-clip-text text-transparent">
+              around your business.
+            </span>
+          </h2>
+        </div>
+
+        <p className="max-w-xl text-base leading-7 text-slate-500 lg:ml-auto">
+          Explore our AI capabilities designed to help organizations
+          automate, understand, build, and scale with intelligent
+          technology.
+        </p>
+
+      </div>
+    </motion.div>
+
+
+    {/* MAIN SERVICES CONTAINER */}
+    <div className="grid overflow-hidden rounded-[32px] border border-slate-200 bg-white shadow-[0_20px_70px_rgba(15,23,42,0.07)] lg:grid-cols-[0.9fr_1.1fr]">
+
+
+      {/* FEATURED SERVICE */}
+      <motion.div
+        initial={{ opacity: 0, x: -30 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.7 }}
+        className="relative overflow-hidden border-b border-slate-200 bg-slate-50 p-8 sm:p-10 lg:border-b-0 lg:border-r lg:p-12"
+      >
+
+        {/* Decorative circles */}
+        <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-indigo-100 blur-3xl" />
+
+        <div className="absolute -bottom-32 -left-20 h-64 w-64 rounded-full bg-cyan-100 blur-3xl" />
+
+
+        <div className="relative z-10 flex h-full flex-col">
+
+          {/* Icon + Number */}
+          <div className="mb-10 flex items-center justify-between">
+
+            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-950 text-white shadow-xl shadow-slate-200">
+              <Target className="h-8 w-8" />
+            </div>
+
+            <span className="text-xs font-bold tracking-[0.2em] text-slate-300">
+              01 / 07
+            </span>
+
+          </div>
+
+
+          {/* Content */}
+          <div className="flex-1">
+
+            <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-indigo-600">
+              Core Capability
+            </p>
+
+            <h3 className="text-3xl font-semibold leading-tight tracking-[-0.04em] text-slate-950 sm:text-4xl">
+              Artificial Intelligence
+            </h3>
+
+            <p className="mt-5 max-w-lg text-sm leading-7 text-slate-500 sm:text-base">
+              Build intelligent systems that understand data,
+              automate decisions, and create new possibilities
+              for your business.
+            </p>
+
+
+            {/* Tags */}
+            <div className="mt-7 flex flex-wrap gap-2">
+
+              <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500">
+                Generative AI
+              </span>
+
+              <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500">
+                Machine Learning
+              </span>
+
+              <span className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500">
+                AI Applications
+              </span>
+
+            </div>
+
+          </div>
+
+
+          {/* BUTTON */}
+          <div className="mt-10">
+
+            <a
+              href="/artificial-intelligence/"
+              className="group inline-flex items-center gap-3 rounded-xl bg-slate-950 px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-indigo-600 hover:shadow-xl hover:shadow-indigo-100"
+            >
+              Explore Artificial Intelligence
+
+              <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </a>
+
+          </div>
+
+        </div>
+
+      </motion.div>
+
+
+      {/* OTHER SERVICES */}
+      <div className="divide-y divide-slate-200">
+
+        {[
+          {
+            number: "02",
+            title: "Customer Experience",
+            description:
+              "Create intelligent and personalized customer journeys.",
+            href: "/customer-experience/",
+            icon: Eye,
+          },
+
+          {
+            number: "03",
+            title: "AI Strategy Consulting",
+            description:
+              "Build a practical AI roadmap aligned with your business.",
+            href: "/ai-strategy-consulting/",
+            icon: Target,
+          },
+
+          {
+            number: "04",
+            title: "Intelligent Automation",
+            description:
+              "Automate workflows and improve operational efficiency.",
+            href: "/intelligent-automation/",
+            icon: Users,
+          },
+
+          {
+            number: "05",
+            title: "Cloud Infrastructure",
+            description:
+              "Build secure and scalable cloud environments.",
+            href: "/cloud-infrastructure/",
+            icon: Target,
+          },
+
+          {
+            number: "06",
+            title: "Data Analytics",
+            description:
+              "Transform complex data into actionable intelligence.",
+            href: "/data-analytics/",
+            icon: Eye,
+          },
+
+          {
+            number: "07",
+            title: "Digital Engineering",
+            description:
+              "Engineer modern digital products built for scale.",
+            href: "/digital-engineering/",
+            icon: Users,
+          },
+
+        ].map((service, index) => {
+
+          const Icon = service.icon;
+
+          return (
+            <motion.a
+              key={service.title}
+              href={service.href}
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{
+                duration: 0.5,
+                delay: index * 0.06,
+              }}
+              className="group relative flex min-h-[110px] items-center gap-4 px-6 py-5 transition-all duration-300 hover:bg-slate-50 sm:px-8"
+            >
+
+              {/* Number */}
+              <span className="w-7 shrink-0 text-xs font-bold tracking-wider text-slate-300 transition-colors duration-300 group-hover:text-cyan-500">
+                {service.number}
+              </span>
+
+
+              {/* Icon */}
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-500 transition-all duration-300 group-hover:border-indigo-200 group-hover:bg-indigo-50 group-hover:text-indigo-600">
+                <Icon className="h-5 w-5" />
               </div>
+
+
+              {/* Text */}
+              <div className="min-w-0 flex-1">
+
+                <h3 className="text-base font-semibold tracking-[-0.02em] text-slate-900 transition-colors duration-300 group-hover:text-indigo-600 sm:text-lg">
+                  {service.title}
+                </h3>
+
+                <p className="mt-1 text-xs leading-5 text-slate-500 sm:text-sm">
+                  {service.description}
+                </p>
+
+              </div>
+
+
+              {/* Arrow */}
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400 transition-all duration-300 group-hover:border-cyan-200 group-hover:bg-cyan-50 group-hover:text-cyan-600">
+
+                <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+
+              </div>
+
+
+              {/* Hover line */}
+              <span className="absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-indigo-500 to-cyan-400 transition-all duration-500 group-hover:w-full" />
+
+            </motion.a>
+          );
+        })}
+
+      </div>
+
+    </div>
+
+
+    {/* BOTTOM CTA */}
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+      className="mt-6 flex flex-col gap-5 rounded-[24px] border border-slate-200 bg-slate-50 p-6 sm:p-7 md:flex-row md:items-center md:justify-between"
+    >
+
+      <div>
+
+        <p className="text-xs font-bold uppercase tracking-[0.18em] text-indigo-600">
+          One partner. Multiple capabilities.
+        </p>
+
+        <p className="mt-2 text-base font-medium text-slate-700">
+          Let's find the right AI solution for your next challenge.
+        </p>
+
+      </div>
+
+
+      <a
+        href="/contact"
+        className="group inline-flex w-fit items-center gap-2 rounded-xl bg-slate-950 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600"
+      >
+
+        Talk to Our Experts
+
+        <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+
+      </a>
+
+    </motion.div>
+
+  </div>
+</section>
+
+{/* AI AUDIT AS A SERVICE */}
+<section
+  id="ai-audit"
+  className="relative overflow-hidden bg-slate-50 py-20 sm:py-24 lg:py-28"
+>
+  <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+
+    {/* HEADER */}
+    <motion.div
+      initial={{ opacity: 0, y: 25 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+      className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
+    >
+      <div>
+
+        <div className="mb-4 flex items-center gap-3">
+          <span className="h-2 w-2 rounded-full bg-cyan-500" />
+
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-slate-500">
+            AI Audit as a Service
+          </span>
+        </div>
+
+        <h2 className="max-w-3xl text-4xl font-semibold leading-tight tracking-[-0.05em] text-slate-950 sm:text-5xl lg:text-6xl">
+          Is your business
+          <span className="text-slate-400"> AI-ready?</span>
+        </h2>
+
+      </div>
+
+      <p className="max-w-md text-sm leading-7 text-slate-500">
+        Understand your AI readiness, uncover hidden gaps, and
+        discover where intelligent technology can create the
+        biggest impact.
+      </p>
+
+    </motion.div>
+
+
+    {/* MAIN AUDIT CARD */}
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.7 }}
+      className="relative overflow-hidden rounded-[30px] bg-slate-950 p-6 shadow-[0_25px_80px_rgba(15,23,42,0.12)] sm:p-8 lg:p-12"
+    >
+
+      {/* Background Glow */}
+      <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-indigo-600/20 blur-[110px]" />
+
+      <div className="pointer-events-none absolute -bottom-32 -left-32 h-80 w-80 rounded-full bg-cyan-500/10 blur-[100px]" />
+
+
+      <div className="relative z-10 grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+
+
+        {/* LEFT — SCORE */}
+        <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
+
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">
+            AI Readiness Check
+          </p>
+
+
+          {/* Score */}
+          <div className="relative my-8 flex h-48 w-48 items-center justify-center">
+
+            {/* Rings */}
+            <div className="absolute inset-0 rounded-full border border-white/10" />
+
+            <div className="absolute inset-3 rounded-full border border-cyan-400/20" />
+
+            <div className="absolute inset-6 rounded-full border border-indigo-400/20" />
+
+
+            <div className="relative">
+
+              <div className="text-6xl font-bold tracking-[-0.07em] text-white">
+                AI
+              </div>
+
+              <div className="mt-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">
+                Readiness
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <h3 className="text-2xl font-semibold tracking-tight text-white">
+            Find out where you stand.
+          </h3>
+
+          <p className="mt-3 max-w-sm text-sm leading-6 text-slate-400">
+            A focused assessment of your people, processes,
+            technology, data, and AI opportunities.
+          </p>
+
+
+          <a
+            href="/contact"
+            className="group mt-7 inline-flex items-center gap-3 rounded-xl bg-white px-5 py-3.5 text-sm font-semibold text-slate-950 transition-all duration-300 hover:-translate-y-1 hover:bg-cyan-400"
+          >
+            Start Your AI Audit
+
+            <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+          </a>
+
+        </div>
+
+
+        {/* RIGHT — AUDIT AREAS */}
+        <div className="grid gap-3 sm:grid-cols-2">
+
+          {[
+            {
+              number: "01",
+              title: "AI Readiness",
+              text: "Measure your current AI maturity.",
+            },
+            {
+              number: "02",
+              title: "Data & Security",
+              text: "Identify risks, gaps, and data issues.",
+            },
+            {
+              number: "03",
+              title: "Technology",
+              text: "Evaluate your existing technology stack.",
+            },
+            {
+              number: "04",
+              title: "AI Opportunities",
+              text: "Find high-value use cases for AI.",
+            },
+          ].map((item, index) => (
+
+            <motion.div
+              key={item.number}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{
+                duration: 0.5,
+                delay: index * 0.1,
+              }}
+              className="group rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/30 hover:bg-white/[0.07]"
+            >
+
+              <div className="mb-7 flex items-center justify-between">
+
+                <span className="text-xs font-bold text-cyan-400">
+                  {item.number}
+                </span>
+
+                <ChevronRight className="h-4 w-4 text-slate-600 transition-all duration-300 group-hover:translate-x-1 group-hover:text-cyan-400" />
+
+              </div>
+
+
+              <h3 className="text-lg font-semibold text-white">
+                {item.title}
+              </h3>
+
+              <p className="mt-2 text-sm leading-6 text-slate-500">
+                {item.text}
+              </p>
+
+
+              {/* Mini progress */}
+              <div className="mt-6 h-1 overflow-hidden rounded-full bg-white/10">
+
+                <div
+                  className="h-full rounded-full bg-gradient-to-r from-indigo-500 to-cyan-400 transition-all duration-700 group-hover:w-full"
+                  style={{
+                    width: `${40 + index * 12}%`,
+                  }}
+                />
+
+              </div>
+
             </motion.div>
-          </div>
-        </section>
 
-        {/* AI SOLUTIONS SECTION */}
-        <section className="py-24 relative z-10" id="ai-solutions">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-5xl font-black tracking-tight mb-4 text-slate-900 uppercase">Core <span className="text-blue-600">AI Solutions</span></h2>
-              <div className="h-1.5 w-24 bg-blue-600 mx-auto rounded-full"></div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-              {aiSolutions.map((solution, idx) => (
-                <Card key={idx} className="bg-white border-slate-200 p-8 rounded-[2rem] hover:shadow-xl transition-all group">
-                  <div className="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
-                    <solution.icon className="text-blue-600 group-hover:text-white h-7 w-7" />
-                  </div>
-                  <h3 className="text-2xl font-bold mb-4 text-slate-900">{solution.title}</h3>
-                  <p className="text-slate-500 leading-relaxed">{solution.desc}</p>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
+          ))}
 
-        {/* AI AUDIT SECTION */}
-        <section className="py-24 relative z-10" id="ai-audit">
-          <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <Card className="bg-white border-slate-200 rounded-[3rem] shadow-2xl overflow-hidden border-2">
-                <CardHeader className="text-center pb-0 pt-16">
-                  <div className="flex items-center justify-center gap-4 mb-4">
-                    <Shield className="h-12 w-12 text-blue-600" />
-                    <CardTitle className="text-5xl font-black text-slate-900 tracking-tight">AI Audit as a Service</CardTitle>
-                  </div>
-                </CardHeader>
-                <CardContent className="p-10 md:p-20 space-y-12">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
-                    <div className="space-y-8">
-                      <h4 className="font-bold text-2xl text-slate-900">The Audit Package</h4>
-                      <ul className="space-y-5">
-                        {["Performance benchmarking", "Advanced bias detection", "Ethical AI compliance", "ROI projections"].map((benefit, index) => (
-                          <li key={index} className="flex items-start space-x-4 text-slate-600">
-                            <CheckCircle className="text-blue-600 h-6 w-6 shrink-0 mt-1" />
-                            <span className="text-lg font-medium">{benefit}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div className="space-y-8">
-                      <h4 className="font-bold text-2xl text-slate-900">Process Timeline</h4>
-                      <div className="space-y-8">
-                        {auditProcess.map((step, index) => (
-                          <div key={index} className="flex items-start space-x-5">
-                            <div className="w-12 h-12 bg-blue-50 border border-blue-100 text-blue-600 rounded-2xl flex items-center justify-center font-bold flex-shrink-0 text-xl">{index + 1}</div>
-                            <div>
-                              <h5 className="font-bold text-slate-900 text-lg">{step.title} <span className="text-blue-600 ml-2">({step.duration})</span></h5>
-                              <p className="text-slate-500 mt-1">{step.description}</p>
-                            </div>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="text-center pt-12 border-t border-slate-100">
-                    <Button size="lg" className="rounded-full px-16 h-18 bg-slate-900 text-white font-bold hover:bg-blue-600 transition-all shadow-xl" onClick={() => setIsAuditDialogOpen(true)}>
-                      Initialize System Audit
-                    </Button>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-          </div>
-        </section>
+        </div>
 
-        {/* CASE STUDIES & BLOG SECTION */}
-        <section className="py-24 relative z-10" id="case-studies">
-          <div className="container mx-auto px-4" id="blog">
-            <div className="text-center mb-16">
-              <h2 className="text-5xl font-black tracking-tight mb-4 text-slate-900 uppercase">Neural <span className="text-blue-600">Insights</span></h2>
-              <div className="h-1.5 w-24 bg-blue-600 mx-auto rounded-full"></div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-              {blogs.map((blog) => (
-                <div key={blog.id} className="bg-white border border-slate-200 rounded-[2rem] shadow-lg hover:shadow-2xl hover:border-blue-400 transition-all duration-500 overflow-hidden group cursor-pointer" onClick={() => setSelectedBlog(blog)}>
-                  <div className="h-64 overflow-hidden relative">
-                    <img src={blog.image} className="h-full w-full object-cover group-hover:scale-110 transition-all duration-700" alt={blog.title} />
-                    <Badge className={`absolute top-6 left-6 px-4 py-1.5 text-xs font-black uppercase tracking-widest border-2 shadow-2xl z-20 ${blog.categoryColor}`}>
-                      {blog.category}
-                    </Badge>
-                  </div>
-                  <div className="p-10 space-y-5">
-                    <h3 className="text-2xl font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-tight line-clamp-2">{blog.title}</h3>
-                    <p className="text-slate-500 text-base line-clamp-3 leading-relaxed">{blog.description}</p>
-                    <div className="pt-6 border-t border-slate-100 flex items-center text-blue-600 text-sm font-bold uppercase tracking-widest gap-2">Full Analysis <ChevronRight className="h-4 w-4 group-hover:translate-x-2 transition-transform" /></div>
-                  </div>
-                </div>
-              ))}
-            </div>
+      </div>
+
+
+      {/* BOTTOM */}
+      <div className="relative z-10 mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-500">
+
+          <span>Readiness Assessment</span>
+
+          <span className="text-slate-700">•</span>
+
+          <span>Gap Analysis</span>
+
+          <span className="text-slate-700">•</span>
+
+          <span>Opportunity Mapping</span>
+
+          <span className="text-slate-700">•</span>
+
+          <span>AI Roadmap</span>
+
+        </div>
+
+
+        <a
+          href="/contact"
+          className="group inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-cyan-400"
+        >
+          Get Your AI Roadmap
+
+          <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+        </a>
+
+      </div>
+
+    </motion.div>
+
+  </div>
+</section>
+
+
+{/* STATS / OUR IMPACT SECTION */}
+<section className="relative overflow-hidden bg-slate-950 py-20 sm:py-24 lg:py-28">
+
+  {/* Background Glow */}
+  <div className="pointer-events-none absolute inset-0">
+
+    <div className="absolute -left-40 top-0 h-[450px] w-[450px] rounded-full bg-indigo-600/10 blur-[120px]" />
+
+    <div className="absolute -right-40 bottom-0 h-[450px] w-[450px] rounded-full bg-cyan-500/10 blur-[120px]" />
+
+  </div>
+
+
+  <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+
+    {/* Header */}
+    <motion.div
+      initial={{
+        opacity: 0,
+        y: 30,
+      }}
+      whileInView={{
+        opacity: 1,
+        y: 0,
+      }}
+      viewport={{
+        once: true,
+        amount: 0.2,
+      }}
+      transition={{
+        duration: 0.7,
+      }}
+      className="mb-14 max-w-3xl"
+    >
+
+      <p className="mb-4 text-xs font-bold uppercase tracking-[0.22em] text-cyan-400">
+        Our Impact
+      </p>
+
+
+      <h2 className="text-4xl font-semibold leading-tight tracking-[-0.04em] text-white sm:text-5xl lg:text-6xl">
+        Numbers that speak
+        <span className="block text-white/35">
+          for themselves.
+        </span>
+      </h2>
+
+
+      <p className="mt-6 max-w-2xl text-base leading-7 text-slate-400">
+        Our work is measured by the experiences we create,
+        the businesses we help grow, and the long-term
+        relationships we build with our clients.
+      </p>
+
+    </motion.div>
+
+
+    {/* Stats */}
+    <div className="grid grid-cols-1 border-t border-white/10 sm:grid-cols-2 lg:grid-cols-4">
+
+      {[
+        {
+          value: "98%",
+          label: "Client Satisfaction",
+          description:
+            "Businesses trust us to deliver reliable digital experiences.",
+        },
+        {
+          value: "4.9/5",
+          label: "Average Rating",
+          description:
+            "Consistently rated highly for quality, communication, and support.",
+        },
+        {
+          value: "250+",
+          label: "Projects Delivered",
+          description:
+            "From startups to established brands, we've built it all.",
+        },
+        {
+          value: "12+",
+          label: "Years of Experience",
+          description:
+            "A decade of experience creating impactful digital solutions.",
+        },
+      ].map((stat, index) => (
+
+        <motion.div
+          key={stat.label}
+          initial={{
+            opacity: 0,
+            y: 25,
+          }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+          }}
+          viewport={{
+            once: true,
+            amount: 0.2,
+          }}
+          transition={{
+            duration: 0.55,
+            delay: index * 0.1,
+          }}
+          className={`
+            group relative py-10 lg:py-12
+            border-b border-white/10
+            sm:px-6
+            lg:border-b-0
+            lg:border-r lg:border-white/10
+            lg:px-8
+            ${index === 3 ? "lg:border-r-0" : ""}
+          `}
+        >
+
+          {/* Number */}
+          <div className="mb-6">
+
+            <span className="bg-gradient-to-r from-white via-white to-cyan-300 bg-clip-text text-5xl font-bold tracking-[-0.05em] text-transparent transition-all duration-500 group-hover:from-cyan-300 group-hover:to-indigo-400 sm:text-6xl lg:text-5xl xl:text-6xl">
+              {stat.value}
+            </span>
+
           </div>
-        </section>
+
+
+          {/* Label */}
+          <h3 className="mb-3 text-sm font-bold uppercase tracking-[0.12em] text-white">
+            {stat.label}
+          </h3>
+
+
+          {/* Description */}
+          <p className="max-w-xs text-sm leading-6 text-slate-500 transition-colors duration-300 group-hover:text-slate-400">
+            {stat.description}
+          </p>
+
+
+          {/* Bottom Indicator */}
+          <div className="mt-8 flex items-center gap-2">
+
+            <div className="h-px w-8 bg-white/25 transition-all duration-500 group-hover:w-16 group-hover:bg-cyan-400" />
+
+            <div className="h-1 w-1 rounded-full bg-white/20 transition-colors duration-300 group-hover:bg-cyan-400" />
+
+          </div>
+
+        </motion.div>
+
+      ))}
+
+    </div>
+
+
+    {/* Small Bottom Statement */}
+    <motion.div
+      initial={{
+        opacity: 0,
+        y: 20,
+      }}
+      whileInView={{
+        opacity: 1,
+        y: 0,
+      }}
+      viewport={{
+        once: true,
+      }}
+      transition={{
+        duration: 0.6,
+        delay: 0.2,
+      }}
+      className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between"
+    >
+
+      <p className="text-sm text-slate-500">
+        Building technology that creates measurable impact.
+      </p>
+
+
+      <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400">
+
+        <span className="h-2 w-2 rounded-full bg-cyan-400" />
+
+        Trusted. Experienced. Impact-driven.
+
+      </div>
+
+    </motion.div>
+
+  </div>
+
+</section>
+     {/* NEURAL INSIGHTS SECTION */}
+<section
+  id="neural-insights"
+  className="relative overflow-hidden bg-white py-20 sm:py-24 lg:py-28"
+>
+  <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+
+    {/* SECTION HEADER */}
+    <motion.div
+      initial={{ opacity: 0, y: 25 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+      className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
+    >
+      <div className="max-w-3xl">
+
+        <div className="mb-4 flex items-center gap-3">
+          <span className="h-2 w-2 rounded-full bg-cyan-500" />
+
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-slate-500">
+            Neural Insights
+          </span>
+        </div>
+
+        <h2 className="text-4xl font-bold leading-tight tracking-[-0.04em] text-slate-950 sm:text-5xl lg:text-6xl">
+          Insights for the
+          <span className="block bg-gradient-to-r from-indigo-600 to-cyan-500 bg-clip-text text-transparent">
+            intelligent future.
+          </span>
+        </h2>
+
+        <p className="mt-5 max-w-2xl text-base leading-7 text-slate-500">
+          Explore ideas, trends, strategies and emerging technologies
+          shaping the future of AI and digital transformation.
+        </p>
+
+      </div>
+
+      <a
+        href="/blog/"
+        className="group inline-flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 shadow-sm transition-all duration-300 hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-600"
+      >
+        View All Insights
+
+        <ChevronRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+      </a>
+
+    </motion.div>
+
+
+    {/* BLOG GRID */}
+    <div className="grid gap-6 lg:grid-cols-3">
+
+      {/* BLOG CARD 1 */}
+      <motion.a
+        href="/blog/"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+        className="group overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-indigo-200 hover:shadow-2xl hover:shadow-indigo-100/40"
+      >
+
+        {/* IMAGE */}
+        <div className="relative h-64 overflow-hidden bg-slate-100">
+
+          <img
+            src="/images/blog/ai-business.jpg"
+            alt="Artificial Intelligence and Business"
+            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+
+          {/* Image Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent opacity-60" />
+
+          {/* Category */}
+          <div className="absolute left-5 top-5">
+            <span className="rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-indigo-600 shadow-sm">
+              Artificial Intelligence
+            </span>
+          </div>
+
+        </div>
+
+
+        {/* CONTENT */}
+        <div className="p-7">
+
+          <div className="mb-4 flex items-center gap-3 text-xs text-slate-400">
+            <span>AI & Technology</span>
+
+            <span className="h-1 w-1 rounded-full bg-slate-300" />
+
+            <span>5 min read</span>
+          </div>
+
+          <h3 className="text-2xl font-bold leading-tight tracking-tight text-slate-900 transition-colors duration-300 group-hover:text-indigo-600">
+            How Artificial Intelligence Is Transforming Modern Businesses
+          </h3>
+
+          <p className="mt-4 text-sm leading-6 text-slate-500">
+            Discover how businesses are using intelligent technologies
+            to improve efficiency, customer experiences and growth.
+          </p>
+
+          <div className="mt-6 flex items-center justify-between">
+
+            <span className="text-xs font-medium text-slate-400">
+              Read Article
+            </span>
+
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 transition-all duration-300 group-hover:border-indigo-500 group-hover:bg-indigo-600 group-hover:text-white">
+              <ChevronRight className="h-4 w-4" />
+            </span>
+
+          </div>
+
+        </div>
+
+      </motion.a>
+
+
+      {/* BLOG CARD 2 */}
+      <motion.a
+        href="/blog/"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{
+          duration: 0.6,
+          delay: 0.1,
+        }}
+        className="group overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-cyan-200 hover:shadow-2xl hover:shadow-cyan-100/40"
+      >
+
+        {/* IMAGE */}
+        <div className="relative h-64 overflow-hidden bg-slate-100">
+
+          <img
+            src="/images/blog/generative-ai.jpg"
+            alt="Generative AI"
+            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent opacity-60" />
+
+          <div className="absolute left-5 top-5">
+            <span className="rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-cyan-600 shadow-sm">
+              Generative AI
+            </span>
+          </div>
+
+        </div>
+
+
+        {/* CONTENT */}
+        <div className="p-7">
+
+          <div className="mb-4 flex items-center gap-3 text-xs text-slate-400">
+            <span>Generative AI</span>
+
+            <span className="h-1 w-1 rounded-full bg-slate-300" />
+
+            <span>6 min read</span>
+          </div>
+
+          <h3 className="text-2xl font-bold leading-tight tracking-tight text-slate-900 transition-colors duration-300 group-hover:text-cyan-600">
+            From Generative AI Experiments to Real Business Value
+          </h3>
+
+          <p className="mt-4 text-sm leading-6 text-slate-500">
+            Learn how organizations can move beyond experimentation
+            and turn generative AI into practical business solutions.
+          </p>
+
+          <div className="mt-6 flex items-center justify-between">
+
+            <span className="text-xs font-medium text-slate-400">
+              Read Article
+            </span>
+
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 transition-all duration-300 group-hover:border-cyan-500 group-hover:bg-cyan-500 group-hover:text-white">
+              <ChevronRight className="h-4 w-4" />
+            </span>
+
+          </div>
+
+        </div>
+
+      </motion.a>
+
+
+      {/* BLOG CARD 3 */}
+      <motion.a
+        href="/blog/"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{
+          duration: 0.6,
+          delay: 0.2,
+        }}
+        className="group overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-violet-200 hover:shadow-2xl hover:shadow-violet-100/40"
+      >
+
+        {/* IMAGE */}
+        <div className="relative h-64 overflow-hidden bg-slate-100">
+
+          <img
+            src="/images/blog/intelligent-automation.jpg"
+            alt="Intelligent Automation"
+            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent opacity-60" />
+
+          <div className="absolute left-5 top-5">
+            <span className="rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-violet-600 shadow-sm">
+              Automation
+            </span>
+          </div>
+
+        </div>
+
+
+        {/* CONTENT */}
+        <div className="p-7">
+
+          <div className="mb-4 flex items-center gap-3 text-xs text-slate-400">
+            <span>Automation</span>
+
+            <span className="h-1 w-1 rounded-full bg-slate-300" />
+
+            <span>4 min read</span>
+          </div>
+
+          <h3 className="text-2xl font-bold leading-tight tracking-tight text-slate-900 transition-colors duration-300 group-hover:text-violet-600">
+            Where Intelligent Automation Creates the Biggest Impact
+          </h3>
+
+          <p className="mt-4 text-sm leading-6 text-slate-500">
+            Explore how intelligent automation can streamline operations,
+            reduce repetitive work and unlock new opportunities.
+          </p>
+
+          <div className="mt-6 flex items-center justify-between">
+
+            <span className="text-xs font-medium text-slate-400">
+              Read Article
+            </span>
+
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 transition-all duration-300 group-hover:border-violet-500 group-hover:bg-violet-500 group-hover:text-white">
+              <ChevronRight className="h-4 w-4" />
+            </span>
+
+          </div>
+
+        </div>
+
+      </motion.a>
+
+    </div>
+
+
+    {/* BOTTOM CTA */}
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+      className="mt-10 flex flex-col items-center justify-between gap-5 rounded-2xl border border-slate-200 bg-slate-50 px-6 py-5 sm:flex-row"
+    >
+
+      <div>
+        <p className="text-sm font-semibold text-slate-900">
+          Stay ahead of what's next.
+        </p>
+
+        <p className="mt-1 text-xs text-slate-500">
+          Explore more insights from our AI and technology experts.
+        </p>
+      </div>
+
+      <a
+        href="/blog/"
+        className="group flex items-center gap-2 rounded-full bg-slate-950 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-indigo-600"
+      >
+        Explore Insights
+
+        <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+      </a>
+
+    </motion.div>
+
+  </div>
+</section>
 
         {/* LAB CAPABILITIES SECTION */}
         <section className="py-32 relative z-10 bg-slate-50" id="ai-lab-solutions">
