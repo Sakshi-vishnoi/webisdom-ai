@@ -1,224 +1,270 @@
-export const servicesData = {
-  "artificial-intelligence": {
+const servicesData = [
+  {
     slug: "artificial-intelligence",
 
     title: "Artificial Intelligence",
-    subtitle: "Build smarter. Move faster. Create what’s next.",
+
+    shortTitle: "AI",
+
+    eyebrow: "Artificial Intelligence",
+
+    subtitle:
+      "Build smarter solutions that transform the way your business works.",
 
     description:
-      "Harness the power of artificial intelligence to transform operations, enhance customer experiences, and create new opportunities for growth.",
+      "Harness the power of artificial intelligence to automate processes, improve decision-making, create intelligent experiences and unlock new opportunities for growth.",
 
-    eyebrow: "AI Solutions",
+    image: "/images/services/artificial-intelligence.jpg",
 
     capabilities: [
       {
         title: "Generative AI",
         description:
-          "Create intelligent experiences powered by modern generative AI technologies.",
+          "Build intelligent applications and experiences powered by modern generative AI technologies.",
       },
       {
         title: "Machine Learning",
         description:
-          "Build predictive models that help businesses make faster and smarter decisions.",
-      },
-      {
-        title: "AI Automation",
-        description:
-          "Automate complex workflows and repetitive processes with intelligent systems.",
+          "Use machine learning models to discover patterns, predict outcomes and support smarter decisions.",
       },
       {
         title: "Computer Vision",
         description:
-          "Extract meaningful insights from images, video, and visual data.",
+          "Extract meaningful insights from images, documents and visual information using AI.",
+      },
+      {
+        title: "Natural Language Processing",
+        description:
+          "Create intelligent systems that understand, process and respond to human language.",
       },
     ],
 
     benefits: [
-      "Improve operational efficiency",
-      "Create intelligent customer experiences",
-      "Automate repetitive processes",
-      "Make data-driven decisions",
+      "Automate repetitive business processes",
+      "Improve decision-making with intelligent insights",
+      "Create personalized digital experiences",
+      "Reduce operational effort and costs",
+      "Discover new business opportunities",
+      "Build scalable AI-powered products",
     ],
   },
 
-  "customer-experience": {
+  {
     slug: "customer-experience",
 
     title: "Customer Experience",
-    subtitle: "Create experiences customers remember.",
+
+    shortTitle: "CX",
+
+    eyebrow: "Customer Experience",
+
+    subtitle:
+      "Create meaningful digital experiences that turn interactions into relationships.",
 
     description:
-      "Use intelligent technology and data to create seamless, personalized, and connected customer experiences.",
+      "Combine data, AI and digital technologies to create seamless, personalized and engaging customer experiences across every touchpoint.",
 
-    eyebrow: "Digital Experience",
+    image: "/images/services/customer-experience.jpg",
 
     capabilities: [
       {
+        title: "Customer Journey",
+        description:
+          "Design seamless experiences across the complete customer journey.",
+      },
+      {
         title: "Personalization",
         description:
-          "Deliver relevant experiences based on customer behavior and intent.",
+          "Deliver relevant experiences based on customer behavior, preferences and intent.",
       },
       {
         title: "Conversational AI",
         description:
-          "Create intelligent customer interactions through AI-powered conversations.",
-      },
-      {
-        title: "Journey Optimization",
-        description:
-          "Identify friction points and improve every stage of the customer journey.",
+          "Create intelligent customer conversations using AI-powered assistants and chatbots.",
       },
       {
         title: "Experience Analytics",
         description:
-          "Turn customer data into actionable experience insights.",
+          "Turn customer behavior and interaction data into actionable business insights.",
       },
     ],
 
     benefits: [
       "Increase customer engagement",
       "Improve customer satisfaction",
-      "Create personalized experiences",
+      "Deliver personalized experiences",
       "Build stronger customer relationships",
+      "Improve customer retention",
+      "Create consistent experiences across channels",
     ],
   },
 
-  "ai-strategy-consulting": {
+  {
     slug: "ai-strategy-consulting",
 
     title: "AI Strategy Consulting",
-    subtitle: "Turn AI ambition into a clear business strategy.",
+
+    shortTitle: "AI Strategy",
+
+    eyebrow: "AI Strategy Consulting",
+
+    subtitle:
+      "Turn your AI vision into a practical strategy built for measurable business impact.",
 
     description:
-      "Define where AI can create the greatest impact and build a practical roadmap for adoption and scale.",
+      "Identify high-value AI opportunities, build a clear roadmap and establish the right foundation for responsible AI adoption and long-term growth.",
 
-    eyebrow: "AI Consulting",
+    image: "/images/services/ai-strategy-consulting.jpg",
 
     capabilities: [
       {
-        title: "AI Readiness",
+        title: "AI Readiness Assessment",
         description:
-          "Assess your organization’s readiness for AI adoption.",
+          "Understand your organization's current technology, data and AI readiness.",
       },
       {
         title: "AI Roadmap",
         description:
-          "Build a clear roadmap aligned with your business priorities.",
+          "Create a practical AI roadmap aligned with your business priorities and goals.",
       },
       {
         title: "Use Case Discovery",
         description:
-          "Identify high-value AI opportunities across your organization.",
+          "Identify AI opportunities that can deliver meaningful business value.",
       },
       {
         title: "AI Governance",
         description:
-          "Develop responsible frameworks for managing AI initiatives.",
+          "Develop responsible frameworks for secure, ethical and scalable AI adoption.",
       },
     ],
 
     benefits: [
       "Identify high-value AI opportunities",
-      "Reduce AI implementation risks",
-      "Create a clear adoption roadmap",
-      "Align technology with business goals",
+      "Create a clear AI adoption roadmap",
+      "Reduce implementation risks",
+      "Align technology with business objectives",
+      "Improve organizational AI readiness",
+      "Build a foundation for long-term innovation",
     ],
   },
 
-  "intelligent-automation": {
+  {
     slug: "intelligent-automation",
 
     title: "Intelligent Automation",
-    subtitle: "Automate more. Operate smarter.",
+
+    shortTitle: "Automation",
+
+    eyebrow: "Intelligent Automation",
+
+    subtitle:
+      "Automate complex processes and make your business operate smarter.",
 
     description:
-      "Combine automation and intelligence to streamline workflows, reduce manual effort, and improve operational efficiency.",
+      "Combine artificial intelligence, automation and intelligent workflows to reduce manual work, improve efficiency and accelerate business processes.",
 
-    eyebrow: "Automation",
+    image: "/images/services/intelligent-automation.jpg",
 
     capabilities: [
       {
-        title: "RPA",
+        title: "Robotic Process Automation",
         description:
-          "Automate repetitive rule-based business processes.",
+          "Automate repetitive, rule-based processes and reduce manual operational work.",
       },
       {
         title: "AI Automation",
         description:
-          "Combine AI with automation to handle complex workflows.",
+          "Combine AI capabilities with automation to handle more complex business tasks.",
       },
       {
         title: "Workflow Automation",
         description:
-          "Connect processes and systems into intelligent workflows.",
+          "Connect systems, teams and processes through intelligent automated workflows.",
       },
       {
         title: "Process Optimization",
         description:
-          "Identify bottlenecks and improve operational processes.",
+          "Identify bottlenecks and redesign processes for better operational performance.",
       },
     ],
 
     benefits: [
-      "Reduce manual work",
-      "Improve operational efficiency",
-      "Reduce processing errors",
+      "Reduce manual effort",
+      "Increase operational efficiency",
+      "Reduce human errors",
       "Accelerate business workflows",
+      "Improve process visibility",
+      "Scale operations more efficiently",
     ],
   },
 
-  "cloud-infrastructure": {
+  {
     slug: "cloud-infrastructure",
 
     title: "Cloud Infrastructure",
-    subtitle: "Build a stronger foundation for digital growth.",
+
+    shortTitle: "Cloud",
+
+    eyebrow: "Cloud Infrastructure",
+
+    subtitle:
+      "Build a secure, scalable and reliable foundation for your digital future.",
 
     description:
-      "Design scalable, secure, and reliable cloud infrastructure that supports modern digital applications and AI workloads.",
+      "Modernize applications, infrastructure and workloads with cloud solutions designed for performance, security, scalability and business agility.",
 
-    eyebrow: "Cloud",
+    image: "/images/services/cloud-infrastructure.jpg",
 
     capabilities: [
       {
         title: "Cloud Migration",
         description:
-          "Move applications and workloads to modern cloud environments.",
+          "Move applications, data and workloads to modern cloud environments.",
       },
       {
         title: "Cloud Architecture",
         description:
-          "Design scalable and resilient cloud architectures.",
+          "Design scalable, resilient and high-performance cloud architectures.",
       },
       {
         title: "Cloud Security",
         description:
-          "Build secure environments for applications and data.",
+          "Protect infrastructure, applications and data with modern security practices.",
       },
       {
         title: "Cloud Optimization",
         description:
-          "Improve cloud performance and manage infrastructure costs.",
+          "Improve cloud performance while optimizing infrastructure usage and costs.",
       },
     ],
 
     benefits: [
-      "Scale infrastructure faster",
-      "Improve reliability",
+      "Scale infrastructure efficiently",
+      "Improve reliability and performance",
       "Strengthen security",
-      "Optimize cloud costs",
+      "Optimize infrastructure costs",
+      "Accelerate digital transformation",
+      "Support modern AI and data workloads",
     ],
   },
 
-  "data-analytics": {
+  {
     slug: "data-analytics",
 
-    title: "Data & Analytics",
-    subtitle: "Turn data into decisions.",
+    title: "Data Analytics",
 
-    description:
-      "Transform complex business data into actionable insights that help organizations make better decisions.",
+    shortTitle: "Analytics",
 
     eyebrow: "Data & Analytics",
+
+    subtitle:
+      "Turn complex data into insights that drive better business decisions.",
+
+    description:
+      "Transform your business data into actionable intelligence using modern data engineering, analytics, visualization and predictive technologies.",
+
+    image: "/images/services/data-analytics.jpg",
 
     capabilities: [
       {
@@ -229,67 +275,79 @@ export const servicesData = {
       {
         title: "Data Engineering",
         description:
-          "Build reliable pipelines for collecting and processing data.",
+          "Build reliable data pipelines and infrastructure for collecting and processing information.",
       },
       {
         title: "Predictive Analytics",
         description:
-          "Use data to identify patterns and predict future outcomes.",
+          "Use historical and real-time data to identify patterns and future opportunities.",
       },
       {
         title: "Data Visualization",
         description:
-          "Make complex information easier to understand and act upon.",
+          "Turn complex information into clear, engaging and actionable visual insights.",
       },
     ],
 
     benefits: [
-      "Make faster decisions",
-      "Discover hidden opportunities",
+      "Make faster data-driven decisions",
+      "Discover hidden business opportunities",
       "Improve business visibility",
-      "Build a data-driven organization",
+      "Create a data-driven organization",
+      "Improve forecasting",
+      "Turn raw data into measurable value",
     ],
   },
 
-  "digital-engineering": {
+  {
     slug: "digital-engineering",
 
     title: "Digital Engineering",
-    subtitle: "Engineer digital products built for tomorrow.",
+
+    shortTitle: "Engineering",
+
+    eyebrow: "Digital Engineering",
+
+    subtitle:
+      "Engineer scalable digital products built for what's next.",
 
     description:
-      "Design and build scalable digital products, platforms, and applications that solve real business challenges.",
+      "Design, develop and modernize digital products, applications and platforms that solve real business challenges and create long-term value.",
 
-    eyebrow: "Engineering",
+    image: "/images/services/digital-engineering.jpg",
 
     capabilities: [
       {
         title: "Web Development",
         description:
-          "Build modern, responsive, and scalable web applications.",
+          "Build modern, responsive and scalable web applications and platforms.",
       },
       {
         title: "Application Development",
         description:
-          "Create custom applications designed around your business needs.",
+          "Create custom applications designed around your business requirements.",
       },
       {
-        title: "API & Integration",
+        title: "API Integration",
         description:
-          "Connect platforms, applications, and business systems.",
+          "Connect applications, platforms and business systems through reliable integrations.",
       },
       {
         title: "Product Engineering",
         description:
-          "Turn ideas into scalable digital products.",
+          "Turn digital ideas into scalable products through modern engineering practices.",
       },
     ],
 
     benefits: [
       "Build scalable digital products",
       "Improve application performance",
-      "Connect business systems",
+      "Modernize legacy systems",
+      "Connect business platforms",
       "Accelerate product development",
+      "Create better digital experiences",
     ],
   },
-};
+];
+
+export default servicesData;

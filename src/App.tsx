@@ -21,12 +21,16 @@ import { useEffect } from "react";
 // =====================================================
 
 import Index from "./pages/Index";
+
 import Services from "./pages/Services";
+import ServicePage from "./pages/ServicePage";
+
 import Products from "./pages/Products";
 import ProductDetail from "./pages/ProductDetail";
 
 import Industries from "./pages/Industries";
 import IndustryDetail from "./pages/IndustryDetail";
+
 import Technology from "./pages/Technology";
 import Consulting from "./pages/Consulting";
 
@@ -61,36 +65,35 @@ const queryClient = new QueryClient();
 // SCROLL TO TOP
 // =====================================================
 
-const ScrollToTop = () => {
+function ScrollToTop() {
   const { pathname } = useLocation();
 
   useEffect(() => {
     window.scrollTo({
       top: 0,
       left: 0,
-      behavior: "instant",
+      behavior: "auto",
     });
   }, [pathname]);
 
   return null;
-};
+}
 
 // =====================================================
 // APP
 // =====================================================
 
-const App = () => {
+function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
 
-        {/* Toast Notifications */}
+        {/* Toasts */}
         <Toaster />
         <Sonner />
 
         <BrowserRouter>
 
-          {/* Scroll page to top whenever route changes */}
           <ScrollToTop />
 
           <Routes>
@@ -113,10 +116,9 @@ const App = () => {
               element={<Services />}
             />
 
-            {/* Individual service pages */}
             <Route
-              path="/services/:id"
-              element={<Services />}
+              path="/services/:serviceSlug"
+              element={<ServicePage />}
             />
 
             {/* =================================================
@@ -128,9 +130,8 @@ const App = () => {
               element={<Products />}
             />
 
-            {/* Product detail pages */}
             <Route
-              path="/products/:id"
+              path="/products/:productSlug"
               element={<ProductDetail />}
             />
 
@@ -143,7 +144,6 @@ const App = () => {
               element={<Technology />}
             />
 
-            {/* Technology detail pages */}
             <Route
               path="/technology/:id"
               element={<Technology />}
@@ -158,7 +158,6 @@ const App = () => {
               element={<Consulting />}
             />
 
-            {/* Consulting detail pages */}
             <Route
               path="/consulting/:id"
               element={<Consulting />}
@@ -168,14 +167,10 @@ const App = () => {
                 AI DIGITAL TRANSFORMATION
             ================================================= */}
 
-            {/* Main AI Digital Transformation page */}
-
             <Route
               path="/ai-digital-transformation"
               element={<AIDigitalTransformation />}
             />
-
-            {/* AI Digital Transformation sub-pages */}
 
             <Route
               path="/ai-digital-transformation/:id"
@@ -191,14 +186,11 @@ const App = () => {
               element={<Industries />}
             />
 
-            {/* Industry detail pages */}
-
             <Route
               path="/industry/:id"
               element={<IndustryDetail />}
             />
 
-            {/* Also support /industries/:id */}
             <Route
               path="/industries/:id"
               element={<IndustryDetail />}
@@ -282,6 +274,6 @@ const App = () => {
       </TooltipProvider>
     </QueryClientProvider>
   );
-};
+}
 
 export default App;
