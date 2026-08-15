@@ -38,7 +38,7 @@ export default function ProductDetail() {
   );
 
   // =====================================================
-  // DEBUG
+  // DEBUG testing logs
   // =====================================================
 
   console.log("Product URL slug:", productSlug);
