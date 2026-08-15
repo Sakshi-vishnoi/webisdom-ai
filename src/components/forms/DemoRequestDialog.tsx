@@ -4,12 +4,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { supabase } from "@/integrations/supabase/client"; 
-import { useToast } from "@/hooks/use-toast"; 
-import { ChevronDown } from "lucide-react"; 
+import { supabase } from "@/integrations/supabase/client";
+import { useToast } from "@/hooks/use-toast";
+import { ChevronDown } from "lucide-react";
 
 // Products Data Import
-import { products } from "@/data/productsData";
+import products from "@/data/productsData";
 
 interface DemoRequestDialogProps {
   open: boolean;
@@ -20,7 +20,7 @@ interface DemoRequestDialogProps {
 export const DemoRequestDialog = ({ open, onOpenChange, productName }: DemoRequestDialogProps) => {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
-  
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -35,7 +35,7 @@ export const DemoRequestDialog = ({ open, onOpenChange, productName }: DemoReque
     if (open) {
       setFormData((prev) => ({
         ...prev,
-        product: productName || "" 
+        product: productName || ""
       }));
     }
   }, [open, productName]);
@@ -55,7 +55,7 @@ export const DemoRequestDialog = ({ open, onOpenChange, productName }: DemoReque
           email: formData.email,
           company: formData.company || null,
           phone: formData.phone || null,
-          message: finalMessage, 
+          message: finalMessage,
         },
       ]);
 
@@ -98,7 +98,7 @@ export const DemoRequestDialog = ({ open, onOpenChange, productName }: DemoReque
       // Form Reset
       setFormData({ name: "", email: "", company: "", phone: "", message: "", product: "" });
       onOpenChange(false);
-      
+
     } catch (error) {
       console.error("Error submitting demo request:", error);
       toast({
@@ -120,9 +120,9 @@ export const DemoRequestDialog = ({ open, onOpenChange, productName }: DemoReque
             Select a product and fill out your details. We'll schedule a personalized demo for you.
           </DialogDescription>
         </DialogHeader>
-        
+
         <form onSubmit={handleSubmit} className="space-y-5 pt-4">
-          
+
           {/* Product Selection Dropdown */}
           <div className="space-y-2">
             <Label htmlFor="demo-product" className="text-sm font-semibold">Interested Product</Label>
@@ -135,7 +135,7 @@ export const DemoRequestDialog = ({ open, onOpenChange, productName }: DemoReque
               >
                 <option value="" disabled>Select a product...</option>
                 {products.map((p) => (
-                  <option key={p.id} value={p.title}>
+                  <option key={p.slug} value={p.title}>
                     {p.title}
                   </option>
                 ))}
