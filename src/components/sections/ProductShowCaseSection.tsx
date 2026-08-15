@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowUpRight,
@@ -10,7 +10,7 @@ import {
   Activity,
 } from "lucide-react";
 
-import { products } from "@/data/productsData";
+import products from "@/data/productsData";
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -27,78 +27,131 @@ const hashString = (str: string) => {
   return Math.abs(hash);
 };
 
-const isDarkCard = (id: string) => hashString(id) % 5 === 0;
-
-const splitStat = (
-  stat: string
-): { value: string; label: string } => {
-  const match = stat.match(
-    /^([<>]?[\d,.]+[%xX+]?[a-zA-Z]{0,3})\s+(.*)$/
-  );
-
-  if (match) {
-    return {
-      value: match[1],
-      label: match[2],
-    };
-  }
-
-  return {
-    value: stat,
-    label: "",
-  };
+const isDarkCard = (slug: string) => {
+  return hashString(slug) % 5 === 0;
 };
 
 // ---------------------------------------------------------------------------
 // Component
 // ---------------------------------------------------------------------------
 
-const ProductShowcase = () => {
+const ProductShowcaseSection = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
-  // ---------------------------------------------------------
+  // -------------------------------------------------------------------------
+  // Scroll to specific card
+  // -------------------------------------------------------------------------
+
+  const scrollToCard = (index: number) => {
+    if (!scrollRef.current) return;
+
+    const container = scrollRef.current;
+    const targetCard = container.children[index] as HTMLElement | undefined;
+
+    if (!targetCard) return;
+
+    setActiveIndex(index);
+
+    container.scrollTo({
+      left: targetCard.offsetLeft,
+      behavior: "smooth",
+    });
+  };
+
+  // -------------------------------------------------------------------------
   // Auto slide
-  // ---------------------------------------------------------
+  // -------------------------------------------------------------------------
 
   useEffect(() => {
-    const interval = setInterval(() => {
-      if (!scrollRef.current) return;
+    if (products.length <= 1) return;
 
-      const container = scrollRef.current;
-      const card = container.firstElementChild as HTMLElement;
+    const interval = window.setInterval(() => {
+      setActiveIndex((currentIndex) => {
+        const nextIndex =
+          currentIndex + 1 >= products.length
+            ? 0
+            : currentIndex + 1;
 
-      if (!card) return;
+        if (scrollRef.current) {
+          const targetCard = scrollRef.current.children[
+            nextIndex
+          ] as HTMLElement | undefined;
 
-      const cardWidth = card.offsetWidth + 24;
+          if (targetCard) {
+            scrollRef.current.scrollTo({
+              left: targetCard.offsetLeft,
+              behavior: "smooth",
+            });
+          }
+        }
 
-      let newIndex = activeIndex + 1;
-
-      if (newIndex >= products.length) {
-        newIndex = 0;
-      }
-
-      setActiveIndex(newIndex);
-
-      container.scrollTo({
-        left: newIndex * cardWidth,
-        behavior: "smooth",
+        return nextIndex;
       });
     }, 4500);
 
-    return () => clearInterval(interval);
-  }, [activeIndex]);
+    return () => {
+      window.clearInterval(interval);
+    };
+  }, []);
+
+  // -------------------------------------------------------------------------
+  // Track manually scrolling
+  // -------------------------------------------------------------------------
+
+  useEffect(() => {
+    const container = scrollRef.current;
+
+    if (!container) return;
+
+    const handleScroll = () => {
+      const cards = Array.from(
+        container.children
+      ) as HTMLElement[];
+
+      if (!cards.length) return;
+
+      const scrollPosition = container.scrollLeft;
+
+      let closestIndex = 0;
+      let closestDistance = Infinity;
+
+      cards.forEach((card, index) => {
+        const distance = Math.abs(
+          card.offsetLeft - scrollPosition
+        );
+
+        if (distance < closestDistance) {
+          closestDistance = distance;
+          closestIndex = index;
+        }
+      });
+
+      setActiveIndex(closestIndex);
+    };
+
+    container.addEventListener("scroll", handleScroll, {
+      passive: true,
+    });
+
+    return () => {
+      container.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  // -------------------------------------------------------------------------
+  // Render
+  // -------------------------------------------------------------------------
 
   return (
     <section className="relative overflow-hidden bg-white py-28">
-
       {/* =====================================================
           AI BACKGROUND
       ====================================================== */}
 
       <div className="pointer-events-none absolute inset-0">
+        {/* Technical grid */}
 
-        {/* Fine technical grid */}
         <div
           className="
             absolute
@@ -109,7 +162,8 @@ const ProductShowcase = () => {
           "
         />
 
-        {/* Blue AI glow */}
+        {/* Blue glow */}
+
         <div
           className="
             absolute
@@ -124,6 +178,7 @@ const ProductShowcase = () => {
         />
 
         {/* Cyan glow */}
+
         <div
           className="
             absolute
@@ -137,7 +192,8 @@ const ProductShowcase = () => {
           "
         />
 
-        {/* Neural connection lines */}
+        {/* Neural lines */}
+
         <div className="absolute left-[8%] top-[30%] h-px w-40 bg-gradient-to-r from-transparent via-blue-500/20 to-transparent" />
 
         <div className="absolute right-[10%] top-[65%] h-px w-52 bg-gradient-to-r from-transparent via-cyan-500/20 to-transparent" />
@@ -148,16 +204,14 @@ const ProductShowcase = () => {
       ====================================================== */}
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-
         {/* =================================================
             HEADER
         ================================================= */}
 
         <div className="mb-16 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-
           <div className="max-w-3xl">
+            {/* Eyebrow */}
 
-            {/* AI eyebrow */}
             <div
               className="
                 mb-5
@@ -188,6 +242,7 @@ const ProductShowcase = () => {
             </div>
 
             {/* Heading */}
+
             <h2
               className="
                 text-4xl
@@ -213,7 +268,10 @@ const ProductShowcase = () => {
             </p>
           </div>
 
-          {/* AI system indicator */}
+          {/* =================================================
+              AI SYSTEM INDICATOR
+          ================================================= */}
+
           <div
             className="
               hidden
@@ -229,7 +287,6 @@ const ProductShowcase = () => {
             "
           >
             <div className="flex items-center justify-between">
-
               <div className="flex items-center gap-2">
                 <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-950">
                   <Bot className="h-4 w-4 text-white" />
@@ -248,6 +305,7 @@ const ProductShowcase = () => {
 
               <div className="flex items-center gap-1.5">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-500" />
+
                 <span className="text-[10px] font-semibold text-emerald-600">
                   LIVE
                 </span>
@@ -255,9 +313,9 @@ const ProductShowcase = () => {
             </div>
 
             <div className="mt-4 grid grid-cols-3 gap-2">
-
               <div className="rounded-lg bg-slate-50 p-2">
                 <Zap className="mb-1 h-3.5 w-3.5 text-blue-600" />
+
                 <p className="text-[9px] text-slate-400">
                   Automation
                 </p>
@@ -265,6 +323,7 @@ const ProductShowcase = () => {
 
               <div className="rounded-lg bg-slate-50 p-2">
                 <Activity className="mb-1 h-3.5 w-3.5 text-indigo-600" />
+
                 <p className="text-[9px] text-slate-400">
                   Analytics
                 </p>
@@ -272,11 +331,11 @@ const ProductShowcase = () => {
 
               <div className="rounded-lg bg-slate-50 p-2">
                 <Bot className="mb-1 h-3.5 w-3.5 text-cyan-600" />
+
                 <p className="text-[9px] text-slate-400">
                   Agents
                 </p>
               </div>
-
             </div>
           </div>
         </div>
@@ -286,11 +345,12 @@ const ProductShowcase = () => {
         ================================================= */}
 
         <div className="relative">
-
           {/* Left fade */}
+
           <div className="pointer-events-none absolute left-0 top-0 z-10 h-full w-16 bg-gradient-to-r from-white to-transparent" />
 
           {/* Right fade */}
+
           <div className="pointer-events-none absolute right-0 top-0 z-10 h-full w-16 bg-gradient-to-l from-white to-transparent" />
 
           <div
@@ -306,17 +366,16 @@ const ProductShowcase = () => {
             "
           >
             {products.map((product) => {
+              const dark = isDarkCard(product.slug);
 
-              const dark = isDarkCard(product.id);
+              const featureCount = product.features.length;
 
-              const stats = (product.stats ?? []).slice(0, 2);
-
-              const tags = (product.technologies ?? []).slice(0, 3);
+              const tags = product.useCases.slice(0, 3);
 
               return (
                 <Link
-                  to={`/products/${product.id}`}
-                  key={product.id}
+                  to={`/products/${product.slug}`}
+                  key={product.slug}
                   className={`
                     group
                     relative
@@ -354,10 +413,9 @@ const ProductShowcase = () => {
                     }
                   `}
                 >
-
-                  {/* ======================================
-                      Animated AI glow
-                  ======================================= */}
+                  {/* =================================================
+                      Animated AI Glow
+                  ================================================= */}
 
                   <div
                     className={`
@@ -380,7 +438,8 @@ const ProductShowcase = () => {
                     `}
                   />
 
-                  {/* Moving top line */}
+                  {/* Top animated line */}
+
                   <div
                     className="
                       absolute
@@ -406,15 +465,16 @@ const ProductShowcase = () => {
                     />
                   </div>
 
-                  {/* ======================================
-                      Card Header
-                  ======================================= */}
+                  {/* =================================================
+                      CARD CONTENT
+                  ================================================= */}
 
                   <div className="relative">
+                    {/* Header */}
 
                     <div className="mb-7 flex items-center justify-between">
-
                       {/* AI icon */}
+
                       <div
                         className={`
                           flex
@@ -434,6 +494,7 @@ const ProductShowcase = () => {
                       </div>
 
                       {/* Arrow */}
+
                       <div
                         className={`
                           flex
@@ -458,8 +519,8 @@ const ProductShowcase = () => {
                     </div>
 
                     {/* Category */}
-                    <div className="mb-2 flex items-center gap-2">
 
+                    <div className="mb-2">
                       <span
                         className={`
                           text-[10px]
@@ -475,39 +536,29 @@ const ProductShowcase = () => {
                       >
                         {product.category}
                       </span>
+                    </div>
 
-                      {product.status && (
-                        <>
-                          <span
-                            className={
-                              dark
-                                ? "text-white/20"
-                                : "text-slate-300"
-                            }
-                          >
-                            /
-                          </span>
+                    {/* Number */}
 
-                          <span
-                            className={`
-                              text-[9px]
-                              font-semibold
-                              uppercase
-                              tracking-wider
-                              ${
-                                dark
-                                  ? "text-emerald-400"
-                                  : "text-emerald-600"
-                              }
-                            `}
-                          >
-                            {product.status}
-                          </span>
-                        </>
-                      )}
+                    <div
+                      className={`
+                        mb-3
+                        text-[10px]
+                        font-semibold
+                        uppercase
+                        tracking-[0.15em]
+                        ${
+                          dark
+                            ? "text-slate-600"
+                            : "text-slate-400"
+                        }
+                      `}
+                    >
+                      PRODUCT {product.number}
                     </div>
 
                     {/* Title */}
+
                     <h3
                       className={`
                         text-2xl
@@ -524,7 +575,8 @@ const ProductShowcase = () => {
                       {product.title}
                     </h3>
 
-                    {/* Subtitle */}
+                    {/* Tagline */}
+
                     <p
                       className={`
                         mt-2
@@ -537,10 +589,11 @@ const ProductShowcase = () => {
                         }
                       `}
                     >
-                      {product.subtitle}
+                      {product.tagline}
                     </p>
 
                     {/* Description */}
+
                     <p
                       className={`
                         mt-5
@@ -558,88 +611,83 @@ const ProductShowcase = () => {
                     </p>
                   </div>
 
-                  {/* ======================================
-                      Bottom Intelligence Data
-                  ======================================= */}
+                  {/* =================================================
+                      PRODUCT DATA
+                  ================================================= */}
 
                   <div className="relative mt-8">
+                    {/* Stats */}
 
-                    {stats.length > 0 && (
+                    <div className="mb-6 grid grid-cols-2 gap-3">
                       <div
                         className={`
-                          mb-6
-                          grid
+                          rounded-xl
+                          border
+                          p-3
                           ${
-                            stats.length === 1
-                              ? "grid-cols-1"
-                              : "grid-cols-2"
+                            dark
+                              ? "border-white/10 bg-white/[0.03]"
+                              : "border-slate-100 bg-slate-50"
                           }
-                          gap-3
                         `}
                       >
-                        {stats.map((stat, index) => {
+                        <div
+                          className={`
+                            text-xl
+                            font-extrabold
+                            ${
+                              dark
+                                ? "text-blue-400"
+                                : "text-blue-600"
+                            }
+                          `}
+                        >
+                          {product.number}
+                        </div>
 
-                          const {
-                            value,
-                            label,
-                          } = splitStat(stat);
-
-                          return (
-                            <div
-                              key={index}
-                              className={`
-                                rounded-xl
-                                border
-                                p-3
-                                ${
-                                  dark
-                                    ? "border-white/10 bg-white/[0.03]"
-                                    : "border-slate-100 bg-slate-50"
-                                }
-                              `}
-                            >
-                              <div
-                                className={`
-                                  text-xl
-                                  font-extrabold
-                                  ${
-                                    dark
-                                      ? "text-blue-400"
-                                      : "text-blue-600"
-                                  }
-                                `}
-                              >
-                                {value}
-                              </div>
-
-                              {label && (
-                                <div
-                                  className={`
-                                    mt-1
-                                    text-[10px]
-                                    leading-4
-                                    ${
-                                      dark
-                                        ? "text-slate-500"
-                                        : "text-slate-500"
-                                    }
-                                  `}
-                                >
-                                  {label}
-                                </div>
-                              )}
-                            </div>
-                          );
-                        })}
+                        <div className="mt-1 text-[10px] leading-4 text-slate-500">
+                          Product
+                        </div>
                       </div>
-                    )}
 
-                    {/* Technologies */}
+                      <div
+                        className={`
+                          rounded-xl
+                          border
+                          p-3
+                          ${
+                            dark
+                              ? "border-white/10 bg-white/[0.03]"
+                              : "border-slate-100 bg-slate-50"
+                          }
+                        `}
+                      >
+                        <div
+                          className={`
+                            text-xl
+                            font-extrabold
+                            ${
+                              dark
+                                ? "text-blue-400"
+                                : "text-blue-600"
+                            }
+                          `}
+                        >
+                          {featureCount}
+                        </div>
+
+                        <div className="mt-1 text-[10px] leading-4 text-slate-500">
+                          Capabilities
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Use cases */}
+
                     <div className="flex flex-wrap gap-2">
-
-                      {tags.map((tag, index) => (
+                      {tags.map((useCase, index) => (
                         <span
-                          key={index}
+                          key={`${product.slug}-${index}`}
                           className={`
                             rounded-full
                             border
@@ -654,13 +702,11 @@ const ProductShowcase = () => {
                             }
                           `}
                         >
-                          {tag}
+                          {useCase}
                         </span>
                       ))}
-
                     </div>
                   </div>
-
                 </Link>
               );
             })}
@@ -668,68 +714,49 @@ const ProductShowcase = () => {
         </div>
 
         {/* =================================================
-            CAROUSEL INDICATOR
+            CAROUSEL INDICATORS
         ================================================= */}
 
         <div className="mt-5 flex items-center justify-center gap-2">
-
-          {products.slice(0, Math.min(products.length, 8)).map(
-            (_, index) => (
-              <button
-                key={index}
-                type="button"
-                aria-label={`Go to product ${index + 1}`}
-                onClick={() => {
-
-                  if (!scrollRef.current) return;
-
-                  const card =
-                    scrollRef.current
-                      .firstElementChild as HTMLElement;
-
-                  if (!card) return;
-
-                  const cardWidth =
-                    card.offsetWidth + 24;
-
-                  setActiveIndex(index);
-
-                  scrollRef.current.scrollTo({
-                    left: index * cardWidth,
-                    behavior: "smooth",
-                  });
-                }}
-                className={`
-                  h-1.5
-                  rounded-full
-                  transition-all
-                  duration-300
-                  ${
-                    activeIndex === index
-                      ? "w-8 bg-blue-600"
-                      : "w-1.5 bg-slate-300 hover:bg-slate-400"
-                  }
-                `}
-              />
-            )
-          )}
-
+          {products.map((product, index) => (
+            <button
+              key={product.slug}
+              type="button"
+              aria-label={`Go to ${product.title}`}
+              aria-current={
+                activeIndex === index ? "true" : undefined
+              }
+              onClick={() => scrollToCard(index)}
+              className={`
+                h-1.5
+                rounded-full
+                transition-all
+                duration-300
+                ${
+                  activeIndex === index
+                    ? "w-8 bg-blue-600"
+                    : "w-1.5 bg-slate-300 hover:bg-slate-400"
+                }
+              `}
+            />
+          ))}
         </div>
 
-        {/* Bottom micro-copy */}
-        <div className="mt-10 flex items-center justify-center gap-2 text-center">
+        {/* =================================================
+            BOTTOM MICRO COPY
+        ================================================= */}
 
+        <div className="mt-10 flex items-center justify-center gap-2 text-center">
           <Sparkles className="h-3.5 w-3.5 text-blue-500" />
 
           <span className="text-xs font-medium text-slate-400">
-            Intelligent systems • Automated workflows • Real-time insights
+            Intelligent systems • Automated workflows • Real-time
+            insights
           </span>
-
         </div>
-
       </div>
     </section>
   );
 };
 
-export default ProductShowcase;
+export default ProductShowcaseSection;
