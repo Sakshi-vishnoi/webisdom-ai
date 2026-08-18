@@ -16,9 +16,9 @@ import {
 
 import { useEffect } from "react";
 
-// =====================================================
-// MAIN PAGES
-// =====================================================
+/* =========================================================
+   MAIN PAGES
+========================================================= */
 
 import Index from "./pages/Index";
 
@@ -28,11 +28,13 @@ import ServicePage from "./pages/ServicePage";
 import Products from "./pages/Products";
 import ProductDetail from "./pages/ProductDetail";
 
+import Technology from "./pages/Technology";
+
+import Consulting from "./pages/Consulting";
+import ConsultingDetail from "./pages/ConsultingDetail";
+
 import Industries from "./pages/Industries";
 import IndustryDetail from "./pages/IndustryDetail";
-
-import Technology from "./pages/Technology";
-import Consulting from "./pages/Consulting";
 
 import AIDigitalTransformation from "./pages/AIDigitalTransformation";
 
@@ -41,55 +43,56 @@ import Contact from "./pages/Contact";
 import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
 
-// =====================================================
-// BLOG & CASE STUDIES
-// =====================================================
+/* =========================================================
+   BLOG & CASE STUDIES
+========================================================= */
 
 import Blog from "./pages/Blog";
 import CaseStudies from "./pages/CaseStudies";
 
-// =====================================================
-// FLOATING COMPONENTS
-// =====================================================
+/* =========================================================
+   FLOATING COMPONENTS
+========================================================= */
 
 import FloatingChatbot from "./pages/FloatingChatBox";
 import FloatingContactBtn from "./components/FloatingContactBtn";
 
-// =====================================================
-// QUERY CLIENT
-// =====================================================
+/* =========================================================
+   QUERY CLIENT
+========================================================= */
 
 const queryClient = new QueryClient();
 
-// =====================================================
-// SCROLL TO TOP
-// =====================================================
+/* =========================================================
+   SCROLL TO TOP
+========================================================= */
 
-function ScrollToTop() {
+const ScrollToTop = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
     window.scrollTo({
       top: 0,
       left: 0,
-      behavior: "auto",
+      behavior: "instant",
     });
   }, [pathname]);
 
   return null;
-}
+};
 
-// =====================================================
-// APP
-// =====================================================
+/* =========================================================
+   APP
+========================================================= */
 
-function App() {
+const App = () => {
   return (
     <QueryClientProvider client={queryClient}>
+
       <TooltipProvider>
 
-        {/* Toasts */}
         <Toaster />
+
         <Sonner />
 
         <BrowserRouter>
@@ -131,7 +134,7 @@ function App() {
             />
 
             <Route
-              path="/products/:productSlug"
+              path="/products/:id"
               element={<ProductDetail />}
             />
 
@@ -160,7 +163,7 @@ function App() {
 
             <Route
               path="/consulting/:id"
-              element={<Consulting />}
+              element={<ConsultingDetail />}
             />
 
             {/* =================================================
@@ -186,13 +189,17 @@ function App() {
               element={<Industries />}
             />
 
-            <Route
-              path="/industry/:id"
-              element={<IndustryDetail />}
-            />
+            {/* Main industry detail URL */}
 
             <Route
               path="/industries/:id"
+              element={<IndustryDetail />}
+            />
+
+            {/* Backward-compatible singular URL */}
+
+            <Route
+              path="/industry/:id"
               element={<IndustryDetail />}
             />
 
@@ -267,13 +274,15 @@ function App() {
           ================================================= */}
 
           <FloatingContactBtn />
+
           <FloatingChatbot />
 
         </BrowserRouter>
 
       </TooltipProvider>
+
     </QueryClientProvider>
   );
-}
+};
 
 export default App;

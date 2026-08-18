@@ -1,592 +1,734 @@
-import { 
-  Hotel, Heart, Building2, ShoppingBag, GraduationCap, 
-  Home, Factory, Truck, Gavel, Cpu, Wheat, TrendingUp, Sparkles 
+import {
+  Landmark,
+  HeartPulse,
+  ShoppingBag,
+  Car,
+  GraduationCap,
+  Building2,
+  Home,
+  Truck,
+  Hotel,
+  Rocket,
 } from "lucide-react";
 
-export const industries = [
+export interface IndustryData {
+  slug: string;
+  number: string;
+  title: string;
+  shortTitle: string;
+  tagline: string;
+  description: string;
+  icon: any;
+  challenges: string[];
+  solutions: string[];
+  capabilities: {
+    title: string;
+    description: string;
+  }[];
+  benefits: string[];
+  useCases: string[];
+}
+
+const industriesData: IndustryData[] = [
   {
-    id: "hospitality",
-    title: "Hospitality",
-    subtitle: "Enterprise-Grade Autonomous Hotel Ecosystem",
-    description: "A monolithic, cloud-native hospitality operating system that leverages deep learning and IoT orchestration to automate end-to-end hotel logistics.",
-    longDescription: "AI Chieftain represents the zenith of hospitality technology, functioning not merely as a management tool but as the central autonomic nervous system for enterprise-grade properties. Built upon a microservices architecture, it decouples the traditional monolith of hotel operations into scalable, independent modules—housekeeping, concierge, inventory, and energy management—all orchestrated by a central AI core.\n\nAt its heart lies a proprietary Predictive Intent Engine (PIE) built on TensorFlow, which aggregates petabytes of historical guest data, local event APIs, and weather patterns to forecast guest needs with 94% accuracy before a request is even voiced. This allows for hyper-personalized experiences, such as pre-adjusting room climate via IoT protocols (MQTT/CoAP) based on the guest's known preferences from previous stays across global properties.\n\nThe platform supports a headless commerce structure, allowing for seamless API-first integrations with third-party vendors, from robotic butler services to automated valet systems. By utilizing edge computing nodes within the property, AI Chieftain processes sensitive biometric data for contactless check-ins locally, ensuring GDPR/CCPA compliance while reducing latency to microseconds. It transforms the physical hotel into a responsive, digital entity that self-optimizes for energy consumption, staff allocation, and revenue maximization in real-time.",
-    industry: "hospitality",
-    service: "enterprise-ai-solutions",
-    url: "https://webisdomtech.com/contact",
-    category: "Hospitality AI Infrastructure",
-    status: "Live Platform (Enterprise)",
-    icon: Hotel,
-    image: "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6",
-    features: [
-      "Autonomous Room Allocation with Fuzzy Logic",
-      "Real-time Sentiment Analysis via NLP Transformers",
-      "IoT Mesh Network Orchestration (Zigbee/Z-Wave)",
-      "Predictive Maintenance for HVAC & Utilities",
-      "Biometric & Geofenced Contactless Check-in",
-      "Robotic Process Automation (RPA) for Auditing"
+    slug: "bfsi",
+    number: "01",
+    title: "BFSI",
+    shortTitle: "Banking, Financial Services & Insurance",
+    tagline: "Build smarter, more secure financial experiences.",
+    description:
+      "Transform banking, financial services, and insurance operations with AI, automation, data, and modern digital technologies designed for secure and intelligent financial ecosystems.",
+    icon: Landmark,
+
+    challenges: [
+      "Legacy financial systems",
+      "Increasing regulatory requirements",
+      "Fraud and security risks",
+      "Complex customer journeys",
+      "Manual operational processes",
+      "Fragmented financial data",
     ],
-    technologies: ["Deep Learning (CNNs/RNNs)", "GraphQL APIs", "Edge Computing", "MQTT/CoAP", "React Native", "Kubernetes"],
-    benefits: ["38% Reduction in OpEx via Automation", "Sub-second Latency in Guest Requests", "99.99% Uptime SLA", "Carbon Footprint Reduction via Smart Energy"],
-    useCases: ["Luxury Mega-Resorts", "Global Hotel Chains", "Smart Cities Hospitality"],
-    stats: ["30% Lower OpEx", "4.8/5 Avg Rating", "200ms Response Time"],
-    integrations: ["Oracle Opera OWS", "Salesforce HEDA", "SAP HANA", "Lutron IoT"],
-    testimonials: [
-      {
-        name: "Sarah J.",
-        role: "Global VP of Operations, Marriott International",
-        quote: "The scalability of AI Chieftain's microservices architecture allowed us to deploy complex IoT automations across 40 properties in under a quarter.",
-        avatar: "https://randomuser.me/api/portraits/women/44.jpg"
-      }
+
+    solutions: [
+      "AI-powered customer experiences",
+      "Intelligent document processing",
+      "Fraud and risk analytics",
+      "Process automation",
+      "Digital banking platforms",
+      "Data and business intelligence",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "How does the system handle API rate limits with legacy PMS like Oracle Opera?",
-        a: "We utilize an intelligent middleware layer with leaky bucket algorithms to throttle requests and cache non-critical data (Redis), ensuring we never hit the API limits of legacy OWS interfaces."
+        title: "AI & Intelligent Automation",
+        description:
+          "Automate financial workflows and use AI to improve productivity, decision-making, and customer experiences.",
       },
       {
-        q: "What is the security protocol for biometric data storage?",
-        a: "All biometric data is tokenized using SHA-256 hashing and stored in isolated cold storage buckets. We employ Zero Trust Architecture (ZTA) requiring mutual TLS (mTLS) for all internal communications."
-      }
-    ]
-  },
-  {
-    id: "fintech",
-    title: "Fintech",
-    subtitle: "High-Frequency Financial Intelligence & Governance",
-    description: "Algorithmic banking automation and fraud detection systems built for sub-millisecond auditing and regulatory compliance.",
-    longDescription: "Our Fintech Intelligence layer functions as a decentralized security and audit engine for institutional finance. By utilizing Graph Neural Networks (GNNs), the system maps intricate relationships between millions of transactional nodes in real-time to detect 'smurfing' and complex money laundering patterns that traditional systems fail to flag. \n\nThe architecture is built on a gRPC-powered backbone, ensuring that high-frequency transaction auditing occurs with sub-millisecond latency. To maintain total data integrity, we implement Zero-Knowledge Proof (ZKP) protocols, allowing for robust identity and transaction verification without exposing sensitive PII to the central network. \n\nThe platform integrates Hyperledger Fabric for immutable audit trails and uses Apache Kafka for high-throughput event streaming. This allows banks to move from batch-based auditing to a continuous, real-time governance model. By automating the entire KYC/AML lifecycle with biometric liveness detection and OCR, we reduce customer onboarding friction by 60% while strictly adhering to global mandates like GDPR, CCPA, and PSD2.",
-    industry: "finance",
-    service: "algorithmic-governance",
-    url: "https://webisdomtech.com/contact",
-    category: "Financial Intelligence Unit",
-    status: "Enterprise Live",
-    icon: Building2,
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
-    features: [
-      "GNN-based Fraud Pattern Mapping",
-      "Automated KYC/AML with Biometric OCR",
-      "Real-time High-Frequency Auditing",
-      "Zero-Knowledge Proof (ZKP) Data Privacy",
-      "Smart Contract-based Escrow Logic",
-      "Predictive Liquidity Forecasting"
-    ],
-    technologies: ["Hyperledger Fabric", "Apache Kafka", "gRPC", "PyTorch", "Rust", "PostgreSQL"],
-    benefits: ["99.9% Fraud Detection Accuracy", "60% Reduction in KYC Costs", "Bank-Grade Security compliance", "Sub-millisecond Transaction Auditing"],
-    useCases: ["Investment Banking", "Digital Neo-Banks", "Global Remittance Hubs"],
-    stats: ["99.9% Accuracy", "Bank-Grade Sec", "Instant KYC"],
-    integrations: ["Stripe Connect", "Plaid API", "SWIFT gpi", "Bloomberg Terminal"],
-    testimonials: [
-      {
-        name: "Marcus Chen",
-        role: "Chief Risk Officer, NeoBank Global",
-        quote: "The GNN fraud mapping identified a $2M laundering ring within the first week that our previous systems missed entirely.",
-        avatar: "https://randomuser.me/api/portraits/men/32.jpg"
-      }
-    ],
-    faqs: [
-      {
-        q: "Is the system ISO 20022 compliant?",
-        a: "Yes, our message parser is built to handle the latest ISO 20022 standards for global electronic data interchange between financial institutions."
+        title: "Risk & Fraud Intelligence",
+        description:
+          "Analyze transactions, customer behavior, and operational data to identify risks and suspicious activity.",
       },
       {
-        q: "How do you ensure data sovereignty in the cloud?",
-        a: "We deploy localized edge clusters using Kubernetes, ensuring that PII never leaves its regional jurisdiction while syncing anonymized telemetry to the core."
-      }
-    ]
+        title: "Digital Financial Experiences",
+        description:
+          "Create seamless digital experiences for banking, insurance, lending, and financial services customers.",
+      },
+      {
+        title: "Document Intelligence",
+        description:
+          "Process financial documents, forms, applications, and KYC information using intelligent automation.",
+      },
+    ],
+
+    benefits: [
+      "Improve customer experience",
+      "Reduce operational costs",
+      "Strengthen security",
+      "Accelerate financial processes",
+      "Improve decision-making",
+      "Increase operational efficiency",
+    ],
+
+    useCases: [
+      "KYC automation",
+      "Loan processing",
+      "Fraud detection",
+      "Insurance claims",
+      "Customer analytics",
+      "Financial reporting",
+    ],
   },
+
   {
-    id: "healthcare",
+    slug: "healthcare",
+    number: "02",
     title: "Healthcare",
-    subtitle: "Clinical Grade Diagnostic Intelligence",
-    description: "Deep learning medical imaging and patient triage systems designed for life-critical diagnostic precision.",
-    longDescription: "This Clinical Intelligence core serves as a HIPAA-compliant 'diagnostic brain' for modern medical institutions. By leveraging Convolutional Neural Networks (CNNs) trained on millions of verified DICOM images, the platform assists radiologists in identifying micro-anomalies in MRI and CT scans with superhuman sensitivity. \n\nBeyond imaging, the system functions as a sophisticated patient triage orchestrator. It uses BioBERT to parse unstructured clinical notes and real-time vitals, predicting patient deterioration hours before symptoms manifest. This proactive approach significantly reduces ICU readmission rates and optimizes hospital resources. \n\nThe architecture utilizes Federated Learning, allowing models to learn from diverse hospital data sets without ever moving sensitive patient records outside the hospital’s secure firewall. By integrating directly with EHR systems like Epic and Cerner via HL7 FHIR protocols, the platform reduces the 'clicks-per-patient' burden on staff, effectively combating physician burnout while elevating the standard of precision medicine.",
-    industry: "healthcare",
-    service: "clinical-ai-diagnostics",
-    url: "https://webisdomtech.com/contact",
-    category: "Medical AI Core",
-    status: "Beta (Clinical)",
-    icon: Heart,
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef",
-    features: [
-      "CNN-based Computer Vision Diagnostics",
-      "Real-time Smart Triage Analytics",
-      "Pharma R&D Molecular Simulation",
-      "Federated Learning Data Privacy",
-      "Automated Patient Flow Orchestration",
-      "Predictive EHR Data Mining"
+    shortTitle: "Healthcare & Life Sciences",
+    tagline: "Make healthcare more connected, intelligent, and accessible.",
+    description:
+      "Use AI, automation, data, and digital platforms to improve healthcare operations, patient experiences, clinical workflows, and organizational efficiency.",
+    icon: HeartPulse,
+
+    challenges: [
+      "Fragmented healthcare data",
+      "Administrative workload",
+      "Complex patient journeys",
+      "Manual documentation",
+      "Operational inefficiencies",
+      "Growing demand for digital healthcare",
     ],
-    technologies: ["DICOM", "BioBERT", "Nvidia Clara", "PyTorch", "FastAPI", "Docker"],
-    benefits: ["94% Diagnostic Sensitivity", "30% Faster Patient Triage", "HIPAA/GDPR Full Compliance", "Significant Reduction in Physician Burnout"],
-    useCases: ["Multi-Specialty Hospitals", "Diagnostic Imaging Labs", "Pharmaceutical Research"],
-    stats: ["94% Sensitivity", "HIPAA Ready", "30% Faster Triage"],
-    integrations: ["Epic Systems", "Cerner Millennium", "Philips HealthSuite", "Microsoft Cloud for Healthcare"],
-    testimonials: [
-      {
-        name: "Dr. Aris Thorne",
-        role: "Director of Radiology, Mayo Clinic",
-        quote: "The CNN-based analysis has cut our preliminary screening time by 50%, allowing us to prioritize critical cases with surgical precision.",
-        avatar: "https://randomuser.me/api/portraits/men/45.jpg"
-      }
+
+    solutions: [
+      "Patient engagement platforms",
+      "Healthcare automation",
+      "AI-powered assistants",
+      "Document intelligence",
+      "Healthcare analytics",
+      "Digital workflow platforms",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "Does the AI replace the radiologist's decision?",
-        a: "No, it functions as a Class II Clinical Decision Support tool, highlighting areas of interest for human-in-the-loop verification."
+        title: "Patient Experience",
+        description:
+          "Create connected digital experiences that make appointments, communication, and healthcare interactions easier.",
       },
       {
-        q: "How do you handle unstructured doctor notes?",
-        a: "We use a fine-tuned BioBERT model that recognizes medical entities and clinical relationships with 96% accuracy."
-      }
-    ]
-  },
-  {
-    id: "tech",
-    title: "Technology",
-    subtitle: "Autonomous Engineering & Agentic Workflows",
-    description: "Dev Tools and Autonomous Agents designed to eliminate technical debt and automate cloud orchestration.",
-    longDescription: "Our Technology suite represents the shift toward 'Agentic Engineering.' It deploys autonomous coding agents and secure cloud migration tools that utilize Large Language Models (LLMs) to refactor legacy codebases in real-time. By integrating directly into the CI/CD pipeline, the system identifies and patches security vulnerabilities before they reach production.\n\nThe core architecture is built on Rust for high-performance memory safety and utilizes Kubernetes for self-healing infrastructure orchestration. The platform’s Zero-Trust module monitors lateral movement within clusters, using behavioral heuristics to block zero-day threats. \n\nFor engineering leads, the platform provides a 'Technical Debt Heatmap,' highlighting architectural bottlenecks and suggesting optimized refactoring paths. It empowers development teams to achieve 10x velocity by automating the 'drudge work' of unit testing, documentation, and infrastructure provisioning, allowing humans to focus on high-level system design and creative problem-solving.",
-    industry: "technology",
-    service: "agentic-workflows",
-    url: "https://webisdomtech.com/contact",
-    category: "Engineering Intelligence",
-    status: "Enterprise Tool",
-    icon: Cpu,
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475",
-    features: [
-      "LLM-based Automated Code Refactoring",
-      "Zero-Trust Behavioral Cybersecurity",
-      "Autonomous DevOps Agentic Orchestration",
-      "Cloud-Native Self-Healing Clusters",
-      "Automated SAST/DAST Scanning",
-      "Predictive Scaling for Microservices"
-    ],
-    technologies: ["Llama 3", "Kubernetes", "Terraform", "Rust", "Go", "Prometheus"],
-    benefits: ["10x Increase in Coding Velocity", "Zero Technical Debt Architecture", "Auto-Scaling Infrastructure Efficiency", "90% Reduction in Security Patches Time"],
-    useCases: ["SaaS Enterprises", "Cybersecurity Firms", "Cloud Infrastructure Providers"],
-    stats: ["10x Speed", "Zero Debt", "Auto-Scale"],
-    integrations: ["GitHub Enterprise", "AWS CloudFormation", "Jira Software", "Jenkins CI"],
-    testimonials: [
-      {
-        name: "Kevin L.",
-        role: "CTO, CloudScale Inc",
-        quote: "Our technical debt plummeted by 60% after we let the agents handle the legacy refactoring and documentation tasks.",
-        avatar: "https://randomuser.me/api/portraits/men/22.jpg"
-      }
-    ],
-    faqs: [
-      {
-        q: "How does the AI ensure the code it generates is secure?",
-        a: "Every PR generated by an agent is automatically passed through a sandbox environment with integrated SAST/DAST scanners."
+        title: "Healthcare Automation",
+        description:
+          "Automate repetitive administrative workflows and reduce manual effort across healthcare operations.",
       },
       {
-        q: "Can it manage multi-cloud deployments?",
-        a: "Yes, our agents are Terraform-native and can orchestrate resources across AWS, Azure, and GCP simultaneously."
-      }
-    ]
-  },
-  {
-    id: "manufacturing",
-    title: "Manufacturing",
-    subtitle: "Industry 4.0 Predictive Orchestration",
-    description: "IoT-driven industrial automation and predictive maintenance for lights-out manufacturing environments.",
-    longDescription: "Our Manufacturing OS is the primary driver for 'lights-out' factory operations. By creating a high-fidelity Digital Twin of the production floor, the system allows for real-time simulation and optimization of AGV (Automated Guided Vehicle) paths and robotic arm duty cycles.\n\nThe platform utilizes Edge AI nodes to process high-frequency vibration and thermal data from PLC systems, predicting bearing failures or motor overheating up to 21 days in advance. Vision-based quality control (QC) modules use OpenCV to inspect components at sub-millimeter precision at speeds exceeding 500 units per minute. \n\nThe system integrates directly with SAP S/4HANA to sync production output with global supply chain demand, ensuring just-in-time (JIT) delivery without overstocking. This is a fully responsive industrial ecosystem that reduces energy consumption by 20% through smart load-balancing and eliminates the 'black box' of legacy manufacturing through granular, real-time data visibility.",
-    industry: "manufacturing",
-    service: "industrial-automation",
-    url: "https://webisdomtech.com/contact",
-    category: "Industrial Automation",
-    status: "Live Deployment",
-    icon: Factory,
-    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158",
-    features: [
-      "Predictive Maintenance for Machinery",
-      "High-Precision Vision-Based QC",
-      "Digital Twin Production Simulation",
-      "AGV Fleet & Path Optimization",
-      "Smart Load-Balancing Energy Grid",
-      "Real-time OEE Dashboarding"
-    ],
-    technologies: ["Edge AI", "InfluxDB", "OpenCV", "Digital Twins", "MQTT", "Python"],
-    benefits: ["40% Reduction in Unscheduled Downtime", "99.8% QC Inspection Accuracy", "20% Total Energy Savings", "Optimized Throughput via AGV Routing"],
-    useCases: ["Automotive Assembly", "Semiconductor Fabrication", "Consumer Electronics"],
-    stats: ["40% Savings", "Smart Factory", "99.8% QC"],
-    integrations: ["SAP S/4HANA", "Siemens PLC S7", "Azure IoT Hub", "Rockwell Automation"],
-    testimonials: [
-      {
-        name: "Elena Rodriguez",
-        role: "Head of Automation, Tesla Giga Berlin",
-        quote: "The predictive maintenance module reduced our downtime by 45%, saving us millions in potential production losses.",
-        avatar: "https://randomuser.me/api/portraits/women/65.jpg"
-      }
-    ],
-    faqs: [
-      {
-        q: "Will this work with 20-year-old machinery?",
-        a: "Yes, we use a Modbus-to-MQTT bridge that allows modern AI logic to interact with legacy PLC controllers."
+        title: "Healthcare Intelligence",
+        description:
+          "Turn healthcare data into actionable insights for operational and strategic decision-making.",
       },
       {
-        q: "Is the data processed on-site or in the cloud?",
-        a: "Critical QC and safety logic are processed at the Edge (on-site) to ensure <5ms latency, while analytics are synced to the cloud."
-      }
-    ]
+        title: "Digital Health Platforms",
+        description:
+          "Build scalable digital platforms that connect patients, providers, workflows, and information.",
+      },
+    ],
+
+    benefits: [
+      "Improve patient experience",
+      "Reduce administrative workload",
+      "Increase operational efficiency",
+      "Improve data accessibility",
+      "Enable faster decision-making",
+      "Scale digital healthcare services",
+    ],
+
+    useCases: [
+      "Patient engagement",
+      "Appointment automation",
+      "Healthcare analytics",
+      "Medical document processing",
+      "Support automation",
+      "Digital health platforms",
+    ],
   },
+
   {
-    id: "retail",
+    slug: "retail",
+    number: "03",
     title: "Retail",
-    subtitle: "Hyper-Personalized Consumer Intelligence",
-    description: "E-commerce optimization and marketing AI for personalization at scale across omnichannel touchpoints.",
-    longDescription: "Our Retail Intelligence suite bridges the gap between physical storefronts and digital e-commerce through a unified 'Customer 360' data model. By utilizing Reinforcement Learning (RL), the system dynamically optimizes pricing and inventory across thousands of SKUs in real-time, responding to competitor shifts and local demand surges. \n\nIn-store computer vision heatmaps analyze shopper dwell times and product engagement, providing actionable insights for floor layout optimization. The platform's 'Predictive Cart' feature uses temporal modeling to anticipate a customer's next purchase with 88% accuracy, triggering hyper-personalized marketing through headless commerce APIs. \n\nWith a Snowflake-backed analytics engine, retailers can perform sub-second queries on petabytes of transaction data. This is a comprehensive commerce engine that transforms retail from a reactive sales model into a proactive, data-driven experience that builds long-term brand loyalty while maximizing conversion lift.",
-    industry: "retail",
-    service: "consumer-intelligence",
-    url: "https://webisdomtech.com/contact",
-    category: "Consumer Intelligence",
-    status: "Live Platform",
+    shortTitle: "Retail & Consumer",
+    tagline: "Create smarter retail experiences from discovery to delivery.",
+    description:
+      "Help retailers use AI, data, automation, and digital platforms to understand customers, optimize operations, and deliver personalized experiences.",
     icon: ShoppingBag,
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8",
-    features: [
-      "Temporal Trend Prediction Models",
-      "Dynamic Pricing & Markdown Optimization",
-      "Real-time Stock & Inventory Sync",
-      "Loyalty AI & Churn Prediction",
-      "In-store Vision Heatmapping",
-      "Omnichannel Personalization Engine"
+
+    challenges: [
+      "Changing customer expectations",
+      "Inventory complexity",
+      "Customer retention",
+      "Fragmented customer data",
+      "Operational inefficiencies",
+      "Competitive digital markets",
     ],
-    technologies: ["Reinforcement Learning", "Python", "Snowflake", "React", "Node.js", "Redis"],
-    benefits: ["15% Increase in Average Order Value", "25% Higher Conversion Rates", "Automated Marketing ROI Maximization", "Near-Zero Out-of-Stock Scenarios"],
-    useCases: ["Fashion E-commerce", "Big-Box Retailers", "Direct-to-Consumer Brands"],
-    stats: ["Higher AOV", "25% Conversion", "Auto-Ads"],
-    integrations: ["Shopify Plus", "Salesforce Marketing Cloud", "Adobe Commerce", "NetSuite"],
-    testimonials: [
-      {
-        name: "James Watson",
-        role: "Director of Retail, Nike",
-        quote: "Our conversion rates jumped 25% after implementing the RL pricing engine across our global e-commerce sites.",
-        avatar: "https://randomuser.me/api/portraits/men/67.jpg"
-      }
+
+    solutions: [
+      "AI customer intelligence",
+      "Personalized recommendations",
+      "Retail analytics",
+      "Inventory intelligence",
+      "Customer support automation",
+      "Digital commerce platforms",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "How does the pricing engine avoid 'race to the bottom'?",
-        a: "Users can set 'Price Floors' and 'Brand Integrity Rules' that the AI must respect while optimizing for volume."
+        title: "Customer Intelligence",
+        description:
+          "Understand customer behavior and preferences to create more relevant retail experiences.",
       },
       {
-        q: "Is shopper privacy maintained in-store?",
-        a: "Yes, our vision system uses skeletal tracking that anonymizes faces, storing only movement patterns to ensure GDPR compliance."
-      }
-    ]
+        title: "Retail Automation",
+        description:
+          "Automate repetitive retail processes across customer service, operations, and commerce.",
+      },
+      {
+        title: "Data & Analytics",
+        description:
+          "Transform sales, customer, and operational data into actionable retail intelligence.",
+      },
+      {
+        title: "Digital Commerce",
+        description:
+          "Build connected digital experiences across websites, applications, and customer touchpoints.",
+      },
+    ],
+
+    benefits: [
+      "Improve customer engagement",
+      "Increase operational efficiency",
+      "Improve personalization",
+      "Optimize inventory",
+      "Increase customer retention",
+      "Enable data-driven decisions",
+    ],
+
+    useCases: [
+      "Product recommendations",
+      "Customer analytics",
+      "Inventory management",
+      "Retail chatbots",
+      "Demand forecasting",
+      "Digital commerce",
+    ],
   },
+
   {
-    id: "education",
+    slug: "automotive",
+    number: "04",
+    title: "Automotive",
+    shortTitle: "Automotive & Mobility",
+    tagline: "Drive the next generation of connected mobility.",
+    description:
+      "Enable automotive organizations to modernize operations, improve customer experiences, and build intelligent connected mobility solutions.",
+    icon: Car,
+
+    challenges: [
+      "Complex supply chains",
+      "Connected vehicle ecosystems",
+      "Changing customer expectations",
+      "Manufacturing complexity",
+      "Large operational datasets",
+      "Legacy technology",
+    ],
+
+    solutions: [
+      "Connected mobility platforms",
+      "AI-powered analytics",
+      "Manufacturing automation",
+      "Customer intelligence",
+      "Supply chain analytics",
+      "Digital automotive experiences",
+    ],
+
+    capabilities: [
+      {
+        title: "Connected Mobility",
+        description:
+          "Build intelligent digital experiences connecting vehicles, customers, services, and operational systems.",
+      },
+      {
+        title: "Manufacturing Intelligence",
+        description:
+          "Use AI and analytics to improve production visibility, quality, and operational efficiency.",
+      },
+      {
+        title: "Supply Chain Intelligence",
+        description:
+          "Improve visibility across suppliers, logistics, inventory, and automotive operations.",
+      },
+      {
+        title: "Customer Experience",
+        description:
+          "Create personalized digital experiences across vehicle sales, servicing, and ownership journeys.",
+      },
+    ],
+
+    benefits: [
+      "Improve operational visibility",
+      "Optimize manufacturing",
+      "Improve customer experience",
+      "Reduce process complexity",
+      "Improve supply chain efficiency",
+      "Accelerate digital innovation",
+    ],
+
+    useCases: [
+      "Connected vehicles",
+      "Manufacturing analytics",
+      "Supply chain optimization",
+      "Dealer platforms",
+      "Customer intelligence",
+      "Predictive maintenance",
+    ],
+  },
+
+  {
+    slug: "education",
+    number: "05",
     title: "Education",
-    subtitle: "Adaptive Cognitive Learning Architectures",
-    description: "EdTech platforms that adapt to individual cognitive load and learning styles using generative AI.",
-    longDescription: "Our EdTech platform is built on an 'Adaptive Cognitive Engine' that personalizes curriculum in real-time. Utilizing GPT-4 and Vector Databases (Pinecone), the system creates a unique knowledge graph for every student, identifying specific conceptual gaps and delivering customized content to bridge them. \n\nIt utilizes Natural Language Processing (NLP) to grade complex essays and provide instant, high-fidelity feedback, reducing the administrative burden on educators by 50%. The platform includes 'Success Modeling' which uses predictive analytics to flag students at risk of falling behind, allowing for early intervention. \n\nBy integrating with Canvas and Moodle via GraphQL, it ensures a seamless flow of data across existing school infrastructures. This is not just a digital textbook; it is a personalized tutor for every student on earth, designed to maximize retention by aligning content with an individual's specific cognitive load and learning pace.",
-    industry: "education",
-    service: "adaptive-edtech",
-    url: "https://webisdomtech.com/contact",
-    category: "EdTech AI Engine",
-    status: "Enterprise Tool",
+    shortTitle: "Education & Learning",
+    tagline: "Build intelligent learning experiences for a connected world.",
+    description:
+      "Transform education through AI, digital learning platforms, analytics, automation, and personalized technology experiences.",
     icon: GraduationCap,
-    image: "https://images.unsplash.com/photo-1523050338692-7b835a07733f",
-    features: [
-      "Cognitive Load Adaptive Engine",
-      "Automated Semantic Grading",
-      "Predictive Student Success Modeling",
-      "AI-driven Plagiarism & Logic Detection",
-      "Dynamic Content Generation",
-      "Personalized Knowledge Graphs"
+
+    challenges: [
+      "Personalized learning needs",
+      "Administrative workload",
+      "Fragmented learning systems",
+      "Student engagement",
+      "Learning performance tracking",
+      "Growing digital education demand",
     ],
-    technologies: ["GPT-4", "Vector Databases", "Pinecone", "GraphQL", "Python", "Next.js"],
-    benefits: ["45% Increase in Knowledge Retention", "Instant, High-Fidelity Feedback", "50% Reduction in Teacher Admin Load", "Equitable Grading via Ethical AI"],
-    useCases: ["Higher Education Universities", "K-12 Private Institutions", "Corporate Upskilling"],
-    stats: ["24/7 Tutoring", "Fair Grading", "Adaptive Path"],
-    integrations: ["Canvas LMS", "Moodle", "Google Classroom", "Blackboard"],
-    testimonials: [
-      {
-        name: "Dr. Linda Miller",
-        role: "Dean of EdTech, Stanford",
-        quote: "The adaptive pathing increased student retention by 45% in our pilot STEM courses compared to standard curricula.",
-        avatar: "https://randomuser.me/api/portraits/women/11.jpg"
-      }
+
+    solutions: [
+      "AI learning assistants",
+      "Learning management platforms",
+      "Student analytics",
+      "Education automation",
+      "Digital classrooms",
+      "Personalized learning systems",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "How do you prevent AI hallucinations in learning content?",
-        a: "We use RAG (Retrieval-Augmented Generation) constrained to verified, peer-reviewed textbook datasets."
+        title: "Digital Learning",
+        description:
+          "Create engaging digital learning experiences for students, employees, and educational organizations.",
       },
       {
-        q: "Does it support offline learning?",
-        a: "Yes, our mobile app caches core learning modules for use in low-bandwidth environments, syncing progress once online."
-      }
-    ]
-  },
-  {
-    id: "agtech",
-    title: "AgriTech",
-    subtitle: "Precision Agriculture & Satellite Intelligence",
-    description: "Smart Farming and Drone orchestration for yield prediction and resource waste reduction.",
-    longDescription: "Our AgriTech platform transforms the traditional farm into a high-precision digital operation. It utilizes multispectral satellite imagery and drone-based computer vision to monitor crop health at the leaf level, identifying nutrient deficiencies and pest outbreaks before they are visible to the human eye. \n\nThe core engine is a 'Soil Intelligence' model that processes data from IoT sensors to optimize fertilizer application and irrigation, reducing water waste by 30%. Yield forecasts are generated using complex climate models and historical yield data, allowing farmers to predict harvest timing and volume with 95% accuracy. \n\nBuilt on a local mesh network, the system ensures that automated tractors and irrigation valves can operate even in areas without cellular coverage. This is a sustainable, 'data-first' approach to farming that maximizes output while minimizing the environmental footprint of modern agriculture.",
-    industry: "agriculture",
-    service: "precision-agri",
-    url: "https://webisdomtech.com/contact",
-    category: "Agriculture AI",
-    status: "Beta Access",
-    icon: Wheat,
-    image: "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2",
-    features: [
-      "Real-time Soil Nutrient Analysis",
-      "95% Accurate Yield Forecasting",
-      "Autonomous Drone Crop Monitoring",
-      "Smart Variable-Rate Irrigation",
-      "Pest & Disease Computer Vision",
-      "Carbon Sequestration Tracking"
-    ],
-    technologies: ["Computer Vision", "GIS Data", "TensorFlow", "IoT Sensors", "Drones", "Edge Computing"],
-    benefits: ["25% Higher Annual Yield", "30% Reduction in Water Waste", "Early Outbreak Detection", "Optimized Harvesting Timelines"],
-    useCases: ["Large-Scale Commercial Farms", "Sustainable Ag Initiatives", "Agricultural Insurance"],
-    stats: ["Higher Yield", "30% Less Water", "Crop Health"],
-    integrations: ["John Deere Operations Center", "Climate FieldView", "ESRI ArcGIS", "IBM Environmental Intelligence"],
-    testimonials: [
-      {
-        name: "Frank B.",
-        role: "Owner, GreenValley Farms",
-        quote: "The early disease detection saved our soy crop from a fungal outbreak that would have cost us $500k in losses.",
-        avatar: "https://randomuser.me/api/portraits/men/34.jpg"
-      }
-    ],
-    faqs: [
-      {
-        q: "What is the range of the drone monitoring?",
-        a: "Our autonomous drones can cover up to 500 acres on a single charge with sub-centimeter resolution."
+        title: "AI Learning Assistants",
+        description:
+          "Provide intelligent support to learners through AI-powered conversational experiences.",
       },
       {
-        q: "How deep do the soil sensors go?",
-        a: "Standard probes measure at 10cm, 30cm, and 60cm depths to provide a full root-zone moisture and nutrient profile."
-      }
-    ]
-  },
-  {
-    id: "logistics",
-    title: "Logistics",
-    subtitle: "Autonomous Supply Chain Orchestration",
-    description: "Supply Chain and Fleet Management systems utilizing genetic algorithms for global routing efficiency.",
-    longDescription: "Our Logistics platform is a high-performance orchestration engine for global supply chains. It utilizes Genetic Algorithms to solve the 'traveling salesman' problem in real-time, optimizing multi-modal routes (sea, air, and land) while accounting for port congestion, fuel prices, and weather volatility. \n\nThe platform features 'Connected Warehouse' logic, where AI agents manage inventory placement to minimize robotic travel time and maximize picking efficiency. Fleet health is monitored via Kafka-streamed telemetry from vehicle CAN-bus systems, enabling predictive maintenance that reduces on-road breakdowns by 40%. \n\nBy integrating with global customs APIs and shipping carriers via Docker-containerized microservices, the platform provides 100% end-to-end visibility. It is a resilient, self-optimizing system that turns logistics from a cost center into a competitive advantage by ensuring 'zero-latency' delivery across the entire global network.",
-    industry: "logistics",
-    service: "supply-chain-orchestration",
-    url: "https://webisdomtech.com/contact",
-    category: "Supply Chain AI",
-    status: "Enterprise Tool",
-    icon: Truck,
-    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d",
-    features: [
-      "Dynamic Genetic Route Optimization",
-      "Predictive Fleet Health Monitoring",
-      "Automated Warehouse Logic",
-      "Real-time Demand Forecasting",
-      "Cold-Chain Thermal Tracking",
-      "Last-Mile Delivery Analytics"
-    ],
-    technologies: ["Genetic Algorithms", "Kafka", "Google Maps API", "Docker", "Kubernetes", "Rust"],
-    benefits: ["20% Reduction in Fuel Costs", "Zero Delivery Latency Orchestration", "40% Decrease in Fleet Downtime", "Total Supply Chain Visibility"],
-    useCases: ["Global Shipping Carriers", "Third-Party Logistics (3PL)", "E-commerce Fulfillment Centers"],
-    stats: ["On-Time Deliv", "Fuel Savings", "Real-Time"],
-    integrations: ["FedEx API", "SAP SCM", "Oracle Logfire", "Maersk API"],
-    testimonials: [
-      {
-        name: "Suresh P.",
-        role: "VP Supply Chain, DHL",
-        quote: "The route optimization engine reduced our fuel consumption by 20% in the first six months of deployment.",
-        avatar: "https://randomuser.me/api/portraits/men/52.jpg"
-      }
-    ],
-    faqs: [
-      {
-        q: "Can it handle multi-modal shipping (Sea + Land)?",
-        a: "Yes, our engine calculates optimal transfer points and dwell times at ports to ensure seamless modal transitions."
+        title: "Learning Analytics",
+        description:
+          "Track engagement, performance, and learning outcomes through actionable analytics.",
       },
       {
-        q: "How does it handle sudden weather disruptions?",
-        a: "The system reroutes shipments in real-time based on live NOAA and international weather feeds, notifying all stakeholders instantly."
-      }
-    ]
+        title: "Education Automation",
+        description:
+          "Automate administrative workflows and reduce repetitive tasks for education teams.",
+      },
+    ],
+
+    benefits: [
+      "Improve learner engagement",
+      "Personalize learning",
+      "Reduce administrative work",
+      "Improve learning visibility",
+      "Scale digital education",
+      "Create better learning outcomes",
+    ],
+
+    useCases: [
+      "Learning management",
+      "AI tutors",
+      "Student analytics",
+      "Digital classrooms",
+      "Online courses",
+      "Education automation",
+    ],
   },
+
   {
-    id: "real-estate",
+    slug: "government",
+    number: "06",
+    title: "Government",
+    shortTitle: "Government & Public Sector",
+    tagline: "Modernize public services through intelligent technology.",
+    description:
+      "Help government organizations create accessible, efficient, secure, and citizen-focused digital services using AI, automation, data, and modern technology.",
+    icon: Building2,
+
+    challenges: [
+      "Legacy government systems",
+      "Large-scale service delivery",
+      "Manual processes",
+      "Data fragmentation",
+      "Citizen expectations",
+      "Security and compliance",
+    ],
+
+    solutions: [
+      "Citizen service platforms",
+      "Government automation",
+      "Document intelligence",
+      "Public sector analytics",
+      "Digital service platforms",
+      "AI-powered assistance",
+    ],
+
+    capabilities: [
+      {
+        title: "Citizen Experience",
+        description:
+          "Build accessible digital services that make government interactions easier for citizens.",
+      },
+      {
+        title: "Public Sector Automation",
+        description:
+          "Automate high-volume government processes and reduce administrative workloads.",
+      },
+      {
+        title: "Government Data Intelligence",
+        description:
+          "Connect and analyze public sector data to improve planning and decision-making.",
+      },
+      {
+        title: "Digital Modernization",
+        description:
+          "Modernize legacy platforms and create scalable digital government infrastructure.",
+      },
+    ],
+
+    benefits: [
+      "Improve citizen services",
+      "Reduce administrative workload",
+      "Modernize legacy systems",
+      "Improve transparency",
+      "Increase operational efficiency",
+      "Enable data-driven governance",
+    ],
+
+    useCases: [
+      "Citizen portals",
+      "Document processing",
+      "Government analytics",
+      "Digital services",
+      "Public support",
+      "Workflow automation",
+    ],
+  },
+
+  {
+    slug: "real-estate",
+    number: "07",
     title: "Real Estate",
-    subtitle: "Data-Driven PropTech Intelligence",
-    description: "Valuation engines and market analysis tools for institutional property management and investment.",
-    longDescription: "Our PropTech suite is a high-precision intelligence platform for the commercial and residential real estate sectors. At its core is an 'AI Valuation Engine' that aggregates thousands of variables—from local permit data to interest rate trends—to provide real-time asset pricing with 98% accuracy. \n\nThe platform features 'Smart CRE' management, using occupancy sensors and BMS (Building Management System) integration to reduce utility costs and optimize tenant experience. For developers, we use 'React Three Fiber' to create interactive 3D twins for virtual property tours, accelerating the sales cycle by 30%. \n\nThe platform also includes an automated 'Lead Scoring' module that prioritizes high-value prospects based on historical closing data. It is a comprehensive investment and management ecosystem that brings the rigor of high-frequency trading to the world of brick and mortar, ensuring maximum ROI for institutional portfolios.",
-    industry: "real-estate",
-    service: "proptech-intelligence",
-    url: "https://webisdomtech.com/contact",
-    category: "PropTech Intelligence",
-    status: "Live Tool",
+    shortTitle: "Real Estate & Property",
+    tagline: "Make property experiences more intelligent and connected.",
+    description:
+      "Transform real estate operations, property discovery, customer engagement, and decision-making through AI, automation, and data intelligence.",
     icon: Home,
-    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa",
-    features: [
-      "98% Accurate AI Asset Valuation",
-      "3D Virtual Twin Property Tours",
-      "Predictive Lead Scoring & CRM",
-      "Market Trend & Risk Analysis",
-      "IoT Building Energy Management",
-      "Automated Lease Lifecycle Mgmt"
+
+    challenges: [
+      "Large property datasets",
+      "Lead management",
+      "Manual property operations",
+      "Customer engagement",
+      "Market uncertainty",
+      "Fragmented property information",
     ],
-    technologies: ["Regression Models", "React Three Fiber", "Python", "PostgreSQL", "Three.js", "GraphQL"],
-    benefits: ["98% Precision in Asset Pricing", "30% Faster Sales Cycles", "15% Reduction in Building OpEx", "Enhanced Investor ROI Clarity"],
-    useCases: ["Commercial REITs", "Luxury Residential Agencies", "Property Development Firms"],
-    stats: ["Accurate Pricing", "Faster Sales", "Market Insight"],
-    integrations: ["Zillow API", "Salesforce CRM", "Propertyware", "MRI Software"],
-    testimonials: [
-      {
-        name: "Robert G.",
-        role: "Principal, Cushman & Wakefield",
-        quote: "The AI valuation engine is now our benchmark for underwriting mid-market commercial deals; the accuracy is unmatched.",
-        avatar: "https://randomuser.me/api/portraits/men/42.jpg"
-      }
+
+    solutions: [
+      "AI property assistants",
+      "Real estate analytics",
+      "Lead intelligence",
+      "Property search platforms",
+      "Workflow automation",
+      "Customer engagement systems",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "Where do you pull the market data from?",
-        a: "We aggregate data from public land records, tax assessments, transit maps, and private MLS feeds."
+        title: "Property Intelligence",
+        description:
+          "Use data and AI to understand properties, markets, customers, and investment opportunities.",
       },
       {
-        q: "Does the energy module integrate with existing BMS?",
-        a: "Yes, we support BACnet and Modbus protocols to control lighting and HVAC systems from our central dashboard."
-      }
-    ]
+        title: "Lead Intelligence",
+        description:
+          "Prioritize real estate leads and improve sales workflows using intelligent customer insights.",
+      },
+      {
+        title: "Digital Property Platforms",
+        description:
+          "Create modern property discovery, management, and customer engagement experiences.",
+      },
+      {
+        title: "Real Estate Automation",
+        description:
+          "Automate repetitive property and customer workflows to improve operational efficiency.",
+      },
+    ],
+
+    benefits: [
+      "Improve lead conversion",
+      "Improve customer experience",
+      "Automate property workflows",
+      "Improve market visibility",
+      "Reduce operational workload",
+      "Enable smarter decisions",
+    ],
+
+    useCases: [
+      "Property search",
+      "Lead management",
+      "Property analytics",
+      "Customer assistants",
+      "Property management",
+      "Real estate CRM",
+    ],
   },
+
   {
-    id: "revenue",
-    title: "Revenue Mgmt",
-    subtitle: "Dynamic Pricing & Profit Maximization",
-    description: "Real-time pricing engines for competitor intelligence and yield optimization in high-volume industries.",
-    longDescription: "Our Revenue Management OS is a specialized 'Yield Optimizer' for high-volume service industries. It utilizes Elasticity Modeling to determine the perfect price point for every inventory unit, adjusting in real-time based on competitor rates, booking velocity, and demand shocks. \n\nThe platform's 'Rate Shopper AI' crawls thousands of competitor sites per hour, feeding clean data into our R-based statistical models to identify revenue-capture opportunities. Built on AWS Lambda, the architecture is designed for infinite scalability, handling millions of price updates across global distribution systems (GDS) with zero latency. \n\nIt includes 'Demand Forecasting' modules that use deep learning to predict seasonal peaks with 96% precision. For revenue managers, the system provides a 'Command Center' view of the entire portfolio, allowing for automated price floors and ceilings that ensure the AI always operates within brand-safe parameters.",
-    industry: "revenue",
-    service: "yield-optimization",
-    url: "https://webisdomtech.com/contact",
-    category: "Profit Optimization",
-    status: "Enterprise Live",
-    icon: TrendingUp,
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
-    features: [
-      "Real-time Dynamic Pricing Engine",
-      "Automated Rate Shopper AI",
-      "Deep Learning Demand Forecasting",
-      "Multi-Channel Revenue Analytics",
-      "Competitor Parity Monitoring",
-      "Automated Yield Management"
+    slug: "logistics",
+    number: "08",
+    title: "Logistics",
+    shortTitle: "Logistics & Supply Chain",
+    tagline: "Make every movement smarter, faster, and more visible.",
+    description:
+      "Use AI, automation, analytics, and connected digital platforms to improve logistics operations, supply chain visibility, and delivery performance.",
+    icon: Truck,
+
+    challenges: [
+      "Supply chain complexity",
+      "Limited operational visibility",
+      "Route inefficiency",
+      "Manual logistics processes",
+      "Inventory challenges",
+      "Customer delivery expectations",
     ],
-    technologies: ["Elasticity Modeling", "R", "Tableau", "AWS Lambda", "Node.js", "Python"],
-    benefits: ["15% Average RevPAR Increase", "Instant Market Parity Alignment", "96% Demand Forecast Accuracy", "24/7 Autonomous Pricing Support"],
-    useCases: ["Airlines & Aviation", "Hospitality & Hotels", "Car Rental Services"],
-    stats: ["Higher RevPAR", "Smart Pricing", "Comp Intel"],
-    integrations: ["Amadeus GDS", "Sabre", "Booking.com API", "Expedia Partner Central"],
-    testimonials: [
-      {
-        name: "Anita K.",
-        role: "VP Revenue Management, Hilton",
-        quote: "Our RevPAR increased by 15% across our flagship properties within three months of deployment.",
-        avatar: "https://randomuser.me/api/portraits/women/24.jpg"
-      }
+
+    solutions: [
+      "Supply chain intelligence",
+      "Route optimization",
+      "Logistics automation",
+      "Real-time analytics",
+      "Inventory intelligence",
+      "Digital logistics platforms",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "How often does the AI update prices?",
-        a: "The system can recalculate and push price updates every 15 minutes, or instantly if a competitor makes a significant shift."
+        title: "Supply Chain Intelligence",
+        description:
+          "Connect operational data to create better visibility across the supply chain.",
       },
       {
-        q: "Can I manually override the AI's suggestions?",
-        a: "Absolutely. Our 'Strategy Overlay' allows humans to set hard rules that override the AI's logic for specific dates or events."
-      }
-    ]
+        title: "Logistics Automation",
+        description:
+          "Automate repetitive logistics processes and improve operational efficiency.",
+      },
+      {
+        title: "Predictive Analytics",
+        description:
+          "Use historical and real-time data to identify risks and improve planning.",
+      },
+      {
+        title: "Connected Operations",
+        description:
+          "Create digital platforms that connect logistics teams, systems, and customers.",
+      },
+    ],
+
+    benefits: [
+      "Improve supply chain visibility",
+      "Reduce operational costs",
+      "Optimize logistics processes",
+      "Improve delivery performance",
+      "Reduce manual work",
+      "Enable predictive decision-making",
+    ],
+
+    useCases: [
+      "Route optimization",
+      "Fleet management",
+      "Supply chain analytics",
+      "Inventory management",
+      "Delivery tracking",
+      "Logistics automation",
+    ],
   },
+
   {
-    id: "legal",
-    title: "LegalTech",
-    subtitle: "Automated Workflows & Regulatory Compliance",
-    description: "Contract Analysis and Patents scanning using advanced NLP and semantic legal search.",
-    longDescription: "Our Legal AI is a secure, high-precision engine for the modern law firm and corporate legal department. Built on 'LegalBERT'—a Transformer model specifically pre-trained on judicial decisions and statutes—the platform performs deep semantic analysis on thousands of documents in seconds. \n\nIt automates the 'Discovery' process, identifying privileged information and potential risk clauses with 98% accuracy. The architecture utilizes 'mTLS' and hardware-level encryption (TPM) to ensure that sensitive legal data remains isolated and is never used for general model training. \n\nThe platform's 'Patent Scan' feature uses computer vision to analyze technical diagrams and text in patent filings, identifying prior art with surgical precision. By integrating with DocuSign and Clio, it automates the entire contract lifecycle, from drafting and redlining to execution and archiving. This is a secure, ethical AI that allows lawyers to focus on high-value litigation strategy rather than manual document review.",
-    industry: "legal",
-    service: "legal-automation",
-    url: "https://webisdomtech.com/contact",
-    category: "Legal AI Guard",
-    status: "Secure Platform",
-    icon: Gavel,
-    image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f",
-    features: [
-      "Semantic Contract Risk Audit",
-      "Visual Patent Prior-Art Search",
-      "Automated e-Discovery Analytics",
-      "Legal Clause Sentiment Analysis",
-      "GDPR/CCPA Compliance Scanner",
-      "Predictive Litigation Outcomes"
+    slug: "hospitality",
+    number: "09",
+    title: "Hospitality",
+    shortTitle: "Hotels, Travel & Hospitality",
+    tagline: "Create personalized experiences that guests remember.",
+    description:
+      "Help hospitality organizations deliver intelligent guest experiences, optimize operations, and build stronger customer relationships using AI and digital technology.",
+    icon: Hotel,
+
+    challenges: [
+      "Changing guest expectations",
+      "High operational workload",
+      "Personalization requirements",
+      "Customer service demands",
+      "Multiple operational systems",
+      "Guest retention",
     ],
-    technologies: ["LegalBERT", "OCR Vision", "Elasticsearch", "mTLS", "Python", "Docker"],
-    benefits: ["90% Faster Document Review", "Zero Regulatory Compliance Risks", "Automated Legal Billing Accuracy", "Superhuman Patent Search Precision"],
-    useCases: ["Large Law Firms", "Corporate Counsel", "Intellectual Property Firms"],
-    stats: ["Risk Mitigated", "90% Fast Review", "Compliance"],
-    integrations: ["Clio", "LexisNexis", "DocuSign API", "Ironclad"],
-    testimonials: [
-      {
-        name: "Thomas E.",
-        role: "Partner, Latham & Watkins",
-        quote: "The discovery AI turned a two-week document review into a four-hour automated process with higher accuracy than our junior associates.",
-        avatar: "https://randomuser.me/api/portraits/men/14.jpg"
-      }
+
+    solutions: [
+      "AI guest assistants",
+      "Hotel automation",
+      "Guest intelligence",
+      "Hospitality analytics",
+      "Digital booking experiences",
+      "Personalized guest services",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "Is my data used to train the public model?",
-        a: "No. We use 'Isolated Instance' deployments where your data is used only to fine-tune your private model instance."
+        title: "Guest Intelligence",
+        description:
+          "Understand guest preferences and behavior to create personalized experiences.",
       },
       {
-        q: "How does the AI handle handwritten notes?",
-        a: "Our advanced OCR (Optical Character Recognition) engine is trained on diverse handwriting styles with a 92% character accuracy rate."
-      }
-    ]
+        title: "AI Guest Assistance",
+        description:
+          "Provide 24/7 intelligent assistance for guest questions, requests, and services.",
+      },
+      {
+        title: "Hospitality Automation",
+        description:
+          "Automate repetitive hotel and hospitality workflows to improve staff productivity.",
+      },
+      {
+        title: "Experience Analytics",
+        description:
+          "Use customer and operational data to identify opportunities for improving guest experiences.",
+      },
+    ],
+
+    benefits: [
+      "Improve guest satisfaction",
+      "Increase operational efficiency",
+      "Personalize guest experiences",
+      "Reduce staff workload",
+      "Improve customer retention",
+      "Increase service responsiveness",
+    ],
+
+    useCases: [
+      "AI hotel concierge",
+      "Guest support",
+      "Booking assistance",
+      "Hotel analytics",
+      "Customer personalization",
+      "Hospitality automation",
+    ],
   },
+
   {
-    id: "coworking",
-    title: "Coworking",
-    subtitle: "Automated Workspace Ecosystems",
-    description: "Operational software for desk booking and community management utilizing IoT for real-time space utilization.",
-    longDescription: "This is a 'Workspace OS' designed for the hybrid-work era. It utilizes a mesh network of IoT sensors to track real-time space utilization, automatically adjusting desk availability and conference room lighting based on occupancy. \n\nThe platform includes a 'Member App' built on React Native that serves as a digital key, social hub, and booking agent. By utilizing Bluetooth LE (Low Energy) for indoor positioning, the system can notify members of networking opportunities or community events as they walk through the space. \n\nThe back-end is built on a high-concurrency Node.js architecture with WebSockets for real-time updates across multi-location portfolios. Billing and access management are fully automated via Stripe and Kisi integrations, reducing staff overhead by 50%. It is a data-driven community engine that transforms a physical office into a responsive, self-managing ecosystem that maximizes member satisfaction and square-footage profitability.",
-    industry: "coworking",
-    service: "workspace-os",
-    url: "https://webisdomtech.com/contact",
-    category: "Workspace OS",
-    status: "Live Tool",
-    icon: Sparkles,
-    image: "https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2",
-    features: [
-      "Dynamic Desk & Room Booking",
-      "IoT-based Smart Access Control",
-      "Real-time Space Usage Analytics",
-      "Automated Member Billing & CRM",
-      "Community Engagement Social Feed",
-      "Indoor Navigation via BLE"
+    slug: "startups",
+    number: "10",
+    title: "Startups",
+    shortTitle: "Startups & Emerging Businesses",
+    tagline: "Turn ambitious ideas into scalable technology.",
+    description:
+      "Help startups move faster with the right technology strategy, AI capabilities, digital products, cloud infrastructure, and scalable engineering foundations.",
+    icon: Rocket,
+
+    challenges: [
+      "Limited technology resources",
+      "Fast-changing requirements",
+      "Product-market validation",
+      "Scaling challenges",
+      "Limited budgets",
+      "Need for faster execution",
     ],
-    technologies: ["Node.js", "WebSockets", "Bluetooth LE", "Redis", "React Native", "Stripe"],
-    benefits: ["90%+ Peak Space Occupancy", "50% Reduction in Staffing Costs", "Seamless Keyless Member Entry", "Data-Driven Space Optimization"],
-    useCases: ["Global Coworking Chains", "Corporate Satellite Offices", "Hybrid Innovation Hubs"],
-    stats: ["High Occupancy", "Happy Members", "Auto-Billing"],
-    integrations: ["Slack Connect", "Stripe Billing", "Kisi Access Control", "Salto Systems"],
-    testimonials: [
-      {
-        name: "Sophie L.",
-        role: "Manager, WeWork London",
-        quote: "The IoT space analytics helped us redesign our lounge to increase member dwell time and networking by 30%.",
-        avatar: "https://randomuser.me/api/portraits/women/17.jpg"
-      }
+
+    solutions: [
+      "MVP development",
+      "AI product development",
+      "Cloud-native platforms",
+      "Technology strategy",
+      "Product engineering",
+      "Automation",
     ],
-    faqs: [
+
+    capabilities: [
       {
-        q: "Do I need special sensors for the occupancy tracking?",
-        a: "We support a range of off-the-shelf Zigbee/Z-Wave motion and thermal sensors, as well as Wi-Fi sniffing for density mapping."
+        title: "Startup Technology Strategy",
+        description:
+          "Define a practical technology roadmap aligned with your product and business goals.",
       },
       {
-        q: "Can it handle multi-location memberships?",
-        a: "Yes, the system supports global roaming, allowing members to book desks and open doors at any of your sites worldwide."
-      }
-    ]
-  }
+        title: "MVP Development",
+        description:
+          "Turn ideas into functional digital products that can be tested, validated, and improved quickly.",
+      },
+      {
+        title: "AI Product Development",
+        description:
+          "Integrate practical AI capabilities into products to create differentiated experiences.",
+      },
+      {
+        title: "Scalable Engineering",
+        description:
+          "Build technology foundations that can evolve as your startup grows.",
+      },
+    ],
+
+    benefits: [
+      "Launch products faster",
+      "Reduce development complexity",
+      "Build scalable foundations",
+      "Validate ideas quickly",
+      "Use AI strategically",
+      "Accelerate startup growth",
+    ],
+
+    useCases: [
+      "MVP development",
+      "AI SaaS",
+      "Digital products",
+      "Startup automation",
+      "Cloud platforms",
+      "Product engineering",
+    ],
+  },
 ];
+
+export default industriesData;

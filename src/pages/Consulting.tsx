@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
@@ -10,63 +11,62 @@ import {
   Cloud,
   Database,
   Layers3,
-  Workflow,
   Network,
   Settings2,
   Sparkles,
   CheckCircle2,
   MoveUpRight,
+  Workflow,
   Zap,
   Target,
   ShieldCheck,
   TrendingUp,
-  Cpu,
   BarChart3,
 } from "lucide-react";
 
 import { Link } from "react-router-dom";
 
 /* =========================================================
-   DATA
+   CONSULTING SERVICES
 ========================================================= */
 
 const consultingServices = [
   {
     title: "Digital Transformation",
     description:
-      "Modernize operations, customer experiences, and technology with a practical transformation roadmap.",
+      "Modernize operations, customer experiences, and technology with a practical transformation strategy designed around measurable business outcomes.",
     icon: Sparkles,
     number: "01",
     href: "/consulting/digital-transformation",
   },
   {
-    title: "AI Consulting",
+    title: "AI",
     description:
-      "Identify high-value AI opportunities and turn them into scalable business solutions.",
+      "Identify high-value AI opportunities and turn them into practical, scalable solutions that improve productivity and business performance.",
     icon: BrainCircuit,
     number: "02",
     href: "/consulting/ai",
   },
   {
-    title: "Technology Consulting",
+    title: "Technology",
     description:
-      "Build the right technology strategy, architecture, and engineering foundation.",
+      "Build the right technology strategy, architecture, and engineering foundation to support your organization's long-term growth.",
     icon: Layers3,
     number: "03",
     href: "/consulting/technology",
   },
   {
-    title: "Data Consulting",
+    title: "Data",
     description:
-      "Transform fragmented data into trusted insights for faster and smarter decisions.",
+      "Transform fragmented data into trusted information and actionable insights that support faster, smarter decision-making.",
     icon: Database,
     number: "04",
     href: "/consulting/data",
   },
   {
-    title: "Cloud Consulting",
+    title: "Cloud",
     description:
-      "Design secure, scalable, and cost-efficient cloud environments.",
+      "Design secure, scalable, and cost-efficient cloud environments that support agility, performance, and continuous innovation.",
     icon: Cloud,
     number: "05",
     href: "/consulting/cloud",
@@ -74,7 +74,7 @@ const consultingServices = [
   {
     title: "Process Automation",
     description:
-      "Remove repetitive work and streamline business processes through automation.",
+      "Streamline repetitive business processes through intelligent automation that reduces manual work and improves operational efficiency.",
     icon: Workflow,
     number: "06",
     href: "/consulting/process-automation",
@@ -82,7 +82,7 @@ const consultingServices = [
   {
     title: "Enterprise Architecture",
     description:
-      "Create connected technology architecture that makes systems agile and scalable.",
+      "Create a connected enterprise technology architecture that aligns business capabilities, applications, data, and infrastructure.",
     icon: Network,
     number: "07",
     href: "/consulting/enterprise-architecture",
@@ -90,12 +90,16 @@ const consultingServices = [
   {
     title: "Managed IT Services",
     description:
-      "Keep your technology ecosystem reliable, secure, and optimized.",
+      "Keep your technology ecosystem reliable, secure, optimized, and continuously supported through managed IT capabilities.",
     icon: Settings2,
     number: "08",
     href: "/consulting/managed-it-services",
   },
 ];
+
+/* =========================================================
+   PROCESS
+========================================================= */
 
 const consultingProcess = [
   {
@@ -124,6 +128,10 @@ const consultingProcess = [
   },
 ];
 
+/* =========================================================
+   OUTCOMES
+========================================================= */
+
 const outcomes = [
   "Clear technology roadmap",
   "Reduced operational complexity",
@@ -139,6 +147,7 @@ const outcomes = [
 
 const useReveal = () => {
   const ref = useRef<HTMLDivElement | null>(null);
+
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -163,7 +172,10 @@ const useReveal = () => {
     return () => observer.disconnect();
   }, []);
 
-  return { ref, visible };
+  return {
+    ref,
+    visible,
+  };
 };
 
 /* =========================================================
@@ -192,7 +204,7 @@ const Consulting = () => {
 
       <section className="relative overflow-hidden bg-[#07111f] pt-28 sm:pt-32">
 
-        {/* Ambient glow */}
+        {/* Ambient background */}
 
         <div className="pointer-events-none absolute inset-0">
 
@@ -236,6 +248,7 @@ const Consulting = () => {
               <h1 className="max-w-3xl text-[42px] font-semibold leading-[1.04] tracking-[-0.04em] text-white sm:text-5xl lg:text-[66px]">
 
                 Make technology
+
                 <span className="block bg-gradient-to-r from-cyan-300 via-blue-300 to-violet-300 bg-clip-text text-transparent">
                   work for your business.
                 </span>
@@ -243,11 +256,9 @@ const Consulting = () => {
               </h1>
 
               <p className="mt-6 max-w-xl text-sm leading-7 text-white/50 sm:text-base">
-
                 We connect business strategy, technology, data, AI, and
                 operations to help organizations move from complexity to
                 measurable progress.
-
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
@@ -257,6 +268,7 @@ const Consulting = () => {
                   className="group inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-900 transition duration-300 hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(255,255,255,0.15)]"
                 >
                   Start a conversation
+
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Link>
 
@@ -275,7 +287,7 @@ const Consulting = () => {
 
             <div className="relative mx-auto h-[440px] w-full max-w-[500px]">
 
-              {/* Outer rings */}
+              {/* Rings */}
 
               <div className="absolute left-1/2 top-1/2 h-[340px] w-[340px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.06] animate-[spin_30s_linear_infinite]" />
 
@@ -336,13 +348,9 @@ const Consulting = () => {
                       animationDelay: `${index * 500}ms`,
                     }}
                   >
-
                     <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.06] backdrop-blur-xl">
-
                       <Icon className="h-5 w-5 text-cyan-300" />
-
                     </div>
-
                   </div>
                 );
               })}
@@ -434,6 +442,7 @@ const Consulting = () => {
 
               <h2 className="mt-4 max-w-xl text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
                 Connect the pieces.
+
                 <span className="block text-slate-400">
                   See the bigger picture.
                 </span>
@@ -504,7 +513,7 @@ const Consulting = () => {
       </section>
 
       {/* =====================================================
-          CAPABILITIES — NO CARDS
+          CAPABILITIES
       ===================================================== */}
 
       <section
@@ -527,6 +536,7 @@ const Consulting = () => {
 
             <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
               Eight capabilities.
+
               <span className="block text-slate-400">
                 One connected strategy.
               </span>
@@ -534,11 +544,9 @@ const Consulting = () => {
 
           </div>
 
-          {/* Editorial capability list */}
-
           <div className="border-t border-slate-200">
 
-            {consultingServices.map((service, index) => {
+            {consultingServices.map((service) => {
 
               const Icon = service.icon;
 
@@ -582,7 +590,7 @@ const Consulting = () => {
       </section>
 
       {/* =====================================================
-          VALUE SECTION
+          VALUE
       ===================================================== */}
 
       <section
@@ -608,6 +616,7 @@ const Consulting = () => {
 
               <h2 className="mt-4 text-3xl font-semibold leading-tight text-white sm:text-4xl">
                 Technology is powerful.
+
                 <span className="block text-white/35">
                   Strategy makes it valuable.
                 </span>
@@ -695,20 +704,21 @@ const Consulting = () => {
 
             <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
               From complexity
-              <span className="text-slate-400"> to clarity.</span>
+
+              <span className="text-slate-400">
+                {" "}to clarity.
+              </span>
             </h2>
 
           </div>
 
           <div className="relative mt-14">
 
-            {/* Timeline */}
-
             <div className="absolute left-[15px] top-3 hidden h-[calc(100%-25px)] w-px bg-slate-200 md:block" />
 
             <div className="space-y-12">
 
-              {consultingProcess.map((step, index) => (
+              {consultingProcess.map((step) => (
 
                 <div
                   key={step.number}
@@ -716,7 +726,7 @@ const Consulting = () => {
                 >
 
                   <div className="relative z-10 flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 bg-white text-[10px] font-bold text-slate-500 transition-all duration-300 group-hover:border-cyan-400 group-hover:bg-cyan-400 group-hover:text-white">
-                    {index + 1}
+                    {step.number}
                   </div>
 
                   <h3 className="text-lg font-semibold text-slate-900">
@@ -764,6 +774,7 @@ const Consulting = () => {
 
               <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
                 Consulting that
+
                 <span className="block text-slate-400">
                   creates momentum.
                 </span>
@@ -779,7 +790,7 @@ const Consulting = () => {
 
             <div className="grid gap-0 sm:grid-cols-2">
 
-              {outcomes.map((outcome, index) => (
+              {outcomes.map((outcome) => (
 
                 <div
                   key={outcome}
@@ -805,8 +816,7 @@ const Consulting = () => {
       </section>
 
       {/* =====================================================
-          FINAL STRATEGY STRIP
-          NO CTA BUTTON
+          FINAL SECTION
       ===================================================== */}
 
       <section className="border-t border-slate-100 bg-[#f8fafc] py-16">
@@ -819,9 +829,9 @@ const Consulting = () => {
 
           <h2 className="mx-auto mt-4 max-w-3xl text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
             Better decisions today.
+
             <span className="text-slate-400">
-              {" "}
-              Stronger technology tomorrow.
+              {" "}Stronger technology tomorrow.
             </span>
           </h2>
 
@@ -843,5 +853,9 @@ const Consulting = () => {
     </main>
   );
 };
+
+/* =========================================================
+   IMPORTANT
+========================================================= */
 
 export default Consulting;
