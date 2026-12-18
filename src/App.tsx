@@ -29,6 +29,7 @@ import Products from "./pages/Products";
 import ProductDetail from "./pages/ProductDetail";
 
 import Technology from "./pages/Technology";
+import TechnologyDetail from "./pages/TechnologyDetail";
 
 import Consulting from "./pages/Consulting";
 import ConsultingDetail from "./pages/ConsultingDetail";
@@ -149,7 +150,7 @@ const App = () => {
 
             <Route
               path="/technology/:id"
-              element={<Technology />}
+              element={<TechnologyDetail />}
             />
 
             {/* =================================================
