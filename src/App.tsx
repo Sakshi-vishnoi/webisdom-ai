@@ -133,11 +133,10 @@ const App = () => {
               path="/products"
               element={<Products />}
             />
-
-            <Route
-              path="/products/:id"
-              element={<ProductDetail />}
-            />
+<Route
+  path="/products/:productSlug"
+  element={<ProductDetail />}
+/>
 
             {/* =================================================
                 TECHNOLOGY
