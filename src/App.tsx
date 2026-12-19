@@ -38,6 +38,7 @@ import Industries from "./pages/Industries";
 import IndustryDetail from "./pages/IndustryDetail";
 
 import AIDigitalTransformation from "./pages/AIDigitalTransformation";
+import AIDigitalTransformationDetail from "./pages/AIDigitalTransformationDetail";
 
 import About from "./pages/About";
 import Contact from "./pages/Contact";
@@ -175,11 +176,10 @@ const App = () => {
               element={<AIDigitalTransformation />}
             />
 
-            <Route
-              path="/ai-digital-transformation/:id"
-              element={<AIDigitalTransformation />}
-            />
-
+           <Route
+  path="/ai-digital-transformation/:id"
+  element={<AIDigitalTransformationDetail />}
+/>
             {/* =================================================
                 INDUSTRIES
             ================================================= */}
