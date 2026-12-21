@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { Link } from "react-router-dom";
 import ParticlesBackground from "@/components/visuals/ParticlesBackground";
 
 const HeroSection = () => {
@@ -81,106 +82,49 @@ const HeroSection = () => {
           "
         >
 
-          {/* Announcement */}
-          <div
-            className="
-              mb-8
-              inline-flex
-              items-center
-              gap-2
-              rounded-full
-              border
-              border-white/20
-              bg-white/[0.07]
-              px-3
-              py-2
-              backdrop-blur-md
-            "
-          >
-            <span
-              className="
-                rounded-full
-                bg-white
-                px-2
-                py-0.5
-                text-[10px]
-                font-bold
-                uppercase
-                tracking-wide
-                text-black
-              "
-            >
-              New
-            </span>
-
+          {/* Eyebrow tag */}
+          <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.07] px-4 py-2 backdrop-blur-md">
+            <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
             <span className="text-xs text-white/75 sm:text-sm">
-              Latest integration just arrived
+              Domain-specific AI for hospitality, fintech and healthcare
             </span>
           </div>
 
-          {/* Heading */}
-          <h1
-            className="
-              max-w-[850px]
-              text-5xl
-              font-medium
-              leading-[1.02]
-              tracking-[-0.045em]
-              text-white
-              sm:text-6xl
-              md:text-7xl
-              lg:text-[72px]
-              xl:text-[84px]
-            "
-          >
-            Transform Your
-            <br />
-            Workflow with AI
+          {/* Heading (H1) */}
+          <h1 className="max-w-[1000px] text-4xl font-medium leading-[1.05] tracking-[-0.04em] text-white sm:text-5xl md:text-6xl lg:text-[64px] xl:text-[72px]">
+            AI Development Company Building AI That Understands Your Industry
           </h1>
 
-          {/* Description */}
-          <p
-            className="
-              mt-8
-              max-w-[620px]
-              text-base
-              leading-7
-              text-white/55
-              sm:text-lg
-              sm:leading-8
-            "
-          >
-            Transform your workflow with AI by automating tasks. Our system
-            streamlines processes and helps you move faster.
+          {/* Subheadline */}
+          <p className="mt-8 max-w-[760px] text-base leading-7 text-white/60 sm:text-lg sm:leading-8">
+            We've sat through plenty of AI pitches, and most of them sound
+            alike. They also tend to break down once they meet a real business
+            with messy data and strict rules. Webisdom is an AI development
+            company that learns your industry first and writes code second. Our
+            AI consultants study how your operation runs before anyone proposes
+            a model.
           </p>
 
-          {/* CTA */}
-          <div className="mt-9">
-            <a
-              href="#get-started"
-              className="
-                inline-flex
-                items-center
-                rounded-full
-                border
-                border-white/10
-                bg-black/80
-                px-7
-                py-3.5
-                text-sm
-                font-medium
-                text-white
-                shadow-[0_0_25px_rgba(255,255,255,0.06)]
-                backdrop-blur-md
-                transition-all
-                duration-300
-                hover:bg-white
-                hover:text-black
-              "
+          {/* CTAs */}
+          <div className="mt-10 flex flex-wrap items-center gap-4">
+            <Link
+              to="/contact"
+              className="inline-flex items-center rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-black transition-all duration-300 hover:bg-blue-400 hover:text-white hover:shadow-[0_0_30px_rgba(96,165,250,0.35)]"
             >
-              Get Started
-            </a>
+              Book a Free AI Audit
+            </Link>
+            <Link
+              to="/products"
+              className="inline-flex items-center rounded-full border border-white/20 bg-white/[0.04] px-7 py-3.5 text-sm font-medium text-white backdrop-blur-md transition-all duration-300 hover:bg-white hover:text-black"
+            >
+              Explore Our AI Solutions
+            </Link>
           </div>
+
+          {/* Trust strip */}
+          <p className="mt-10 text-sm tracking-wide text-white/45">
+            Built for Hospitality &bull; Fintech &bull; Healthcare
+          </p>
 
         </div>
       </div>
