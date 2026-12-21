@@ -1,16 +1,18 @@
 "use client";
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import HeroSection from "@/components/sections/HeroSection";
-import ProductShowcase from "@/components/sections/ProductShowCaseSection";
-import IndustriesSection from "@/components/sections/IndustriesSection";
-import AIAuditSection from "@/components/sections/AIAuditSection";
-import NewsletterSection from "@/components/sections/NewsLetterSection";
-import ProcessSection from "@/components/sections/ProcessSection";
-import FeaturesSection from "@/components/sections/FeaturesSection";
-import CounterSection from "@/components/sections/CounterSection";
-import StatsSection from "@/components/sections/StatsSection";
+import {
+  WhyGenericSection,
+  DomainSolutionsSection,
+  AuditSection,
+  WhyChooseSection,
+  ProcessStepsSection,
+  FaqSection,
+  FinalCtaSection,
+} from "@/components/sections/HomeContentSections";
 
 // --- REUSABLE SHAPE COMPONENT ---
 const FloatingShape = ({ className, delay = 0, duration = 20 }) => (
@@ -38,7 +40,27 @@ const fadeInReveal = {
   transition: { duration: 0.8, ease: "easeOut" }
 };
 
+const PAGE_TITLE = "AI Development Company & AI Consulting Services | Webisdom";
+const PAGE_DESCRIPTION =
+  "Webisdom is an AI development company offering AI consulting and AI software development for hospitality, fintech and healthcare. Book a free AI audit.";
+
 const Home = () => {
+  // Set the page title and meta description for this page
+  useEffect(() => {
+    const oldTitle = document.title;
+    const tag = document.querySelector('meta[name="description"]');
+    const oldDescription = tag?.getAttribute("content") || "";
+
+    document.title = PAGE_TITLE;
+    tag?.setAttribute("content", PAGE_DESCRIPTION);
+
+    // put the old values back when leaving the home page
+    return () => {
+      document.title = oldTitle;
+      tag?.setAttribute("content", oldDescription);
+    };
+  }, []);
+
   return (
     <div className="min-h-screen bg-[#f1f5f9] relative overflow-x-hidden selection:bg-blue-200">
 
@@ -69,22 +91,14 @@ const Home = () => {
           </section>
 
           <div className="relative z-20 text-slate-800">
-            {/* Each section now "reveals" as you scroll */}
-            <motion.div {...fadeInReveal} className="relative">
-               <ProductShowcase />
-               {/* Small accent shape behind section */}
-               <div className="absolute top-1/2 left-0 w-32 h-32 bg-blue-400/10 blur-2xl rounded-full" />
-            </motion.div>
-            <motion.div {...fadeInReveal}><IndustriesSection /></motion.div>
-            <motion.div {...fadeInReveal}><CounterSection /></motion.div>
-            <motion.div {...fadeInReveal} className="relative">
-                <AIAuditSection />
-                <div className="absolute bottom-0 right-0 w-64 h-64 bg-indigo-400/5 blur-3xl rounded-full" />
-            </motion.div>
-            <motion.div {...fadeInReveal}><StatsSection /></motion.div>
-            <motion.div {...fadeInReveal}><FeaturesSection /></motion.div>
-            <motion.div {...fadeInReveal}><ProcessSection /></motion.div>
-            <motion.div {...fadeInReveal}><NewsletterSection /></motion.div>
+            {/* Each section "reveals" as you scroll */}
+            <motion.div {...fadeInReveal}><WhyGenericSection /></motion.div>
+            <motion.div {...fadeInReveal}><DomainSolutionsSection /></motion.div>
+            <motion.div {...fadeInReveal}><AuditSection /></motion.div>
+            <motion.div {...fadeInReveal}><WhyChooseSection /></motion.div>
+            <motion.div {...fadeInReveal}><ProcessStepsSection /></motion.div>
+            <motion.div {...fadeInReveal}><FaqSection /></motion.div>
+            <motion.div {...fadeInReveal}><FinalCtaSection /></motion.div>
           </div>
         </main>
 
