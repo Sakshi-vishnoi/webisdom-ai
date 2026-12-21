@@ -12,9 +12,17 @@ import {
 } from "lucide-react";
 
 import servicesData from "../data/servicesData";
+import serviceContent from "../data/serviceContent";
+import ServiceContentPage from "./ServiceContentPage";
 
 export default function ServicePage() {
   const { serviceSlug } = useParams();
+
+  // Services with a full content document use the new page layout
+  const richContent = serviceContent[serviceSlug || ""];
+  if (richContent) {
+    return <ServiceContentPage content={richContent} />;
+  }
 
   const service = servicesData.find(
     (item) => item.slug === serviceSlug
