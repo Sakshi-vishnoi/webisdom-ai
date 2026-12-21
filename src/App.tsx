@@ -176,10 +176,11 @@ const App = () => {
               element={<AIDigitalTransformation />}
             />
 
-           <Route
-  path="/ai-digital-transformation/:id"
-  element={<AIDigitalTransformationDetail />}
-/>
+            <Route
+              path="/ai-digital-transformation/:id"
+              element={<AIDigitalTransformationDetail />}
+            />
+
             {/* =================================================
                 INDUSTRIES
             ================================================= */}
