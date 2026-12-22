@@ -743,12 +743,155 @@ const cloudInfrastructure: ServiceContent = {
   },
 };
 
+const digitalEngineering: ServiceContent = {
+  slug: "digital-engineering",
+
+  h1: "Digital Engineering for Software That Keeps Up With Your Business",
+  tagline: "Engineer platforms that scale, integrate and stay easy to change.",
+  intro:
+    "Digital engineering is the work of designing, building and modernising the software a business runs on, using cloud-native architecture, APIs and automated delivery pipelines. Webisdom's digital engineering services help companies move off slow, fragile legacy systems onto secure platforms that release faster, cost less to run and are ready for AI and analytics. Whether you need a new product built or an old one rescued, we deliver working software in short cycles, so you see progress from the first sprint.",
+  badge: ["Engineering", "Cloud-Native", "Ready to Scale"],
+
+  approach: {
+    title: "Digital Engineering Designed for Change",
+    text: "Most software problems go back to decisions made for last year's needs that nobody revisited. As a digital engineering company, we design for change from the start, with modular services, documented APIs and automated tests. Adding a feature or swapping a vendor then becomes a routine sprint instead of a rebuild. We also plan the migration path before we write any code, so your operations keep running while the platform improves underneath them.",
+  },
+
+  services: {
+    title: "Our Digital Engineering Services",
+    intro:
+      "We offer four engineering capabilities and use them alone or together, depending on where your platform is today.",
+    items: [
+      {
+        title: "Cloud-Native Platforms",
+        text: "Microservices and containers on AWS, Azure or Google Cloud, designed to scale automatically and recover from failures.",
+      },
+      {
+        title: "Legacy Modernisation",
+        text: "Phased migration of monoliths and on-premise systems to modern architecture, without a big-bang cutover or long downtime.",
+      },
+      {
+        title: "APIs and Integration",
+        text: "REST and event-driven APIs that connect your CRM, ERP, payments and partner systems, so nobody has to export data by hand.",
+      },
+      {
+        title: "DevOps and Quality Engineering",
+        text: "CI/CD pipelines, infrastructure as code and automated testing that make frequent, low-risk releases the normal way of working.",
+      },
+    ],
+  },
+
+  process: {
+    title: "How Our Digital Engineering Process Works",
+    steps: [
+      {
+        title: "1. Architect",
+        text: "We assess your current systems, dependencies and technical debt. Then we define a target architecture and a release plan that ships useful software within the first few weeks.",
+      },
+      {
+        title: "2. Engineer",
+        text: "Small teams build in two-week sprints, with code review, automated tests and security scanning from the first commit. At the end of every sprint, you review working software rather than a status report.",
+      },
+      {
+        title: "3. Launch and Evolve",
+        text: "We go live through staged rollouts with monitoring and alerts in place. After launch, we track performance and cloud costs so the platform keeps improving.",
+      },
+    ],
+  },
+
+  outcomes: {
+    title: "Measurable Results From Better Engineering",
+    intro:
+      "Good engineering shows up as faster releases, fewer incidents and lower running costs. Typical results include:",
+    items: [
+      "Releases moved from quarterly to weekly",
+      "Less unplanned downtime and fewer production incidents",
+      "Lower cloud and maintenance costs over time",
+      "Traffic spikes handled without manual effort",
+      "Security checks built into every release",
+      "Systems ready for AI and analytics add-ons",
+    ],
+  },
+
+  industries: {
+    title: "Where Digital Engineering Makes the Biggest Impact",
+    items: [
+      {
+        title: "Fintech",
+        text: "Payments, lending and onboarding platforms have to be fast, secure and traceable. We build them with audit trails, encryption and access controls designed for standards such as PCI DSS, so new products launch without compliance rework.",
+        linkText: "Explore AI for Fintech",
+        href: "/industry/bfsi",
+      },
+      {
+        title: "Hospitality",
+        text: "Booking engines, property management systems, channel managers and guest apps often sit in separate silos. Connecting them through APIs gives guests one smooth journey and gives staff a single, accurate view of availability and requests.",
+        linkText: "Explore AI for Hospitality",
+        href: "/industry/hospitality",
+      },
+      {
+        title: "Legacy System Modernisation",
+        text: "In every industry, the oldest system is often the one everything else depends on. We replace it in stages, moving one function at a time to a modern service, so the business never has to stop while the rebuild happens.",
+      },
+    ],
+  },
+
+  faq: {
+    title: "Frequently Asked Questions About Digital Engineering",
+    items: [
+      {
+        q: "What is digital engineering?",
+        a: "It's the practice of building and modernising software platforms using cloud infrastructure, APIs, automation and modern development methods. It covers architecture, development, integration, testing and the ongoing running of the systems a business depends on.",
+      },
+      {
+        q: "What do digital engineering services include?",
+        a: "Typical projects include architecture design, platform and application development, legacy modernisation, system integration and DevOps setup with automated testing and deployment. We scope each project around your goals, and the first working release usually arrives within weeks rather than months.",
+      },
+      {
+        q: "How is Digital Engineering different from Artificial Intelligence services?",
+        a: "This service builds the platforms, integrations and infrastructure your software runs on. Our Artificial Intelligence service adds models and automation on top of that foundation. AI works best on stable, well-connected systems, so engineering work often comes first.",
+      },
+      {
+        q: "Who should hire a digital engineering company?",
+        a: "Businesses that are outgrowing legacy systems, launching a new digital product, struggling with slow releases or preparing their platforms for AI. If your systems are stable and meet your needs, targeted improvements may serve you better than a full rebuild.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Related Services",
+    items: [
+      {
+        name: "Artificial Intelligence",
+        text: "Adds intelligent features to the platforms we engineer.",
+        href: "/services/artificial-intelligence",
+      },
+      {
+        name: "Data & Analytics",
+        text: "Turns the data your new systems generate into decisions.",
+        href: "/services/data-analytics",
+      },
+      {
+        name: "Intelligent Automation",
+        text: "Connects modern systems to automated workflows across your operations.",
+        href: "/services/intelligent-automation",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to Modernise the Systems Your Business Runs On?",
+    text: "Tell us which system is slowing your team down. We'll show you how we would rebuild or replace it, one stage at a time.",
+    button: "Start a Conversation",
+  },
+};
+
 const serviceContent: Record<string, ServiceContent> = {
   "artificial-intelligence": artificialIntelligence,
   "intelligent-automation": intelligentAutomation,
   "data-analytics": dataAnalytics,
   "customer-experience": customerExperience,
   "cloud-infrastructure": cloudInfrastructure,
+  "digital-engineering": digitalEngineering,
 };
 
 export default serviceContent;
