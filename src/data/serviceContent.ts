@@ -458,10 +458,153 @@ const dataAnalytics: ServiceContent = {
   },
 };
 
+const customerExperience: ServiceContent = {
+  slug: "customer-experience",
+
+  h1: "Customer Experience Services That Keep Customers Coming Back",
+  tagline: "Make every interaction easier for your customers and your team.",
+  intro:
+    "Customer experience is the sum of every interaction someone has with your business, from their first search to their fifth support ticket. Webisdom's customer experience services use AI, analytics and careful design to make those interactions faster, more personal and more consistent across every channel. Customers get what they need without repeating themselves, and your teams can finally see the whole journey in one place.",
+  badge: ["Customer Experience", "Personalisation", "Ready to Scale"],
+
+  approach: {
+    title: "Customer Experience Management Built Around Real Moments",
+    text: "Many programmes start with a tool and end with a dashboard nobody acts on. We start with the moments where customers get stuck, wait too long or quietly leave, and work outward from there. Every change we make is tied to a moment you can name, so the improvement shows up in how customers feel as well as in your satisfaction score.",
+  },
+
+  services: {
+    title: "Our Customer Engagement Solutions",
+    intro:
+      "We usually improve the experience in four ways, for your customers and for the teams who serve them.",
+    items: [
+      {
+        title: "Conversational Support",
+        text: "Assistants that answer real questions at any hour and pass the conversation to a person, with full context, when it matters.",
+      },
+      {
+        title: "Personalisation Engines",
+        text: "Recommendations and messages that adapt to each customer's behaviour, so nobody receives content meant for someone else.",
+      },
+      {
+        title: "Journey Analytics",
+        text: "A connected view of every touchpoint that shows where customers hesitate, drop off or come back happier.",
+      },
+      {
+        title: "Feedback Intelligence",
+        text: "AI that reads reviews, surveys and support chats at scale and turns scattered comments into clear priorities.",
+      },
+    ],
+  },
+
+  process: {
+    title: "How Our Customer Experience Services Work",
+    steps: [
+      {
+        title: "1. Listen",
+        text: "We collect what customers are already telling you through reviews, tickets, calls and behaviour data. Then we pinpoint the moments that cost you the most goodwill.",
+      },
+      {
+        title: "2. Redesign",
+        text: "We rework those moments with the right mix of automation, personalisation and human handoff. Changes are tested on a small group of customers before a full rollout.",
+      },
+      {
+        title: "3. Measure and Refine",
+        text: "We track how customers respond, keep improving what works and extend the changes to more channels and touchpoints over time.",
+      },
+    ],
+  },
+
+  outcomes: {
+    title: "Measurable Results Your Customers Will Notice",
+    intro:
+      "A better experience should show up in the numbers your leadership already tracks. Typical results include:",
+    items: [
+      "Higher satisfaction and Net Promoter Scores",
+      "Common questions answered without a long wait",
+      "Fewer repeat contacts about the same issue",
+      "More repeat purchases and higher customer lifetime value",
+      "Support teams freed up for complex conversations",
+      "One view of the customer for every team",
+    ],
+  },
+
+  industries: {
+    title: "Where Digital Customer Experience Makes the Biggest Difference",
+    items: [
+      {
+        title: "Hospitality",
+        text: "Guests judge a stay by small moments, like how quickly a request is answered and whether the room is ready the way they expected. Personalised service that's available around the clock keeps those moments smooth from booking to checkout.",
+        linkText: "Explore AI for Hospitality",
+        href: "/industries/hospitality",
+      },
+      {
+        title: "Healthcare",
+        text: "Patients want clear communication and short waits, especially when they're anxious. Digital tools handle reminders, questions and follow-ups, so staff can focus on care.",
+        linkText: "Explore AI for Healthcare",
+        href: "/industries/healthcare",
+      },
+      {
+        title: "Customer Support and Service Operations",
+        text: "In every industry, support is where customers decide how they feel about you. Our customer engagement solutions handle routine requests through smarter routing and self-service, which leaves your agents time for the difficult ones.",
+      },
+    ],
+  },
+
+  faq: {
+    title: "Frequently Asked Questions About Customer Experience",
+    items: [
+      {
+        q: "What is customer experience?",
+        a: "Customer experience is how people see your business across every interaction, from discovering you to buying, getting support and coming back. It affects loyalty, referrals and revenue more than any single campaign or feature.",
+      },
+      {
+        q: "What do customer experience services include?",
+        a: "A typical engagement covers research into your customer journeys, a redesign of the moments that cause the most friction, and the AI and analytics tools that keep them running well. We scope our customer experience management work to your business, so you invest only in the touchpoints that matter most.",
+      },
+      {
+        q: "How is Customer Experience different from Intelligent Automation?",
+        a: "This service focuses on what the customer sees and feels, such as faster answers and more personal service. Intelligent Automation focuses on the back-office work behind it. The two often work together, because smooth operations tend to produce smooth experiences.",
+      },
+      {
+        q: "Who is digital customer experience work best suited for?",
+        a: "Businesses with large customer volumes, several contact channels or rising support costs, where inconsistent service is starting to hurt retention. If you have a small number of customers and mostly personal relationships, simpler changes may help more at first.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Related Services",
+    items: [
+      {
+        name: "Intelligent Automation",
+        text: "Speeds up the operations behind every promise you make to customers.",
+        href: "/services/intelligent-automation",
+      },
+      {
+        name: "Data & Analytics",
+        text: "Provides the customer data that personalisation depends on.",
+        href: "/services/data-analytics",
+      },
+      {
+        name: "Artificial Intelligence",
+        text: "Builds the custom models behind smarter assistants and recommendations.",
+        href: "/services/artificial-intelligence",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to Give Your Customers a Better Experience?",
+    text: "Tell us where your customers get stuck most often. We'll show you what to fix first and how we would go about it.",
+    button: "Start a Conversation",
+  },
+};
+
 const serviceContent: Record<string, ServiceContent> = {
   "artificial-intelligence": artificialIntelligence,
   "intelligent-automation": intelligentAutomation,
   "data-analytics": dataAnalytics,
+  "customer-experience": customerExperience,
 };
 
 export default serviceContent;
