@@ -212,13 +212,15 @@ const ServiceContentPage = ({ content }: { content: ServiceContent }) => {
                   <p className="flex-1 text-[15px] leading-7 text-slate-600">
                     {item.text}
                   </p>
-                  <Link
-                    to={item.href}
-                    className="group mt-6 inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-700"
-                  >
-                    {item.linkText}
-                    <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                  </Link>
+                  {item.href && item.linkText && (
+                    <Link
+                      to={item.href}
+                      className="group mt-6 inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-700"
+                    >
+                      {item.linkText}
+                      <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>
