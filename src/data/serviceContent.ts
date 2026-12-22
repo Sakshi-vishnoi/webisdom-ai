@@ -1,5 +1,4 @@
-// Full page content for services that have a written content document.
-// Add another service here (same shape) and its page uses the new layout.
+
 
 export type ServiceContent = {
   slug: string;
@@ -13,7 +12,7 @@ export type ServiceContent = {
   outcomes: { title: string; intro: string; items: string[] };
   industries: {
     title: string;
-    items: { title: string; text: string; linkText: string; href: string }[];
+    items: { title: string; text: string; linkText?: string; href?: string }[];
   };
   faq: { title: string; items: { q: string; a: string }[] };
   related: { title: string; items: { name: string; text: string; href: string }[] };
@@ -313,9 +312,156 @@ const intelligentAutomation: ServiceContent = {
   },
 };
 
+const dataAnalytics: ServiceContent = {
+  slug: "data-analytics",
+
+  h1: "Data Analytics Services Your Team Can Trust",
+  tagline: "Turn scattered data into decisions your team can act on.",
+  intro:
+    "Data analytics means collecting, cleaning and analysing your business data so decisions rest on evidence rather than instinct. Webisdom's data analytics services connect the spreadsheets, systems and databases that never quite agree, then turn them into dashboards, forecasts and insights your team can use the same day. Good analytics is also the foundation every reliable AI model is built on, so we treat it as a discipline of its own.",
+  badge: ["Analytics", "Data Engineering", "Decision Intelligence"],
+
+  approach: {
+    title: "Data Analytics Built Around Your Decisions",
+    text: "Most businesses already have more data than they can use. The real problem is usually that nobody agrees on which number is right. As a data analytics company, we start with the decisions your leaders make each week and work back to the data those decisions need. You end up with fewer, better metrics that people open and trust, instead of a pile of dashboards nobody checks.",
+  },
+
+  services: {
+    title: "Our Data Analytics Solutions",
+    intro:
+      "Four layers turn raw records into something your leadership team can act on.",
+    items: [
+      {
+        title: "Data Pipelines and Warehousing",
+        text: "Automated flows that bring data from every source into one clean, governed place your whole team can query.",
+      },
+      {
+        title: "Dashboards and Reporting",
+        text: "Live views of the numbers that matter, designed for the people reading them rather than the people who built them.",
+      },
+      {
+        title: "Predictive Analytics",
+        text: "Models that use your history to forecast demand, churn and risk early enough for you to change the outcome.",
+      },
+      {
+        title: "Data Quality and Governance",
+        text: "Rules, ownership and checks that keep your numbers consistent, secure and ready for audit long after launch.",
+      },
+    ],
+  },
+
+  process: {
+    title: "How Our Data Analysis Services Work",
+    steps: [
+      {
+        title: "1. Connect",
+        text: "We list your data sources, fix gaps and duplicates, and link everything into a single reliable foundation. Every team then works from the same figures.",
+      },
+      {
+        title: "2. Analyse",
+        text: "Our analysts work through the data with the questions you care about in mind. What they find becomes dashboards, forecasts and clear recommendations.",
+      },
+      {
+        title: "3. Embed",
+        text: "We build the insights into the tools and meetings your team already uses. Then we train your people to read the numbers and question them on their own.",
+      },
+    ],
+  },
+
+  outcomes: {
+    title: "Measurable Results From Better Analytics",
+    intro:
+      "Good analytics shows up in better decisions, so that's where we measure it. Typical results include:",
+    items: [
+      "One trusted source in place of conflicting spreadsheets",
+      "Reporting cycles cut from weeks to hours",
+      "Shifts in demand and revenue spotted before competitors see them",
+      "Less time spent hunting for and cleaning data",
+      "Early warning of churn and risk, while there's still time to act",
+      "A shared, evidence-based view for leadership",
+    ],
+  },
+
+  industries: {
+    title: "Where Better Data Makes the Biggest Difference",
+    items: [
+      {
+        title: "Healthcare",
+        text: "Patient flow, missed appointments and resource use all leave a data trail. Analytics turns that trail into staffing and scheduling decisions that cut waiting times without lowering standards of care or privacy.",
+        linkText: "Explore AI for Healthcare",
+        href: "/industries/healthcare",
+      },
+      {
+        title: "Hospitality",
+        text: "Occupancy, pricing and guest feedback rarely sit in the same system. Bringing them together lets properties adjust rates, staffing and service before a quiet week turns into a lost one.",
+        linkText: "Explore AI for Hospitality",
+        href: "/industries/hospitality",
+      },
+      {
+        title: "Executive Reporting and Performance Tracking",
+        text: "In every industry, leadership teams lose hours each month reconciling reports. Our data analysis services replace that work with a single governed dashboard and numbers everyone already agrees on.",
+      },
+    ],
+  },
+
+  faq: {
+    title: "Frequently Asked Questions About Data Analytics",
+    items: [
+      {
+        q: "What is data analytics?",
+        a: "Data analytics is the process of collecting, cleaning and analysing business data to find patterns, explain what happened and predict what comes next. It ranges from basic reports and dashboards to forecasting models that feed into planning.",
+      },
+      {
+        q: "What do data analytics services include?",
+        a: "A typical engagement covers an audit of your data sources, building pipelines and a central warehouse, designing dashboards and adding predictive models where they pay off. We scope our data analytics solutions to each business, so you only pay for the layers you need.",
+      },
+      {
+        q: "What should I look for in a data analytics company?",
+        a: "Look for a team that starts with your business questions rather than the tools, cleans and governs your data before building dashboards, and trains your people to use the results. That's how we run every project at Webisdom.",
+      },
+      {
+        q: "How is Data & Analytics different from Artificial Intelligence services?",
+        a: "Data & Analytics prepares and interprets your data so you understand your business. Our Artificial Intelligence service builds on that foundation to create systems that make or automate decisions. Most AI projects run more smoothly when the analytics work comes first.",
+      },
+      {
+        q: "Who is this service best suited for?",
+        a: "Any business that makes regular decisions using several data sources, especially teams stuck reconciling spreadsheets or waiting days for reports. If your data is already clean and centralised, you may be ready to move straight to AI development.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Related Services",
+    items: [
+      {
+        name: "Artificial Intelligence",
+        text: "Builds models and decision systems on a strong data foundation.",
+        href: "/services/artificial-intelligence",
+      },
+      {
+        name: "AI Strategy Consulting",
+        text: "Sets the roadmap that shows which data to invest in first.",
+        href: "/services/ai-strategy-consulting",
+      },
+      {
+        name: "Intelligent Automation",
+        text: "Puts your clean, connected data to work in automated workflows.",
+        href: "/services/intelligent-automation",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to Make Decisions From Data Your Team Trusts?",
+    text: "Tell us which numbers your team argues about most. We'll show you how to bring them into one source everyone can rely on.",
+    button: "Start a Conversation",
+  },
+};
+
 const serviceContent: Record<string, ServiceContent> = {
   "artificial-intelligence": artificialIntelligence,
   "intelligent-automation": intelligentAutomation,
+  "data-analytics": dataAnalytics,
 };
 
 export default serviceContent;
