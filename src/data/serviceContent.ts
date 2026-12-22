@@ -17,7 +17,7 @@ export type ServiceContent = {
   };
   faq: { title: string; items: { q: string; a: string }[] };
   related: { title: string; items: { name: string; text: string; href: string }[] };
-  cta: { title: string; text: string; button: string; footerText: string };
+  cta: { title: string; text: string; button: string; footerText?: string };
 };
 
 const artificialIntelligence: ServiceContent = {
@@ -169,8 +169,153 @@ const artificialIntelligence: ServiceContent = {
   },
 };
 
+const intelligentAutomation: ServiceContent = {
+  slug: "intelligent-automation",
+
+  h1: "Intelligent AI Automation That Takes Repetitive Work Off Your Team",
+  tagline: "Automate the repetitive work so your people can do the rest.",
+  intro:
+    "Intelligent automation combines AI with workflow automation, so software can read, decide and act on work that used to need a person at every step. Webisdom's AI automation services take over the invoice checks, data entry, approvals and follow-ups that eat up your team's week. They hand that work to systems that get faster and more accurate the more they're used. The result is business automation that copes with messy real-world inputs as well as the clean examples a demo is built on.",
+  badge: ["AI Automation", "Workflow Intelligence", "Ready to Scale"],
+
+  approach: {
+    title: "AI-Powered Automation Built Around Your Bottlenecks",
+    text: "Traditional automation follows fixed rules, and it breaks as soon as reality doesn't. An invoice arrives in a new format, a customer words a request oddly, or an exception turns up that nobody planned for. We build AI-powered automation that handles those exceptions as well. We also start where your team is losing the most hours, which isn't always where automation is easiest to show off.",
+  },
+
+  services: {
+    title: "Automation Solutions We Build",
+    intro:
+      "We combine four building blocks, depending on where your operation is losing time.",
+    items: [
+      {
+        title: "Document Intelligence",
+        text: "Systems that read invoices, contracts and forms, pull out the details that matter and send them on, so nobody has to retype a field.",
+      },
+      {
+        title: "Workflow Orchestration",
+        text: "Approvals, handoffs and follow-ups that move between people and systems on their own. A person is brought in only when there's a real exception.",
+      },
+      {
+        title: "AI Agents and Assistants",
+        text: "Agents built for specific tasks. They answer requests, update records and trigger actions in the tools your team already uses every day.",
+      },
+      {
+        title: "Monitoring and Alerting",
+        text: "Checks that run around the clock, watch your operations for anything unusual and raise a flag as soon as something drifts off course.",
+      },
+    ],
+  },
+
+  process: {
+    title: "How Our AI Automation Process Works",
+    steps: [
+      {
+        title: "1. Map the Work",
+        text: "We trace how a process runs today, including the workarounds nobody wrote down. Then we pick the steps where automation saves the most time for the least risk.",
+      },
+      {
+        title: "2. Automate and Train",
+        text: "We build the automation, train it on your own documents and edge cases, and run it alongside your team until its decisions match theirs.",
+      },
+      {
+        title: "3. Scale and Tune",
+        text: "Once your team trusts it, we extend it to related processes and keep improving accuracy as volumes, formats and rules change.",
+      },
+    ],
+  },
+
+  outcomes: {
+    title: "Measurable Results From Intelligent Automation",
+    intro:
+      "We judge automation on three things: hours saved, errors avoided and time gained. Typical results include:",
+    items: [
+      "Hundreds of staff hours returned every month",
+      "Documents processed in seconds instead of days",
+      "Fewer keying and reconciliation errors",
+      "Operations that keep running through peaks and after hours",
+      "Faster approvals and customer turnaround",
+      "Lower cost per transaction as volume grows",
+    ],
+  },
+
+  industries: {
+    title: "Where Business Automation Services Make the Biggest Impact",
+    items: [
+      {
+        title: "Fintech",
+        text: "Onboarding paperwork, KYC document checks and reconciliation are high-volume, rule-heavy and closely audited. That makes them a strong fit for automation that keeps a full record of every decision.",
+        linkText: "Explore AI for Fintech",
+        href: "/industries/bfsi",
+      },
+      {
+        title: "Hospitality",
+        text: "Reservations, guest requests and back-of-house coordination create a steady stream of small tasks. Automating them gives front-desk and operations staff more time for the guests in front of them.",
+        linkText: "Explore AI for Hospitality",
+        href: "/industries/hospitality",
+      },
+      {
+        title: "Customer Support Operations",
+        text: "Ticket triage, routing and first-response drafts are some of the quickest wins in any industry, because the volume is steady and the patterns are easy to learn.",
+        linkText: "Explore our AI development services",
+        href: "/services/artificial-intelligence",
+      },
+    ],
+  },
+
+  faq: {
+    title: "Frequently Asked Questions About AI Automation",
+    items: [
+      {
+        q: "What is intelligent automation?",
+        a: "Intelligent automation combines AI with process automation, so software can handle tasks that involve reading, judgement and variation, not only fixed rules. It covers document processing, decision routing and AI agents that work across your existing systems.",
+      },
+      {
+        q: "What do AI automation services include?",
+        a: "A typical engagement covers process discovery, building and training the automation on your real data, connecting it to your current tools and monitoring it after launch. We scope each process separately, so you pay for the workflows that matter to you and not for a bundle you won't use.",
+      },
+      {
+        q: "How is AI-powered automation different from RPA?",
+        a: "Robotic process automation (RPA) repeats fixed clicks and keystrokes, and it stops when a format changes. AI-powered automation can read unstructured documents, understand what a request means and adjust when inputs vary.",
+      },
+      {
+        q: "Who are business automation services best suited for?",
+        a: "Teams that run high-volume, repetitive processes such as finance operations, onboarding, support and back-office coordination, where delays and manual errors cost money. If a task is rare or highly custom, it usually isn't the best place to start.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Related Services",
+    items: [
+      {
+        name: "Artificial Intelligence",
+        text: "Custom models and decision systems for processes that need more than automation.",
+        href: "/services/artificial-intelligence",
+      },
+      {
+        name: "AI Strategy Consulting",
+        text: "Helps you decide which processes to automate first, and in what order.",
+        href: "/services/ai-strategy-consulting",
+      },
+      {
+        name: "AI Auditing Services",
+        text: "A quick, honest check of where automation would pay off before you commit budget.",
+        href: "/services#ai-audit",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to Hand Your Repetitive Work to AI Automation?",
+    text: "Tell us which process takes up most of your team's time. We'll show you how our automation solutions could handle it and what it would take to get started.",
+    button: "Start a Conversation",
+  },
+};
+
 const serviceContent: Record<string, ServiceContent> = {
   "artificial-intelligence": artificialIntelligence,
+  "intelligent-automation": intelligentAutomation,
 };
 
 export default serviceContent;
