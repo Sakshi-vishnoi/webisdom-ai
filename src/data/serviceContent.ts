@@ -1,5 +1,4 @@
 
-
 export type ServiceContent = {
   slug: string;
   h1: string;
@@ -96,19 +95,19 @@ const artificialIntelligence: ServiceContent = {
         title: "Hospitality",
         text: "Hotels don't need another chatbot. They need guest communication that runs around the clock and occupancy forecasts that spot a slow week before it arrives.",
         linkText: "Explore AI for Hospitality",
-        href: "/industries/hospitality",
+        href: "/industry/hospitality",
       },
       {
         title: "Fintech",
         text: "Fraud rarely announces itself, and underwriting shouldn't take a week. We build the pattern detection and compliance layers that let fintech teams move faster without taking on extra risk.",
         linkText: "Explore AI for Fintech",
-        href: "/industries/bfsi",
+        href: "/industry/bfsi",
       },
       {
         title: "Healthcare",
         text: "There's almost no room for error in healthcare, so our work here focuses on reducing admin load and supporting clinical decisions. Judgement that needs to stay human stays human.",
         linkText: "Explore AI for Healthcare",
-        href: "/industries/healthcare",
+        href: "/industry/healthcare",
       },
     ],
   },
@@ -245,13 +244,13 @@ const intelligentAutomation: ServiceContent = {
         title: "Fintech",
         text: "Onboarding paperwork, KYC document checks and reconciliation are high-volume, rule-heavy and closely audited. That makes them a strong fit for automation that keeps a full record of every decision.",
         linkText: "Explore AI for Fintech",
-        href: "/industries/bfsi",
+        href: "/industry/bfsi",
       },
       {
         title: "Hospitality",
         text: "Reservations, guest requests and back-of-house coordination create a steady stream of small tasks. Automating them gives front-desk and operations staff more time for the guests in front of them.",
         linkText: "Explore AI for Hospitality",
-        href: "/industries/hospitality",
+        href: "/industry/hospitality",
       },
       {
         title: "Customer Support Operations",
@@ -389,13 +388,13 @@ const dataAnalytics: ServiceContent = {
         title: "Healthcare",
         text: "Patient flow, missed appointments and resource use all leave a data trail. Analytics turns that trail into staffing and scheduling decisions that cut waiting times without lowering standards of care or privacy.",
         linkText: "Explore AI for Healthcare",
-        href: "/industries/healthcare",
+        href: "/industry/healthcare",
       },
       {
         title: "Hospitality",
         text: "Occupancy, pricing and guest feedback rarely sit in the same system. Bringing them together lets properties adjust rates, staffing and service before a quiet week turns into a lost one.",
         linkText: "Explore AI for Hospitality",
-        href: "/industries/hospitality",
+        href: "/industry/hospitality",
       },
       {
         title: "Executive Reporting and Performance Tracking",
@@ -535,13 +534,13 @@ const customerExperience: ServiceContent = {
         title: "Hospitality",
         text: "Guests judge a stay by small moments, like how quickly a request is answered and whether the room is ready the way they expected. Personalised service that's available around the clock keeps those moments smooth from booking to checkout.",
         linkText: "Explore AI for Hospitality",
-        href: "/industries/hospitality",
+        href: "/industry/hospitality",
       },
       {
         title: "Healthcare",
         text: "Patients want clear communication and short waits, especially when they're anxious. Digital tools handle reminders, questions and follow-ups, so staff can focus on care.",
         linkText: "Explore AI for Healthcare",
-        href: "/industries/healthcare",
+        href: "/industry/healthcare",
       },
       {
         title: "Customer Support and Service Operations",
@@ -600,11 +599,156 @@ const customerExperience: ServiceContent = {
   },
 };
 
+const cloudInfrastructure: ServiceContent = {
+  slug: "cloud-infrastructure",
+
+  h1: "Cloud Computing Services That Scale With Your Business",
+  tagline: "Infrastructure that grows with you instead of holding you back.",
+  intro:
+    "Cloud computing services cover the design, migration and ongoing management of the servers, networks and systems your business runs on, so your platforms stay fast, secure and affordable as they grow. Webisdom's cloud services help companies move off expensive, ageing infrastructure onto environments built for their real traffic patterns and compliance needs. The result is cloud infrastructure your team no longer has to worry about, because it was built for growth before growth became a problem.",
+  badge: ["Cloud", "Infrastructure", "Ready to Scale"],
+
+  approach: {
+    title: "Cloud Infrastructure Designed Around Your Workloads",
+    text: "Many cloud projects simply move the same problems to a more expensive address. We start by understanding your workloads, traffic patterns and cost drivers. Then we design cloud solutions around them, rather than reaching for whichever setup is easiest to sell. You get infrastructure sized for what your business needs, with room to grow and no need for a rebuild in eighteen months.",
+  },
+
+  services: {
+    title: "Our Cloud Infrastructure Services",
+    intro:
+      "We usually work in four areas, and they're often combined into a single migration or modernisation project.",
+    items: [
+      {
+        title: "Cloud Migration",
+        text: "Moving workloads from on-premise or outdated setups to modern cloud infrastructure, with as little disruption to daily operations as possible.",
+      },
+      {
+        title: "Infrastructure as Code",
+        text: "Environments defined in version-controlled code, so setting them up is repeatable, auditable and no longer dependent on one person's memory.",
+      },
+      {
+        title: "Cost and Performance Optimisation",
+        text: "Right-sizing resources and removing waste, so your cloud bill reflects what you use rather than what someone provisioned once and forgot about.",
+      },
+      {
+        title: "Security and Compliance Architecture",
+        text: "Network segmentation, access controls and monitoring built to meet your industry's regulatory requirements from day one.",
+      },
+    ],
+  },
+
+  process: {
+    title: "How Our Cloud Computing Services Work",
+    steps: [
+      {
+        title: "1. Assess",
+        text: "We map your current infrastructure, workloads and spending. Then we flag what's safe to move as it is and what needs redesigning first.",
+      },
+      {
+        title: "2. Migrate and Modernise",
+        text: "We move workloads in planned stages and test at every step. Along the way, we rebuild the parts worth improving instead of carrying every old problem across.",
+      },
+      {
+        title: "3. Operate and Optimise",
+        text: "After launch, we keep monitoring performance, cost and security, and adjust the environment as usage and business needs change.",
+      },
+    ],
+  },
+
+  outcomes: {
+    title: "Measurable Results From Better Cloud Infrastructure",
+    intro:
+      "Good infrastructure work shows up in your uptime, your speed and your monthly bill. Typical results include:",
+    items: [
+      "Lower cloud spend through right-sized resources",
+      "Less downtime during peak traffic",
+      "Provisioning time cut from weeks to hours",
+      "Stronger protection against common attack paths",
+      "Simpler audits with compliance controls built in",
+      "Capacity that scales automatically as demand grows",
+    ],
+  },
+
+  industries: {
+    title: "Where Our Cloud Solutions Make the Biggest Impact",
+    items: [
+      {
+        title: "Fintech",
+        text: "Financial platforms need infrastructure that meets strict regulatory and uptime requirements without costs climbing as transaction volumes grow. We design for both from the start.",
+        linkText: "Explore AI for Fintech",
+        href: "/industry/bfsi",
+      },
+      {
+        title: "Healthcare",
+        text: "Patient data needs strong access controls, encryption and audit trails built in from the beginning, rather than added after a compliance review finds the gap.",
+        linkText: "Explore AI for Healthcare",
+        href: "/industry/healthcare",
+      },
+      {
+        title: "Growing SaaS and Enterprise Platforms",
+        text: "Fast-growing platforms can outgrow their original infrastructure almost overnight. Our cloud infrastructure services prepare you for the next stage of growth before it turns into an outage.",
+        linkText: "Explore our digital engineering services",
+        href: "/services/digital-engineering",
+      },
+    ],
+  },
+
+  faq: {
+    title: "Frequently Asked Questions About Cloud Computing Services",
+    items: [
+      {
+        q: "What are cloud computing services?",
+        a: "Cloud computing services cover designing, migrating and managing the servers, networks and storage a business runs its software on, usually on platforms such as AWS, Azure or Google Cloud. They include everything from the first migration to ongoing performance and cost management.",
+      },
+      {
+        q: "What do your cloud infrastructure services include?",
+        a: "A typical engagement covers an assessment of your current environment, a staged migration plan, moving and testing workloads, and monitoring and cost controls after launch. We scope the work around your systems rather than a fixed migration template.",
+      },
+      {
+        q: "How is Cloud & Infrastructure different from Digital Engineering?",
+        a: "Cloud & Infrastructure covers the servers, networks and environments your software runs on. Digital Engineering covers building and modernising the software itself. Clients often use both, because new software runs best on infrastructure designed to support it.",
+      },
+      {
+        q: "Who are cloud solutions best suited for?",
+        a: "Businesses facing rising cloud costs, outgrowing their current setup, preparing for a compliance audit or still running critical systems on ageing on-premise hardware. If your current setup is stable and cost-efficient, a lighter optimisation review may be all you need.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Related Services",
+    items: [
+      {
+        name: "Digital Engineering",
+        text: "Builds and modernises the software that runs on this infrastructure.",
+        href: "/services/digital-engineering",
+      },
+      {
+        name: "Intelligent Automation",
+        text: "Automates the operational tasks that keep infrastructure running smoothly.",
+        href: "/services/intelligent-automation",
+      },
+      {
+        name: "AI Auditing Services",
+        text: "An honest first look at where your infrastructure costs and risks sit.",
+        href: "/services#ai-audit",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready for Cloud Infrastructure That Keeps Up With You?",
+    text: "Tell us where your current setup is costing you time or money. We'll show you where our cloud services can help first.",
+    button: "Start a Conversation",
+  },
+};
+
 const serviceContent: Record<string, ServiceContent> = {
   "artificial-intelligence": artificialIntelligence,
   "intelligent-automation": intelligentAutomation,
   "data-analytics": dataAnalytics,
   "customer-experience": customerExperience,
+  "cloud-infrastructure": cloudInfrastructure,
 };
 
 export default serviceContent;
