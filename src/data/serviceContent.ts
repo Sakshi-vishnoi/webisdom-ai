@@ -885,6 +885,151 @@ const digitalEngineering: ServiceContent = {
   },
 };
 
+const aiStrategyConsulting: ServiceContent = {
+  slug: "ai-strategy-consulting",
+
+  h1: "AI Strategy Consulting That Turns Ambition Into a Roadmap",
+  tagline: "A roadmap before a rollout, built for what your business needs next.",
+  intro:
+    "Most AI projects that fail don't fail on the technology. They fail on order: the business builds before it plans. Webisdom's AI Strategy Consulting turns a loose goal like \"use more AI\" into a prioritised roadmap backed by evidence, so every dollar you spend on development has a clear reason behind it. It's enterprise AI strategy based on your data, your industry's constraints and what your team can realistically deliver.",
+  badge: ["Strategy", "Roadmapping", "Enterprise-Ready"],
+
+  approach: {
+    title: "An AI Strategy Built Around Your Constraints",
+    text: "Plenty of firms sell AI strategy as a slide deck of frameworks that would fit any business in any industry. That's why so few of those decks get used. We start somewhere else. Each strategy session begins with your audit findings, the state of your data and the regulations that apply to your sector. What comes out is a plan your team can run, instead of a best-case theory that fades after the next meeting.",
+  },
+
+  services: {
+    title: "What Our Artificial Intelligence Strategy Consulting Covers",
+    intro:
+      "Strategy work has four parts, and they need to fit together before any build starts.",
+    items: [
+      {
+        title: "Use Case Prioritisation",
+        text: "A ranked shortlist of AI opportunities, scored on feasibility, cost and business impact. Your first project is then the one most likely to prove its value quickly.",
+      },
+      {
+        title: "Data and Infrastructure Readiness Planning",
+        text: "A clear picture of what your current systems can support today, what needs work first and a realistic timeline for closing the gap.",
+      },
+      {
+        title: "Risk and Compliance Mapping",
+        text: "The regulatory and operational risks for your industry, written into the roadmap from the start rather than added as a checklist at the end.",
+      },
+      {
+        title: "Phased Rollout Planning",
+        text: "A staged implementation plan with a success metric for each phase. Problems show up early, while they're cheap to fix, instead of after a full rollout.",
+      },
+    ],
+  },
+
+  process: {
+    title: "How Our AI Strategy Consulting Process Works",
+    steps: [
+      {
+        title: "1. Synthesise",
+        text: "We take your audit findings, or run a short audit if you haven't had one, and turn them into a shortlist of AI use cases ranked for your business.",
+      },
+      {
+        title: "2. Stress-Test",
+        text: "We test each shortlisted use case against your data readiness, compliance requirements and team capacity. Anything your team can't deliver stays off the final roadmap.",
+      },
+      {
+        title: "3. Deliver the Roadmap",
+        text: "You get a phased plan with milestones, resourcing needs and success metrics. Hand it to your internal team, or move straight into development with ours.",
+      },
+    ],
+  },
+
+  outcomes: {
+    title: "Measurable Outcomes From Your AI Strategy",
+    intro:
+      "A strategy engagement should change what you build next. A document that sits untouched in a shared drive doesn't count. Typical results include:",
+    items: [
+      "Less money spent on the wrong AI use case",
+      "A shorter path from idea to working prototype",
+      "Compliance risks found before development begins",
+      "Leadership aligned around one prioritised roadmap",
+      "Less rework caused by unclear early scoping",
+      "A measurable success metric for every AI investment",
+    ],
+  },
+
+  industries: {
+    title: "Where Enterprise AI Strategy Makes the Biggest Difference",
+    items: [
+      {
+        title: "Fintech",
+        text: "Financial institutions bring us in before they commit budget to a build. In fintech, a wrong first move carries regulatory consequences as well as wasted spend.",
+        linkText: "Explore AI for Fintech",
+        href: "/industry/bfsi",
+      },
+      {
+        title: "Healthcare",
+        text: "In healthcare, strategy means putting clinical, administrative and compliance priorities in the right order from the start. Adding AI to a live clinical workflow later costs far more than planning for it up front.",
+        linkText: "Explore AI for Healthcare",
+        href: "/industry/healthcare",
+      },
+      {
+        title: "Hospitality",
+        text: "Hospitality groups usually come to us with more AI ideas than budget. Our job is to narrow that list to the two or three that will move occupancy or guest satisfaction numbers.",
+        linkText: "Explore AI for Hospitality",
+        href: "/industry/hospitality",
+      },
+    ],
+  },
+
+  faq: {
+    title: "Frequently Asked Questions About AI Strategy Consulting",
+    items: [
+      {
+        q: "What is AI Strategy Consulting?",
+        a: "It's the planning stage between deciding you want AI and building it. It covers use case prioritisation, a data readiness assessment, compliance mapping and a phased rollout plan, all specific to your business.",
+      },
+      {
+        q: "What does an AI strategy engagement include?",
+        a: "A typical engagement has three stages: a review of where you are now, stress-testing of the shortlisted use cases against real constraints, and a phased roadmap with milestones and success metrics for each stage. Most engagements take a few weeks rather than months.",
+      },
+      {
+        q: "How is artificial intelligence strategy consulting different from your Artificial Intelligence services?",
+        a: "Strategy consulting decides what to build and in what order, before development starts. Our Artificial Intelligence service is where that roadmap becomes a working system that is built, tested and deployed.",
+      },
+      {
+        q: "Who is enterprise AI strategy consulting best suited for?",
+        a: "Organisations that want to use AI but don't have a clear starting point, and teams that tried building without a plan and want their next move to stick. If you already know exactly what you want built, you may be ready to go straight to development.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Related Services",
+    items: [
+      {
+        name: "Artificial Intelligence",
+        text: "Where a finished roadmap is built, tested and deployed.",
+        href: "/services/artificial-intelligence",
+      },
+      {
+        name: "AI Auditing Services",
+        text: "The diagnostic that most strategy engagements build on.",
+        href: "/services#ai-audit",
+      },
+      {
+        name: "Data & Analytics",
+        text: "The infrastructure work a strategy roadmap often depends on.",
+        href: "/services/data-analytics",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to Build an AI Strategy Your Team Can Deliver?",
+    text: "Tell us what you want AI to do for your business. We'll help you work out what to build first, what to leave for later and what to skip.",
+    button: "Start a Conversation",
+    footerText: "Build what's next with AI.",
+  },
+};
+
 const serviceContent: Record<string, ServiceContent> = {
   "artificial-intelligence": artificialIntelligence,
   "intelligent-automation": intelligentAutomation,
@@ -892,6 +1037,7 @@ const serviceContent: Record<string, ServiceContent> = {
   "customer-experience": customerExperience,
   "cloud-infrastructure": cloudInfrastructure,
   "digital-engineering": digitalEngineering,
+  "ai-strategy-consulting": aiStrategyConsulting,
 };
 
 export default serviceContent;
