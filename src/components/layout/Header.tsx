@@ -239,39 +239,39 @@ const navigationData = {
       items: [
         {
           name: "BFSI",
-          href: "/industries/bfsi",
+          href: "/industry/bfsi",
         },
         {
           name: "Healthcare",
-          href: "/industries/healthcare",
+          href: "/industry/healthcare",
         },
         {
           name: "Retail",
-          href: "/industries/retail",
+          href: "/industry/retail",
         },
         {
           name: "Automotive",
-          href: "/industries/automotive",
+          href: "/industry/automotive",
         },
         {
           name: "Education",
-          href: "/industries/education",
+          href: "/industry/education",
         },
         {
           name: "Government",
-          href: "/industries/government",
+          href: "/industry/government",
         },
         {
           name: "Real Estate",
-          href: "/industries/real-estate",
+          href: "/industry/real-estate",
         },
         {
           name: "Hospitality",
-          href: "/industries/hospitality",
+          href: "/industry/hospitality",
         },
         {
           name: "Startups",
-          href: "/industries/startups",
+          href: "/industry/startups",
         },
       ],
     },
@@ -386,6 +386,11 @@ const Header = () => {
   // ===================================================
 
   const isActive = (path: string) => {
+    // industry pages live at /industry/<name>, so keep "Industries" lit
+    if (path === "/industries" && location.pathname.startsWith("/industry/")) {
+      return true;
+    }
+
     return (
       location.pathname === path ||
       location.pathname.startsWith(`${path}/`)
