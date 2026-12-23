@@ -1,6 +1,236 @@
-//new redirect
+//new redirect 
 {
   "redirects": [
+    {
+      "source": "/products/voice-xperience",
+      "destination": "/products/ai-voice-agent",
+      "permanent": true
+    },
+    {
+      "source": "/products/voice-clone-studio",
+      "destination": "/products/ai-voice-agent",
+      "permanent": true
+    },
+    {
+      "source": "/products/talentflow-bot",
+      "destination": "/products/hrms",
+      "permanent": true
+    },
+    {
+      "source": "/products/doc-brain-rag",
+      "destination": "/products/ai-knowledge-base",
+      "permanent": true
+    },
+    {
+      "source": "/products/legal-contract-ai",
+      "destination": "/products/ai-document-intelligence",
+      "permanent": true
+    },
+    {
+      "source": "/products/ai-pms",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/restaurant-agent",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/rms",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/price-surger",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/retail-heatmap",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/fraud-sentinel",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/quant-trader-bot",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/loan-agent",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/stock-sentiment",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/medi-scan-ai",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/drug-discovery",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/warehouse-bot",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/coworking-agent",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/factory-iot-twin",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/safety-gear-detect",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/agri-bot-arm",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/agri-vision",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/sql-agent-pro",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/competitor-spy",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/task-master-agi",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/research-gpt",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/podcast-dubber",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/video-summarizer",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/brand-voice-genie",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/phish-guard",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/pentest-bot",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/defi-sniper",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/etl-pipeline-ai",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/compliance-agent",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/ethical-ai-guard",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/data-governance-bot",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/ai-chieftain",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/dev-auto-gpt",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/vision-guard-edge",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/ferozee-avatar",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/drone-swarm-ai",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/code-refactor-ai",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/energy-optimizer",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/community-bot",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/smart-desk",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
+    {
+      "source": "/products/meeting-minutes",
+      "destination": "/products/custom-ai-products",
+      "permanent": true
+    },
     {
       "source": "/industry/coworking",
       "destination": "/industries",
