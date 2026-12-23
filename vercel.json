@@ -1,12 +1,46 @@
+//new redirect
 {
+  "redirects": [
+    {
+      "source": "/industry/coworking",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry/fintech",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry/revenue",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry/legal",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry/manufacturing",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry/agtech",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry/tech",
+      "destination": "/industries",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/sitemap.xml",
-      "destination": "/webisdom-ai-sitemap"
-    },
-    {
-      "source": "/robots.txt",
-      "destination": "/robots.txt"
+      "destination": "/webisdom-ai-sitemap.xml"
     },
     {
       "source": "/(.*)",
