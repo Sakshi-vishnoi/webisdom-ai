@@ -145,7 +145,7 @@ const Industries = () => {
                   >
 
                     <Link
-                      to={`/industries/${industry.slug}`}
+                      to={`/industry/${industry.slug}`}
                       className="relative flex h-full min-h-[330px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-200 hover:shadow-2xl hover:shadow-cyan-100/40"
                     >
 
