@@ -1,4 +1,5 @@
 
+
 export type ServiceContent = {
   slug: string;
   h1: string;
@@ -154,7 +155,7 @@ const artificialIntelligence: ServiceContent = {
       {
         name: "AI Auditing Services",
         text: "An honest view of where AI would help before you commit to a build.",
-        href: "/services#ai-audit",
+        href: "/services?section=ai-audit",
       },
     ],
   },
@@ -299,7 +300,7 @@ const intelligentAutomation: ServiceContent = {
       {
         name: "AI Auditing Services",
         text: "A quick, honest check of where automation would pay off before you commit budget.",
-        href: "/services#ai-audit",
+        href: "/services?section=ai-audit",
       },
     ],
   },
@@ -731,7 +732,7 @@ const cloudInfrastructure: ServiceContent = {
       {
         name: "AI Auditing Services",
         text: "An honest first look at where your infrastructure costs and risks sit.",
-        href: "/services#ai-audit",
+        href: "/services?section=ai-audit",
       },
     ],
   },
@@ -1012,7 +1013,7 @@ const aiStrategyConsulting: ServiceContent = {
       {
         name: "AI Auditing Services",
         text: "The diagnostic that most strategy engagements build on.",
-        href: "/services#ai-audit",
+        href: "/services?section=ai-audit",
       },
       {
         name: "Data & Analytics",
