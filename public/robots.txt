@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://webisdom.ai/webisdom-ai-sitemap.xml
+Sitemap: https://webisdom.ai/sitemap.xml
