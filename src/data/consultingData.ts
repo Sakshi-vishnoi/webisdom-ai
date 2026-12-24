@@ -473,51 +473,143 @@ const consultingData: ConsultingData[] = [
     number: "04",
     category: "Data Consulting",
     title: "Data",
-    tagline:
-      "Transform business data into intelligence you can act on.",
-    description:
-      "Build a trusted data foundation that helps organizations manage, understand, and use their data to make faster and smarter business decisions.",
-
+    tagline: "Clean, governed data your teams and AI can rely on.",
+    h1: "Data Consulting That Turns Scattered Data Into a Trusted Business Asset",
+    description: "Webisdom's data consulting helps businesses decide what data they need, who owns it, how it should be managed and how it will be used for reporting, analytics and AI. Our consultants connect data decisions to the business decisions they support, so investment goes where it makes a measurable difference. The result is data that people trust, that meets privacy rules and that is ready for whatever you build on it next.",
+    overview: {
+      title: "Data Strategy Consulting That Builds a Stronger Foundation",
+      paragraphs: [
+        "Most businesses have plenty of data and still struggle to use it. Reports disagree, nobody is sure which system holds the right figure, and AI projects stall because the data underneath them isn't ready. Our data strategy consulting tackles those problems at the source, starting with the decisions your business needs to make.",
+        "We combine business thinking, technology expertise and practical execution. Our consultants work with the teams who create and use your data, set clear ownership and rules, and design an architecture that fits your systems and budget, so improvements last after the engagement ends.",
+      ],
+    },
+    capabilities: {
+      title: "How Our Data Consulting Services Can Help",
+      intro: "Our data consulting services cover the full path from planning your data to putting it in front of decision-makers.",
+    },
     features: [
       {
         title: "Data Strategy",
-        description:
-          "Create a data strategy aligned with business priorities, analytics requirements, and organizational goals.",
+        description: "Create a data strategy aligned with business priorities, analytics requirements and organisational goals.",
       },
       {
         title: "Data Architecture",
-        description:
-          "Design scalable data architectures that bring together information from multiple business systems.",
+        description: "Design scalable data architectures that bring together information from multiple business systems.",
       },
       {
         title: "Data Engineering",
-        description:
-          "Build reliable pipelines and data infrastructure for collecting, transforming, and delivering business data.",
+        description: "Build reliable pipelines and data infrastructure for collecting, transforming and delivering business data.",
       },
       {
         title: "Business Intelligence",
-        description:
-          "Transform business data into dashboards, reports, KPIs, and actionable insights.",
+        description: "Turn business data into dashboards, reports, KPIs and actionable insights.",
       },
     ],
-
+    process: {
+      title: "How Our Data Consulting Engagements Work",
+      steps: [
+        {
+          title: "1. Assess",
+          text: "We review your data sources, systems, quality and current reporting, and talk to the people who rely on the numbers. You get a clear picture of what's working, what isn't and why.",
+        },
+        {
+          title: "2. Design",
+          text: "We agree priorities with your leaders and design the target state, including governance, architecture and a phased roadmap with owners and success measures.",
+        },
+        {
+          title: "3. Implement",
+          text: "We build the pipelines, platforms and dashboards in the plan, working alongside your team, and track progress against the goals we agreed.",
+        },
+      ],
+    },
+    outcomes: {
+      title: "Measurable Outcomes From Data Consulting",
+      intro: "Each engagement is measured against goals agreed at the start. Typical outcomes include:",
+    },
     benefits: [
-      "Create a trusted data foundation",
-      "Improve data accessibility",
-      "Make faster data-driven decisions",
-      "Reduce data silos",
-      "Improve reporting and analytics",
-      "Create scalable data capabilities",
+      "One agreed figure for every key metric",
+      "Data from separate systems brought together",
+      "Fewer manual exports and spreadsheet reports",
+      "Dashboards that track the KPIs leaders use",
+      "Faster, more reliable management reporting",
+      "AI projects that start on trusted data",
     ],
-
-    useCases: [
-      "Data strategy",
-      "Data engineering",
-      "Business intelligence",
-      "Data analytics",
-      "Data platforms",
-      "Enterprise reporting",
-    ],
+    useCases: [],
+    industries: {
+      title: "Where Data Consulting Fits Best",
+      intro: "We work with businesses where data quality and data rules have real consequences.",
+      items: [
+        {
+          title: "Fintech and BFSI",
+          text: "Banks, lenders and insurers hold large volumes of sensitive customer data across many systems. We help them set ownership and controls, meet regulatory reporting and privacy rules, and prepare data for risk models and automation.",
+          linkText: "Explore AI for BFSI",
+          href: "/industry/bfsi",
+        },
+        {
+          title: "Healthcare",
+          text: "Healthcare providers keep patient, clinical and billing data in separate systems that rarely agree. We help them define how records should be matched, shared and protected, so reporting improves without putting privacy at risk.",
+          linkText: "Explore AI for Healthcare",
+          href: "/industry/healthcare",
+        },
+        {
+          title: "Hospitality",
+          text: "Hotels and hospitality groups collect guest data through booking engines, property systems and loyalty programmes. We help them connect that data into one reliable guest view that supports pricing, marketing and service decisions.",
+          linkText: "Explore AI for Hospitality",
+          href: "/industry/hospitality",
+        },
+      ],
+    },
+    faq: {
+      title: "Data Consulting FAQs",
+      items: [
+        {
+          q: "What does data consulting involve?",
+          a: "Data consulting is expert help with how a business should collect, organise and use its data. It usually covers data strategy, data architecture, data engineering and business intelligence. The goal is data that supports better decisions and is ready for analytics and AI.",
+        },
+        {
+          q: "How is data consulting different from data analytics services?",
+          a: "Data consulting starts with strategy and architecture, so every pipeline and dashboard is built for a clear business reason. Our Data & Analytics service focuses on running analytics day to day, including predictive models, reporting and ongoing data quality. Many clients start with consulting to set the direction, then rely on Data & Analytics as their needs grow.",
+        },
+        {
+          q: "When should a company bring in data consultants?",
+          a: "Common signs include reports that don't agree, unclear ownership of key data, new privacy obligations, or AI projects that stall because the data isn't ready. Outside help is also useful before a major platform change, so the new system doesn't inherit old problems.",
+        },
+        {
+          q: "What should you look for in data advisory services?",
+          a: "Look for advisers who start with your business decisions rather than tools, understand the privacy rules in your industry and can work with your existing systems. It also helps if they can support implementation, so the strategy turns into real change.",
+        },
+        {
+          q: "What do you get at the end of a data consulting engagement?",
+          a: "You get an assessment of your current data, a data strategy tied to business goals and a target architecture with a phased roadmap. Depending on the scope, you'll also have working pipelines and dashboards for your highest-priority reports.",
+        },
+      ],
+    },
+    related: {
+      title: "Related Consulting & Services",
+      items: [
+        {
+          name: "Data & Analytics",
+          text: "For ongoing analytics, predictive models and reporting support. Visit Data & Analytics.",
+          href: "/services/data-analytics",
+        },
+        {
+          name: "AI Consulting",
+          text: "Shows where AI can use your data once it's ready.",
+          href: "/consulting/ai",
+        },
+        {
+          name: "Cloud Consulting",
+          text: "Plans the cloud platforms your data will run on.",
+          href: "/consulting/cloud",
+        },
+        {
+          name: "Enterprise Architecture Consulting",
+          text: "Designs how data, applications and systems fit together across the business.",
+          href: "/consulting/enterprise-architecture",
+        },
+      ],
+    },
+    ctaText: "Tell us about your challenge, your goals and where you want your data to take you. We'll help you find the right path forward.",
   },
 
   {
