@@ -592,8 +592,8 @@ const ConsultingDetail = () => {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-500">
-            Tell us about your challenge, your goals, and where you
-            want to go. We'll help you find the right path forward.
+            {consulting.ctaText ||
+              "Tell us about your challenge, your goals, and where you want to go. We'll help you find the right path forward."}
           </p>
 
           <Link
