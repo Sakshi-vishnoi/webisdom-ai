@@ -13,6 +13,21 @@ export interface ConsultingData {
   features: ConsultingFeature[];
   benefits: string[];
   useCases: string[];
+
+  // Optional: pages without these keep the default text and layout
+  h1?: string;
+  heroLabel?: string;
+  overview?: { title: string; paragraphs: string[] };
+  capabilities?: { title: string; intro: string };
+  process?: { title: string; steps: { title: string; text: string }[] };
+  outcomes?: { title: string; intro: string };
+  industries?: {
+    title: string;
+    intro: string;
+    items: { title: string; text: string; linkText: string; href: string }[];
+  };
+  faq?: { title: string; items: { q: string; a: string }[] };
+  related?: { title: string; items: { name: string; text: string; href: string }[] };
 }
 
 const consultingData: ConsultingData[] = [
@@ -21,51 +36,143 @@ const consultingData: ConsultingData[] = [
     number: "01",
     category: "Digital Transformation",
     title: "Digital Transformation",
-    tagline:
-      "Turn technology into a connected engine for business growth.",
-    description:
-      "Modernize your business through a practical digital transformation strategy that connects people, processes, data, and technology to measurable business outcomes.",
-
+    tagline: "Turn technology into a connected engine for business growth.",
+    h1: "Digital Transformation Services for Businesses",
+    heroLabel: "Ready to Modernise",
+    description: "Webisdom's digital transformation services help businesses rethink how they work, using technology, data and AI to modernise processes, systems and customer experiences. Our consultants connect business goals to practical technology decisions, so change is planned, phased and measured from the start. The result is an organisation that runs faster, adapts more easily and gets more value from every technology investment.",
+    overview: {
+      title: "Digital Business Transformation Built on a Stronger Foundation",
+      paragraphs: [
+        "Digital transformation is rarely a single software rollout. Most of the work lies in changing how a business operates, serves customers and makes decisions, with technology making those changes possible. Our digital business transformation work keeps each change tied to outcomes your leadership already tracks.",
+        "We combine business thinking, technology expertise and practical execution. Our digital transformation consultants map how work really gets done today, design the target state with your teams and deliver change in phases, so operations keep running while the business moves forward.",
+      ],
+    },
+    capabilities: {
+      title: "How Our Digital Transformation Consulting Can Help",
+      intro: "Our digital transformation consulting covers four areas: strategy, operations, technology and experience.",
+    },
     features: [
       {
         title: "Transformation Strategy",
-        description:
-          "Define a practical transformation roadmap aligned with your organization's business goals and priorities.",
+        description: "A clear vision, business case and phased roadmap that connects every initiative to measurable goals.",
       },
       {
-        title: "Process Modernization",
-        description:
-          "Identify outdated processes and redesign them to improve efficiency, agility, and customer experiences.",
+        title: "Process Modernisation",
+        description: "Redesigned workflows that remove manual steps, handoffs and delays, with automation and AI where they add value.",
       },
       {
-        title: "Technology Modernization",
-        description:
-          "Modernize legacy technology environments and introduce scalable digital capabilities.",
+        title: "Technology Modernisation",
+        description: "Practical plans to move legacy systems onto connected, cloud-based platforms without disrupting daily operations.",
       },
       {
         title: "Digital Experience",
-        description:
-          "Create connected and intuitive digital experiences for customers, employees, and partners.",
+        description: "Customer and employee journeys redesigned across web, mobile and service channels, so they're simpler and more consistent.",
       },
     ],
-
+    process: {
+      title: "How Our Digital Transformation Engagements Work",
+      steps: [
+        {
+          title: "1. Assess",
+          text: "We review your strategy, processes, systems and data, and talk to the teams who do the work. You get a clear view of where change will create the most value and what's holding it back.",
+        },
+        {
+          title: "2. Design",
+          text: "We define the target state with your leaders and set out a phased roadmap, with a business case, an owner and success measures for each initiative.",
+        },
+        {
+          title: "3. Implement",
+          text: "We deliver change in stages alongside your teams and track results at every step. Training and change management help new ways of working stick.",
+        },
+      ],
+    },
+    outcomes: {
+      title: "Measurable Outcomes From Digital Transformation",
+      intro: "Each initiative is measured against goals agreed at the start. Typical outcomes include:",
+    },
     benefits: [
-      "Create a clear digital transformation roadmap",
-      "Modernize legacy business processes",
-      "Improve operational efficiency",
-      "Improve customer experiences",
-      "Reduce technology complexity",
-      "Build a scalable digital foundation",
+      "Fewer manual handoffs between teams",
+      "Legacy systems replaced without business disruption",
+      "Faster launch of new digital products and services",
+      "One connected view of customers and operations",
+      "Lower cost of running core technology",
+      "Teams working confidently with new tools",
     ],
-
-    useCases: [
-      "Business modernization",
-      "Legacy transformation",
-      "Digital customer experience",
-      "Process modernization",
-      "Technology modernization",
-      "Enterprise transformation",
-    ],
+    useCases: [],
+    industries: {
+      title: "Where Digital Transformation Services Fit Best",
+      intro: "We work where modernisation has to happen without stopping the business.",
+      items: [
+        {
+          title: "Legacy Transformation in Fintech and BFSI",
+          text: "Banks, lenders and insurers often run critical processes on ageing core systems. We help them modernise in phases, moving onboarding, servicing and reporting onto connected platforms while keeping regulators and customers on side.",
+          linkText: "Explore AI for BFSI",
+          href: "/industry/bfsi",
+        },
+        {
+          title: "Healthcare Operations",
+          text: "Healthcare providers juggle paper forms, disconnected systems and rising patient expectations. We help digitise scheduling, records and billing workflows, so staff spend less time on admin and patients get clearer communication.",
+          linkText: "Explore AI for Healthcare",
+          href: "/industry/healthcare",
+        },
+        {
+          title: "Hospitality and Guest Experience",
+          text: "Hotels and hospitality groups use transformation to connect their booking, property and guest systems. Guests get a smoother journey from booking to checkout, and teams get one accurate view of operations.",
+          linkText: "Explore AI for Hospitality",
+          href: "/industry/hospitality",
+        },
+      ],
+    },
+    faq: {
+      title: "Digital Transformation Services FAQs",
+      items: [
+        {
+          q: "What do digital transformation services involve?",
+          a: "Digital transformation services help a business use technology, data and AI to change how it operates and serves customers. A typical engagement covers strategy and roadmapping, process redesign, technology modernisation, customer and employee experience, and change management. The aim is measurable business improvement rather than new technology for its own sake.",
+        },
+        {
+          q: "What is digital transformation?",
+          a: "Digital transformation is the process of using digital technology to change how an organisation works, across its business model, processes, products, employee experience and customer experience. It usually involves moving to cloud platforms, connecting systems, automating routine work and using data to guide decisions.",
+        },
+        {
+          q: "How is digital transformation consulting different from Digital Engineering?",
+          a: "Consulting decides what should change across the business, in what order and how success will be measured. Our Digital Engineering service builds and modernises the software that delivers those changes. Many clients use both, with consulting setting the direction and engineering delivering it.",
+        },
+        {
+          q: "What do digital transformation consultants deliver?",
+          a: "You get a clear picture of your current state, a target operating model and a phased roadmap with business cases and success measures. Depending on the scope, you'll also have early initiatives already delivered and a plan for training and change management.",
+        },
+        {
+          q: "Why do transformation projects stall?",
+          a: "Most stall for business reasons rather than technical ones: unclear goals, too many initiatives at once, or teams that weren't brought along. Phased delivery, clear ownership and steady change management keep a transformation moving.",
+        },
+      ],
+    },
+    related: {
+      title: "Related Consulting & Services",
+      items: [
+        {
+          name: "Digital Engineering",
+          text: "Need software built or modernised? Visit Digital Engineering.",
+          href: "/services/digital-engineering",
+        },
+        {
+          name: "Cloud Consulting",
+          text: "Plans the cloud foundation that most transformations depend on.",
+          href: "/consulting/cloud",
+        },
+        {
+          name: "Process Automation Consulting",
+          text: "Redesigns and automates specific workflows in detail.",
+          href: "/consulting/process-automation",
+        },
+        {
+          name: "AI Consulting",
+          text: "Shows where AI fits into your transformation roadmap.",
+          href: "/consulting/ai",
+        },
+      ],
+    },
   },
 
   {
