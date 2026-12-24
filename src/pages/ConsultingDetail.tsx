@@ -16,6 +16,13 @@ import {
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+
 import consultingData from "../data/consultingData";
 
 const ConsultingDetail = () => {
@@ -133,7 +140,7 @@ const ConsultingDetail = () => {
                 <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-cyan-400" />
 
                 <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/55">
-                  {consulting.category}
+                  {consulting.heroLabel || consulting.category}
                 </span>
 
               </div>
@@ -143,8 +150,7 @@ const ConsultingDetail = () => {
               </div>
 
               <h1 className="max-w-4xl text-[42px] font-semibold leading-[1.04] tracking-[-0.04em] text-white sm:text-5xl lg:text-[68px]">
-
-                {consulting.title}
+                {consulting.h1 || consulting.title}
 
               </h1>
 
@@ -266,22 +272,23 @@ const ConsultingDetail = () => {
               </p>
 
               <h2 className="mt-4 max-w-xl text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
-                Build a stronger foundation for what's next.
+                {consulting.overview?.title || "Build a stronger foundation for what's next."}
               </h2>
 
             </div>
 
             <div>
 
-              <p className="text-base leading-8 text-slate-500">
-                {consulting.description}
-              </p>
-
-              <p className="mt-5 text-base leading-8 text-slate-500">
-                Our consulting approach combines business thinking,
-                technology expertise, and practical execution to help
-                organizations move from challenges to measurable outcomes.
-              </p>
+              {(
+                consulting.overview?.paragraphs || [
+                  consulting.description,
+                  "Our consulting approach combines business thinking, technology expertise, and practical execution to help organizations move from challenges to measurable outcomes.",
+                ]
+              ).map((text) => (
+                <p key={text} className="mb-5 text-base leading-8 text-slate-500">
+                  {text}
+                </p>
+              ))}
 
             </div>
 
@@ -306,12 +313,12 @@ const ConsultingDetail = () => {
             </p>
 
             <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-              How we can help.
+              {consulting.capabilities?.title || "How we can help."}
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-slate-500">
-              Practical capabilities designed around your business
-              requirements and transformation goals.
+              {consulting.capabilities?.intro ||
+                "Practical capabilities designed around your business requirements and transformation goals."}
             </p>
 
           </div>
@@ -347,6 +354,22 @@ const ConsultingDetail = () => {
 
       </section>
 
+      {consulting.process && (
+        <section className="bg-white py-20 sm:py-24">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+            <h2 className="max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl">{consulting.process.title}</h2>
+            <div className="mt-12 grid gap-6 md:grid-cols-3">
+              {consulting.process.steps.map((step) => (
+                <div key={step.title} className="rounded-2xl border border-slate-200 p-8">
+                  <h3 className="text-lg font-semibold text-slate-900">{step.title}</h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-500">{step.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* =====================================================
           BENEFITS
       ===================================================== */}
@@ -364,16 +387,19 @@ const ConsultingDetail = () => {
               </p>
 
               <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-                Designed around
-                <span className="block text-slate-400">
-                  measurable outcomes.
-                </span>
+                {consulting.outcomes?.title || (
+                  <>
+                    Designed around
+                    <span className="block text-slate-400">
+                      measurable outcomes.
+                    </span>
+                  </>
+                )}
               </h2>
 
               <p className="mt-5 max-w-xl text-sm leading-7 text-slate-500">
-                Our goal is not simply to introduce new technology.
-                It's to create meaningful improvements across your
-                organization.
+                {consulting.outcomes?.intro ||
+                  "Our goal is not simply to introduce new technology. It's to create meaningful improvements across your organization."}
               </p>
 
             </div>
@@ -406,10 +432,35 @@ const ConsultingDetail = () => {
       </section>
 
       {/* =====================================================
-          USE CASES
+          INDUSTRIES / USE CASES
       ===================================================== */}
 
-      <section className="bg-[#07111f] py-20 sm:py-24">
+      {consulting.industries ? (
+        <section className="bg-[#07111f] py-20 sm:py-24">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-cyan-300">
+              Where it fits
+            </p>
+            <h2 className="mt-4 max-w-2xl text-white text-3xl font-semibold tracking-tight sm:text-4xl">{consulting.industries.title}</h2>
+            <p className="mt-5 max-w-2xl text-sm leading-7 text-white/60">
+              {consulting.industries.intro}
+            </p>
+            <div className="mt-12 grid gap-6 md:grid-cols-3">
+              {consulting.industries.items.map((item) => (
+                <div key={item.title} className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.04] p-8">
+                  <h3 className="text-lg font-semibold text-white">{item.title}</h3>
+                  <p className="mt-3 flex-1 text-sm leading-7 text-white/60">{item.text}</p>
+                  <Link to={item.href} className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300">
+                    {item.linkText}
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : (
+        <section className="bg-[#07111f] py-20 sm:py-24">
 
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
@@ -465,6 +516,54 @@ const ConsultingDetail = () => {
         </div>
 
       </section>
+      )}
+
+      {/* =====================================================
+          FAQ
+      ===================================================== */}
+
+      {consulting.faq && (
+        <section className="bg-white py-20 sm:py-24">
+          <div className="mx-auto max-w-4xl px-5 sm:px-8">
+            <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">{consulting.faq.title}</h2>
+            <Accordion type="single" collapsible className="mt-10">
+              {consulting.faq.items.map((item) => (
+                <AccordionItem key={item.q} value={item.q}>
+                  <AccordionTrigger className="py-5 text-left text-base font-semibold hover:no-underline">
+                    <h3>{item.q}</h3>
+                  </AccordionTrigger>
+                  <AccordionContent className="pb-5 text-sm leading-7 text-slate-500">
+                    {item.a}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        </section>
+      )}
+
+      {/* =====================================================
+          RELATED
+      ===================================================== */}
+
+      {consulting.related && (
+        <section className="border-t border-slate-100 bg-[#f8fafc] py-20 sm:py-24">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+            <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">{consulting.related.title}</h2>
+            <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+              {consulting.related.items.map((item) => (
+                <Link key={item.name} to={item.href} className="group rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:shadow-lg">
+                  <h3 className="flex items-center justify-between gap-2 text-base font-semibold text-slate-900">
+                    {item.name}
+                    <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400 group-hover:text-cyan-600" />
+                  </h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-500">{item.text}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* =====================================================
           CTA
