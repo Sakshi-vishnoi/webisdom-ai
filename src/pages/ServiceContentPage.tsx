@@ -268,7 +268,13 @@ const ServiceContentPage = ({ content }: { content: ServiceContent }) => {
           <Container>
             <SectionTitle text={content.related.title} />
 
-            <div className="mt-10 grid gap-6 md:grid-cols-3">
+            <div
+              className={`mt-10 grid gap-6 ${
+                content.related.items.length === 4
+                  ? "md:grid-cols-2 lg:grid-cols-4"
+                  : "md:grid-cols-3"
+              }`}
+            >
               {content.related.items.map((item) => (
                 <Link
                   key={item.name}
