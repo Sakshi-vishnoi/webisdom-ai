@@ -1,5 +1,3 @@
-
-
 import type { ServiceContent } from "./serviceContent";
 
 const aiDocumentIntelligence: ServiceContent = {
@@ -152,8 +150,147 @@ const aiDocumentIntelligence: ServiceContent = {
   },
 };
 
+const aiCrm: ServiceContent = {
+  "slug": "ai-crm",
+  "h1": "AI CRM Software for Sales Teams That Can't Afford Slow Follow-Up",
+  "tagline": "Respond faster, follow up better and forecast with confidence.",
+  "intro": "AI CRM is Webisdom's AI-powered CRM for sales teams that need to reply to leads faster and see their pipeline clearly. It captures enquiries from every channel, scores them by buying intent, automates follow-ups and predicts which deals will close. It's built for sales heads, revenue teams and relationship managers who are tired of updating spreadsheets and chasing reps for updates.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Fully Customisable"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "An AI Sales CRM That Stops Leads Going Cold",
+    "text": "The first team to respond usually wins the deal. Yet most leads wait hours for a reply, because enquiries are scattered across forms, inboxes and chat apps. This AI CRM software brings every lead into one system, replies straight away and shows reps who is ready to buy. Managers see a pipeline built from real activity rather than whatever reps remember to log."
+  },
+  "services": {
+    "title": "AI CRM Features",
+    "intro": "Four capabilities run this AI sales CRM, from the first enquiry to the final forecast.",
+    "items": [
+      {
+        "title": "Intent-Based Lead Scoring",
+        "text": "Ranks leads by buying intent and fit, so reps spend their time where deals are most likely."
+      },
+      {
+        "title": "Instant Auto-Responses",
+        "text": "Replies to new enquiries on email and WhatsApp within seconds, even outside working hours."
+      },
+      {
+        "title": "Unified Contact Timeline",
+        "text": "Shows every call, message and deal change in one history, so no rep goes into a conversation cold."
+      },
+      {
+        "title": "Deal Risk and Forecasting",
+        "text": "Flags stalled deals early and forecasts revenue from live pipeline movement."
+      }
+    ]
+  },
+  "process": {
+    "title": "How AI CRM Works",
+    "steps": [
+      {
+        "title": "1. Capture",
+        "text": "Leads come in from your website, ad campaigns, WhatsApp, email and phone system. Duplicate contacts are merged into one record automatically."
+      },
+      {
+        "title": "2. Qualify and Assign",
+        "text": "The AI scores each lead and sends it to the right rep, using rules for region, product, deal size or language."
+      },
+      {
+        "title": "3. Follow Up and Forecast",
+        "text": "Automated sequences and next-step prompts keep every lead moving. Dashboards show conversion by channel, rep and stage."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From an AI-Powered CRM",
+    "intro": "Compare the results with your current response time, conversion rate and forecast accuracy. Typical results include:",
+    "items": [
+      "Faster first response to new leads",
+      "Higher lead-to-opportunity conversion",
+      "Fewer leads lost to forgotten follow-ups",
+      "Hours of manual CRM updates removed",
+      "More accurate forecasts for sales leadership",
+      "A clear view of which campaigns produce real revenue"
+    ]
+  },
+  "industries": {
+    "title": "Where an Intelligent CRM Fits Best",
+    "items": [
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers use it to manage loan, policy and investment enquiries that take weeks and many touchpoints to close. Every interaction is logged for audit, and relationship managers see a client's full history before each call.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Hospitals and diagnostic chains use it for appointment enquiries, health-package leads and patient follow-ups across channels. Automated reminders cut no-shows, and enquiries reach the right department quickly.",
+        "linkText": "Explore AI for Healthcare",
+        "href": "/industry/healthcare"
+      },
+      {
+        "title": "Retail",
+        "text": "Retail and FMCG companies use it to manage dealer networks, bulk buyers and franchise enquiries. Order history and buying patterns help teams plan outreach and time repeat-purchase campaigns.",
+        "linkText": "Explore AI for Retail",
+        "href": "/industry/retail"
+      }
+    ]
+  },
+  "faq": {
+    "title": "AI CRM FAQs",
+    "items": [
+      {
+        "q": "What is AI CRM and what does it do?",
+        "a": "AI CRM is customer relationship management software that uses AI to score leads, automate follow-ups and forecast revenue. A traditional CRM depends on reps to enter data. An AI-powered CRM captures it automatically and recommends the next step on each deal."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to email, WhatsApp, phone systems, ad platforms, ERPs and marketing tools through APIs, webhooks and ready-made connectors. We move your existing contacts and deal history across, so your team doesn't start from scratch."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Sales teams, revenue operations and relationship managers in organisations with high enquiry volumes or long, multi-step sales cycles. It's a good fit if you've outgrown spreadsheets or a basic CRM and need an intelligent CRM that shows what's driving revenue."
+      },
+      {
+        "q": "How is it different from Custom AI Products?",
+        "a": "AI CRM is a ready-to-deploy product, configured to your pipeline stages, fields and workflows. Custom AI Products are built from scratch for needs that no packaged product covers. Many teams start with AI CRM and add custom modules later."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI Chat Platform",
+        "text": "Qualifies website and WhatsApp visitors and sends warm leads straight into the CRM.",
+        "href": "/products/ai-chat-platform"
+      },
+      {
+        "name": "AI Voice Agent",
+        "text": "Calls new enquiries within minutes and logs each conversation against the contact.",
+        "href": "/products/ai-voice-agent"
+      },
+      {
+        "name": "AI Document Intelligence",
+        "text": "Reads application forms and contracts and fills in the right CRM fields automatically.",
+        "href": "/products/ai-document-intelligence"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See AI CRM in Action",
+    "text": "We'll show you how it fits into the way your sales team already works.",
+    "button": "Request a Demo"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
+  "ai-crm": aiCrm,
 };
 
 export default productContent;
