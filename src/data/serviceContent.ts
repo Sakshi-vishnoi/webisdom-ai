@@ -6,6 +6,8 @@ export type ServiceContent = {
   tagline: string;
   intro: string;
   badge: string[];
+  primaryCta?: string;
+  secondaryCta?: string;
   approach: { title: string; text: string };
   services: { title: string; intro: string; items: { title: string; text: string }[] };
   process: { title: string; steps: { title: string; text: string }[] };
