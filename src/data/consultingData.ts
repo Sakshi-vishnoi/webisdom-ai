@@ -16,6 +16,7 @@ export interface ConsultingData {
 
   // Optional: pages without these keep the default text and layout
   h1?: string;
+  ctaText?: string;
   heroLabel?: string;
   overview?: { title: string; paragraphs: string[] };
   capabilities?: { title: string; intro: string };
@@ -180,51 +181,147 @@ const consultingData: ConsultingData[] = [
     number: "02",
     category: "AI Consulting",
     title: "AI",
-    tagline:
-      "Turn artificial intelligence into practical business value.",
-    description:
-      "Identify the right AI opportunities for your organization and create a strategy for implementing intelligent solutions that deliver measurable business impact.",
-
+    tagline: "Find where AI pays off, then put it to work safely.",
+    ctaText: "Tell us about your challenge, your goals and where you want to go with AI. We'll help you find the right path forward.",
+    h1: "AI Consulting for Businesses That Want Results, Not Experiments",
+    description: "Webisdom's AI consulting services help businesses work out where artificial intelligence will make a measurable difference, which tools or models to use, and how to adopt them safely. Our consultants combine industry knowledge with hands-on technical experience, so every recommendation is grounded in what your data, systems and teams can support. The result is a clear set of AI priorities and the support to see them through.",
+    overview: {
+      title: "Artificial Intelligence Consulting Built on a Stronger Foundation",
+      paragraphs: [
+        "Most companies don't struggle to find AI ideas. They struggle to tell which ones are worth the money, and what has to be in place before any of them will work. Our artificial intelligence consulting starts with that question and answers it with evidence from your own operations.",
+        "We combine business thinking, technical expertise and practical execution. Our consultants look at your processes, data and systems together, test the most promising ideas before you commit a full budget, and stay involved while your team puts them into practice.",
+      ],
+    },
+    capabilities: {
+      title: "How Our AI Consulting Can Help",
+      intro: "Our AI consulting services cover the decisions that come before, during and after an AI project.",
+    },
     features: [
       {
-        title: "AI Strategy",
-        description:
-          "Develop an AI roadmap based on business objectives, opportunities, technology readiness, and expected ROI.",
+        title: "AI Readiness Assessment",
+        description: "A review of your data, systems, skills and processes that shows what's ready for AI and what isn't.",
       },
       {
-        title: "AI Opportunity Assessment",
-        description:
-          "Identify high-value business processes where AI can improve productivity, decision-making, and customer experiences.",
+        title: "Use Case Discovery",
+        description: "Workshops and analysis that surface AI opportunities, including generative AI and AI agents, and rank them by value, feasibility and risk.",
       },
       {
-        title: "AI Solution Design",
-        description:
-          "Design practical AI solutions around your workflows, data, technology environment, and business requirements.",
+        title: "Tool and Vendor Selection",
+        description: "Independent advice on whether to build, buy or extend, and which platforms or models fit your needs.",
       },
       {
-        title: "AI Implementation",
-        description:
-          "Move from AI strategy to real-world implementation with scalable and responsible solutions.",
+        title: "Responsible AI and Adoption",
+        description: "Policies, controls and training that help teams use AI responsibly and keep it working after launch.",
       },
     ],
-
+    process: {
+      title: "How Our AI Consulting Engagements Work",
+      steps: [
+        {
+          title: "1. Assess",
+          text: "We review your goals, current systems and data, and talk to the people who'll use the results. You get a clear picture of where AI can help and what needs fixing first.",
+        },
+        {
+          title: "2. Design",
+          text: "We shortlist the strongest opportunities, test the riskiest assumptions with your own data and agree success measures for each one.",
+        },
+        {
+          title: "3. Implement and Support",
+          text: "We help your team, or ours, put the chosen solutions into practice. Then we track results against the agreed measures and adjust where needed.",
+        },
+      ],
+    },
+    outcomes: {
+      title: "Measurable Outcomes From AI Consulting",
+      intro: "Every engagement is tied to targets your leadership already tracks. Typical outcomes include:",
+    },
     benefits: [
-      "Identify valuable AI opportunities",
-      "Create a practical AI roadmap",
-      "Improve employee productivity",
-      "Automate intelligent workflows",
-      "Improve decision-making",
-      "Build scalable AI capabilities",
+      "AI budget focused on high-value use cases",
+      "More AI pilots that make it into production",
+      "Clear decisions on whether to build, buy or wait",
+      "Data gaps found before development begins",
+      "Governance rules in place before AI goes live",
+      "Teams confident using AI in daily work",
     ],
-
-    useCases: [
-      "AI strategy",
-      "Generative AI adoption",
-      "Intelligent automation",
-      "AI assistants",
-      "Predictive analytics",
-      "Enterprise AI",
-    ],
+    useCases: [],
+    industries: {
+      title: "Where AI Consulting Fits Best",
+      intro: "We focus on industries where AI has to work within real rules and real constraints.",
+      items: [
+        {
+          title: "Fintech and BFSI",
+          text: "Banks, lenders and insurers often have plenty of AI ideas but strict regulators. We help them choose use cases, such as fraud detection, document checks and customer service automation, that can pass a compliance review.",
+          linkText: "Explore AI for BFSI",
+          href: "/industry/bfsi",
+        },
+        {
+          title: "Healthcare",
+          text: "Healthcare providers need AI that reduces admin work without putting patient data or clinical judgement at risk. We help them pick safe starting points, such as scheduling, claims checks and record summaries, and plan the controls around them.",
+          linkText: "Explore AI for Healthcare",
+          href: "/industry/healthcare",
+        },
+        {
+          title: "Hospitality",
+          text: "Hotels and hospitality groups usually have more AI pitches than budget. We help them narrow the list to the few projects most likely to improve guest experience, occupancy or staff workload.",
+          linkText: "Explore AI for Hospitality",
+          href: "/industry/hospitality",
+        },
+      ],
+    },
+    faq: {
+      title: "AI Consulting FAQs",
+      items: [
+        {
+          q: "What does AI consulting involve?",
+          a: "AI consulting is expert advice on where and how to use artificial intelligence in your business. It usually covers a readiness assessment, use case discovery and prioritisation, tool or vendor selection, and planning for governance and adoption. The aim is to make AI decisions based on evidence rather than hype.",
+        },
+        {
+          q: "How is AI consulting different from AI Strategy Consulting?",
+          a: "It covers the full range of advisory work around AI, from readiness checks and vendor choices to governance and adoption support. AI Strategy Consulting is a focused service that produces a phased AI roadmap. Many clients start here to find their priorities, then use AI Strategy Consulting to plan the rollout.",
+        },
+        {
+          q: "What should you look for in AI consulting firms?",
+          a: "Look for firms that understand your industry, test ideas on your own data before asking for a large budget, and give independent advice on tools instead of pushing one platform. It also helps if the firm can build and support solutions, so the advice and the delivery stay connected.",
+        },
+        {
+          q: "What do you get at the end of an AI consulting engagement?",
+          a: "You get a prioritised list of AI opportunities with expected value, risks and success measures, plus clear recommendations on tools, data work and governance. Where it makes sense, you'll also have tested results from a small proof of concept to support the next decision.",
+        },
+        {
+          q: "How do you move AI projects from pilot to production?",
+          a: "Most pilots stall because the data, systems or ownership needed to run them at scale were never planned. We plan for production from the first assessment, test on your real data, and help with integration, monitoring and training after launch. Because Webisdom also builds AI systems, the team that proves an idea can carry it into production.",
+        },
+        {
+          q: "Do you advise on generative AI and AI agents?",
+          a: "Yes. We assess where generative AI and AI agents fit your business, for example drafting customer replies, summarising documents or handling routine requests. We also look at the data and guardrails they need, and point out when a simpler approach would do the job better.",
+        },
+      ],
+    },
+    related: {
+      title: "Related Consulting & Services",
+      items: [
+        {
+          name: "AI Strategy Consulting",
+          text: "Looking for a phased AI roadmap? Visit AI Strategy Consulting.",
+          href: "/services/ai-strategy-consulting",
+        },
+        {
+          name: "Artificial Intelligence",
+          text: "Ready to build? Our team designs, builds and deploys custom AI systems.",
+          href: "/services/artificial-intelligence",
+        },
+        {
+          name: "Data Consulting",
+          text: "Makes sure your data can support AI before you invest in it.",
+          href: "/consulting/data",
+        },
+        {
+          name: "Automation Consulting",
+          text: "Finds the processes that AI and automation can take over first.",
+          href: "/consulting/process-automation",
+        },
+      ],
+    },
   },
 
   {
