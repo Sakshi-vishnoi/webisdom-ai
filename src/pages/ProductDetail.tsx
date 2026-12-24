@@ -13,6 +13,8 @@ import {
 } from "lucide-react";
 
 import productsData from "../data/productsData";
+import productContent from "../data/productContent";
+import ServiceContentPage from "./ServiceContentPage";
 
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -32,6 +34,12 @@ export default function ProductDetail() {
   const slug = productSlug
     ? decodeURIComponent(productSlug).trim().toLowerCase()
     : "";
+
+  // Products with a full content document use the new page layout
+  const richContent = productContent[slug];
+  if (richContent) {
+    return <ServiceContentPage content={richContent} />;
+  }
 
   const product = productsData.find(
     (item) => item.slug.toLowerCase() === slug

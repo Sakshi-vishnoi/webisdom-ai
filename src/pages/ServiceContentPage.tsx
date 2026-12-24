@@ -67,13 +67,13 @@ const ServiceContentPage = ({ content }: { content: ServiceContent }) => {
                 to="/contact"
                 className="inline-flex items-center rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-black transition-all duration-300 hover:bg-blue-400 hover:text-white hover:shadow-[0_0_30px_rgba(96,165,250,0.35)]"
               >
-                Book a Free AI Audit
+                {content.primaryCta || "Book a Free AI Audit"}
               </Link>
               <Link
                 to="/contact"
                 className="inline-flex items-center rounded-full border border-white/20 bg-white/[0.04] px-7 py-3.5 text-sm font-medium text-white backdrop-blur-md transition-all duration-300 hover:bg-white hover:text-black"
               >
-                Talk to Our Team
+                {content.secondaryCta || "Talk to Our Team"}
               </Link>
             </div>
 
