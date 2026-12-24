@@ -1587,6 +1587,151 @@ const customerSupport: ServiceContent = {
   }
 };
 
+const biDashboard: ServiceContent = {
+  "slug": "business-intelligence-dashboard",
+  "h1": "Business Intelligence Dashboard That Turns Scattered Data Into Live Decisions",
+  "tagline": "See every number that matters, live, in one place.",
+  "intro": "Business Intelligence Dashboard is Webisdom's business intelligence software that pulls data from your ERP, CRM, spreadsheets and marketing tools into live dashboards your team can read without writing a query. It's built for business heads and finance, sales and operations teams that spend days each month building reports by hand and still argue over whose numbers are right. Everyone works from one set of figures, and AI flags changes and their likely causes without anyone having to ask.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Real-Time"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "A BI Dashboard That Replaces Manual Reporting",
+    "text": "Most monthly reports are put together by exporting files from several systems and stitching them into a spreadsheet. By the time they reach leadership, the numbers are weeks old, and two departments often show two different totals for the same metric. This BI dashboard removes that manual step. Data flows in automatically, definitions are agreed once, and every chart updates as the business moves."
+  },
+  "services": {
+    "title": "Business Intelligence Software Features",
+    "intro": "Four capabilities turn scattered data into a data analytics dashboard people use every day.",
+    "items": [
+      {
+        "title": "Unified Data Connections",
+        "text": "Pulls data from your ERP, CRM, HRMS, databases and spreadsheets, so nobody has to export files by hand."
+      },
+      {
+        "title": "Live Dashboards",
+        "text": "Shows sales, stock, cash and campaign performance as they change, rather than as of last month's close."
+      },
+      {
+        "title": "AI Insights and Alerts",
+        "text": "Spots unusual movements, explains the likely drivers and alerts the right owner before a problem grows."
+      },
+      {
+        "title": "Ask in Plain Language",
+        "text": "Lets managers type a question, such as \"sales by region last quarter\", and get a chart without waiting for an analyst."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Our Business Intelligence Dashboard Works",
+    "steps": [
+      {
+        "title": "1. Connect",
+        "text": "We link your systems and set up automatic refresh. Data is cleaned and matched, so each customer or product appears once instead of under three different names."
+      },
+      {
+        "title": "2. Model",
+        "text": "Together we define your key metrics, such as revenue, margin, churn and cost per lead, so every team reads the same number. Access rules decide who sees which data."
+      },
+      {
+        "title": "3. Monitor",
+        "text": "Dashboards go live for each role, from board summaries to team-level detail. Scheduled reports reach inboxes automatically, and alerts fire when a metric crosses a threshold."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From a Data Analytics Dashboard",
+    "intro": "Compare results with your current reporting time, report accuracy and how quickly decisions get made. Typical results include:",
+    "items": [
+      "Less time spent preparing monthly reports",
+      "No more arguments over conflicting numbers",
+      "Problems spotted days sooner, not weeks",
+      "Answers for managers without waiting for analysts",
+      "A clear view of which products, channels and regions earn the most",
+      "One trusted source in place of scattered spreadsheets"
+    ]
+  },
+  "industries": {
+    "title": "Where Business Intelligence Dashboard Fits Best",
+    "items": [
+      {
+        "title": "Retail and FMCG",
+        "text": "Retail and FMCG leaders track sales, stock and promotions by store, region and channel on one screen. Fast-moving lines, slow stock and campaign returns become visible early enough to act on.",
+        "linkText": "Explore AI for Retail",
+        "href": "/industry/retail"
+      },
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers monitor lead-to-disbursement funnels, collections, claims turnaround and branch performance. Role-based access keeps sensitive data restricted, and every figure traces back to its source for audits.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "Sales and Marketing Leaders",
+        "text": "Sales and marketing heads connect campaign spend to leads, pipeline and closed revenue. They can see which channels bring paying customers, not just clicks, and shift budget while a campaign is still running."
+      }
+    ]
+  },
+  "faq": {
+    "title": "BI Dashboard FAQs",
+    "items": [
+      {
+        "q": "What is Business Intelligence Dashboard and what does it do?",
+        "a": "It's a BI dashboard that connects your business systems and turns their data into live charts, scorecards and alerts. Unlike a static report, it updates automatically and lets users filter and drill down. AI adds alerts and plain-language answers for people who aren't analysts."
+      },
+      {
+        "q": "What are business intelligence tools?",
+        "a": "Business intelligence tools collect data from different business systems, organise it and present it as reports, dashboards and analysis that people can act on. They range from standalone charting apps to full platforms that also handle data connections, metric definitions and access control. Business Intelligence Dashboard covers that full path and adds AI alerts and plain-language questions."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to ERPs, CRMs, HR systems, accounting tools, ad platforms and spreadsheets through APIs, database connectors and file uploads. Your source systems stay as they are. The dashboard reads from them and refreshes on a schedule you set."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Leadership, finance, sales, marketing and operations teams that rely on reports from several systems. It suits you if reporting is slow or manual, or if different teams quote different figures. If you're comparing business intelligence tools, we recommend a demo using a sample of your own data, because the right fit depends on your sources and the questions you ask most."
+      },
+      {
+        "q": "How is it different from ERP and Custom AI Products?",
+        "a": "ERP records and runs your daily transactions. Business Intelligence Dashboard reads data from ERP and other systems and shows what it means, without changing the source. Custom AI Products are built from scratch for needs that no packaged product covers, such as specialised forecasting models. Many teams start with the dashboard and add custom models later."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "ERP",
+        "text": "Provides the finance, inventory and order data that feeds your dashboards.",
+        "href": "/products/erp"
+      },
+      {
+        "name": "AI CRM",
+        "text": "Adds pipeline, lead and customer data for sales and marketing views.",
+        "href": "/products/ai-crm"
+      },
+      {
+        "name": "HRMS",
+        "text": "Supplies headcount, attrition and payroll costs for people dashboards.",
+        "href": "/products/hrms"
+      },
+      {
+        "name": "Workflow Automation Platform",
+        "text": "Turns a dashboard alert into an action, such as an approval or a task.",
+        "href": "/products/workflow-automation-platform"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See Business Intelligence Dashboard in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Quote"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
@@ -1599,6 +1744,7 @@ const productContent: Record<string, ServiceContent> = {
   "erp": erp,
   "lms": lms,
   "customer-support-platform": customerSupport,
+  "business-intelligence-dashboard": biDashboard,
 };
 
 export default productContent;
