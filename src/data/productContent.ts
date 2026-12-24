@@ -514,9 +514,7 @@ const aiChatPlatform: ServiceContent = {
       },
       {
         "title": "HR Teams",
-        "text": "HR teams use it as an internal helpdesk for questions about leave, payroll, benefits and onboarding. Employees get instant answers, and HR staff can spend their time on cases that need a person.",
-        "linkText": "Explore AI for HR",
-        "href": "/products/hrms"
+        "text": "HR teams use it as an internal helpdesk for questions about leave, payroll, benefits and onboarding. Employees get instant answers, and HR staff can spend their time on cases that need a person."
       }
     ]
   },
@@ -660,9 +658,7 @@ const aiKnowledgeBase: ServiceContent = {
       },
       {
         "title": "HR and IT Teams",
-        "text": "HR and IT teams use it as an internal helpdesk for leave policies, payroll, benefits, access requests and troubleshooting steps. Employees get an answer straight away, and the team saves its time for cases that need judgement.",
-        "linkText": "Explore AI for HR",
-        "href": "/products/hrms"
+        "text": "HR and IT teams use it as an internal helpdesk for leave policies, payroll, benefits, access requests and troubleshooting steps. Employees get an answer straight away, and the team saves its time for cases that need judgement."
       }
     ]
   },
@@ -868,6 +864,148 @@ const ocrPlatform: ServiceContent = {
   }
 };
 
+const workflowAutomation: ServiceContent = {
+  "slug": "workflow-automation-platform",
+  "h1": "Workflow Automation Platform for Approvals, Handoffs and Follow-Ups",
+  "tagline": "Every process on one visible track, from request to sign-off.",
+  "intro": "Workflow Automation Platform is Webisdom's AI workflow automation platform that turns multi-step business processes into automated, trackable flows. It routes requests, triggers actions across your apps and brings in AI for tasks like reading documents or drafting replies. It's built for operations, finance and IT teams whose processes run on email threads, spreadsheets and manual reminders.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "No-Code Builder"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "Workflow Management Software That Ends Status-Chasing",
+    "text": "Most business processes still depend on someone remembering to forward an email, update a sheet or nudge a manager. Work stalls with no owner, and nobody can say where a request is stuck. This workflow management software puts each process on one visible track, with owners, deadlines and automatic reminders. Routine steps run on their own, so people only handle the decisions that need them."
+  },
+  "services": {
+    "title": "AI Workflow Automation Features",
+    "intro": "Four capabilities take you from designing a process to running and monitoring it live.",
+    "items": [
+      {
+        "title": "Visual Flow Builder",
+        "text": "Lets your team design workflows by drag-and-drop, so processes go live without waiting for developers."
+      },
+      {
+        "title": "AI Workflow Steps",
+        "text": "Adds AI to any step, such as reading a document, classifying a request or drafting a response."
+      },
+      {
+        "title": "Approvals and Rules",
+        "text": "Routes each request by amount, department or risk, and escalates it when someone misses a deadline."
+      },
+      {
+        "title": "Live Monitoring",
+        "text": "Shows every running workflow, where it's stuck and how long each step takes."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Workflow Automation Works",
+    "steps": [
+      {
+        "title": "1. Map",
+        "text": "We map your current process with you and design the automated version. Triggers, approval rules, exceptions and owners are all agreed before anything is built."
+      },
+      {
+        "title": "2. Connect",
+        "text": "The workflow links to the systems your team already uses, such as email, ERP, CRM, HRMS and databases. Data moves between them without anyone copying and pasting."
+      },
+      {
+        "title": "3. Run and Refine",
+        "text": "Workflows run live, and every step is logged. Bottleneck reports show where requests wait longest, so you can adjust the flow and cut delays."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From Automated Workflows",
+    "intro": "Compare results with your current turnaround time, rework rate and number of handoffs. Typical results include:",
+    "items": [
+      "Shorter end-to-end turnaround for each process",
+      "No more manual handoffs and status-chasing emails",
+      "Fewer errors from re-entering the same data",
+      "A full audit trail for every request",
+      "Bottlenecks spotted before they turn into backlogs",
+      "Teams freed from repetitive coordination work"
+    ]
+  },
+  "industries": {
+    "title": "Where the Workflow Automation Platform Fits Best",
+    "items": [
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers use it for customer onboarding, loan processing, claims routing and compliance approvals. Each step has a clear owner and timestamp, so audits rely on system records instead of email trails.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "Logistics",
+        "text": "Logistics teams use it to coordinate shipment exceptions, vendor onboarding, invoice matching and delivery disputes across partners. Delays trigger alerts automatically, so issues get handled before customers have to call.",
+        "linkText": "Explore AI for Logistics",
+        "href": "/industry/logistics"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Hospitals and clinics use it for referrals, insurance pre-authorisations, procurement approvals and discharge coordination. Admin steps move between departments without anyone chasing them, and each record is visible only to the staff who need it.",
+        "linkText": "Explore AI for Healthcare",
+        "href": "/industry/healthcare"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Workflow Automation FAQs",
+    "items": [
+      {
+        "q": "What is Workflow Automation Platform and what does it do?",
+        "a": "It's a workflow automation platform for building, running and monitoring multi-step business processes. It automates routing, approvals, data transfers and reminders between people and systems. With AI workflow steps, it can also read documents, classify requests and draft responses within the flow."
+      },
+      {
+        "q": "How is it different from traditional workflow system software?",
+        "a": "Older workflow system software moves tasks along fixed routes, and someone still has to read every document and make every routine call. Workflow Automation Platform adds AI to individual steps, so it can read a document, classify a request or draft a reply within the flow. People step in only for decisions that need judgement."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to email, ERPs, CRMs, HR systems, databases and messaging tools through APIs, webhooks and ready-made connectors. Your current systems stay in place, and the platform moves data and actions between them."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Operations, finance, IT and process-owner teams in organisations where work passes through several people or tools. It suits you if requests stall, nobody's sure of their status, or staff spend hours coordinating instead of doing the work itself."
+      },
+      {
+        "q": "How is it different from Custom AI Products?",
+        "a": "Workflow Automation Platform is a ready-to-deploy product that we configure to your processes, rules and systems, so you go live faster than with a custom build. Custom AI Products are built from scratch for needs that no packaged product covers. Many teams start here and add custom AI modules later."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI Document Intelligence",
+        "text": "Reads invoices, forms and contracts, and feeds the extracted data into your workflows.",
+        "href": "/products/ai-document-intelligence"
+      },
+      {
+        "name": "AI Chat Platform",
+        "text": "Lets employees and customers start and track workflow requests through chat.",
+        "href": "/products/ai-chat-platform"
+      },
+      {
+        "name": "HRMS",
+        "text": "Uses workflows for leave approvals, onboarding and employee requests.",
+        "href": "/products/hrms"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See Workflow Automation Platform in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Quote"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
@@ -875,6 +1013,7 @@ const productContent: Record<string, ServiceContent> = {
   "ai-chat-platform": aiChatPlatform,
   "ai-knowledge-base": aiKnowledgeBase,
   "ocr-platform": ocrPlatform,
+  "workflow-automation-platform": workflowAutomation,
 };
 
 export default productContent;
