@@ -1006,6 +1006,148 @@ const workflowAutomation: ServiceContent = {
   }
 };
 
+const hrms: ServiceContent = {
+  "slug": "hrms",
+  "h1": "HRMS: One HR Management System for Hiring, Leave, Attendance and Payroll",
+  "tagline": "One employee record, from the first interview to the final payslip.",
+  "intro": "HRMS is Webisdom's human resource management software that brings recruitment, onboarding, attendance, leave, payroll and performance into one platform. It's built for HR and operations teams at growing and multi-location businesses that still run people processes on spreadsheets, email and separate tools. Employees get self-service access, managers get approvals in one place, and HR gets accurate data without having to chase it.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Employee Self-Service"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "HR Software That Runs on One Employee Record",
+    "text": "Most HR teams lose days each month to the same tasks: reconciling attendance, approving leave over email and fixing payroll errors caused by bad inputs. When HR systems don't talk to each other, every report needs manual stitching and every audit turns into a scramble. This HR software keeps one employee record that feeds attendance, leave and payroll, so data is entered once and trusted everywhere."
+  },
+  "services": {
+    "title": "HRMS Modules and Features",
+    "intro": "Four modules cover everything from the first day of hiring to the final payslip.",
+    "items": [
+      {
+        "title": "Leave Management and Attendance",
+        "text": "HRMS leave management handles leave requests, approvals, shifts and clock-ins in one flow, and balances update instantly."
+      },
+      {
+        "title": "Payroll and Compliance",
+        "text": "Calculates salaries, deductions and statutory contributions from live attendance, so payslips are right the first time."
+      },
+      {
+        "title": "Employee Self-Service",
+        "text": "Lets staff view payslips, apply for leave and update their own details, which cuts routine HR requests."
+      },
+      {
+        "title": "HR Analytics",
+        "text": "Tracks headcount, attrition, absenteeism and payroll cost in live dashboards, so decisions don't have to wait for month-end."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Our HRMS Works",
+    "steps": [
+      {
+        "title": "1. Set Up",
+        "text": "We load your employee records, policies, leave types, shift patterns and pay structures. Approval chains follow your reporting lines, including multi-location and multi-entity setups."
+      },
+      {
+        "title": "2. Run",
+        "text": "Attendance and leave feed into payroll automatically. Managers approve requests from their phones, and employees get payslips and updates without raising a ticket."
+      },
+      {
+        "title": "3. Review",
+        "text": "HR gets live dashboards and audit-ready records. Reports on attrition, leave patterns and payroll cost are ready whenever leadership asks for them."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From Better HR Systems",
+    "intro": "Compare results with your current payroll cycle time, HR query volume and error rate. Typical results include:",
+    "items": [
+      "A shorter monthly payroll cycle",
+      "Fewer payroll errors and less rework",
+      "Fewer routine HR queries, thanks to self-service",
+      "Faster leave and approval turnaround",
+      "Audit-ready records for every employee",
+      "Early warning of attrition and absenteeism trends"
+    ]
+  },
+  "industries": {
+    "title": "Where This Workforce Management Software Fits Best",
+    "items": [
+      {
+        "title": "Retail",
+        "text": "Retail and FMCG teams manage large, shift-based workforces across stores and warehouses. Rostering, attendance and overtime flow straight into payroll, and head office can see staffing and attrition by location.",
+        "linkText": "Explore AI for Retail",
+        "href": "/industry/retail"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Hospitals and clinics schedule doctors, nurses and support staff across rotating shifts and departments. Managers can see leave and shift swaps, and credential and certification renewals are tracked so nothing lapses.",
+        "linkText": "Explore AI for Healthcare",
+        "href": "/industry/healthcare"
+      },
+      {
+        "title": "Hospitality",
+        "text": "Hotels, restaurants and venues run on seasonal hiring, part-time staff and changing rosters. Fast onboarding and accurate hours-based payroll keep teams staffed through peak periods without extra admin.",
+        "linkText": "Explore AI for Hospitality",
+        "href": "/industry/hospitality"
+      }
+    ]
+  },
+  "faq": {
+    "title": "HRMS FAQs",
+    "items": [
+      {
+        "q": "What is HRMS and what does it do?",
+        "a": "HRMS is an HR management system that manages the full employee lifecycle in one place, covering recruitment, onboarding, attendance, leave, payroll and performance. Unlike separate HRMS tools for each task, it uses a single employee record, so a change in one area updates everywhere else."
+      },
+      {
+        "q": "What is the difference between HRMS, HRIS and HR software?",
+        "a": "The terms are often used interchangeably. HR software is the broad category. An HRIS usually focuses on storing employee records, while an HRMS adds the processes built on those records, such as attendance, leave, payroll and performance. Webisdom's HRMS covers both."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to accounting software, ERPs, biometric and access devices, and email through APIs and connectors. You can bring your current employee data across, so your team doesn't have to rebuild records from scratch."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "HR, finance and operations teams at growing businesses and multi-location organisations that have outgrown spreadsheets or a basic payroll tool. It works well as an employee management system for teams with shift-based or distributed staff, and as HR management software for businesses that need consistent policies and records across entities."
+      },
+      {
+        "q": "How is it different from Custom AI Products?",
+        "a": "HRMS is a ready-to-deploy product that we configure to your policies, leave rules and approval chains, so most teams go live faster than with a custom build. Custom AI Products are built from scratch for needs that no packaged product covers. You can start here and add custom modules later."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI Chat Platform",
+        "text": "Answers employee questions about leave, payslips and policies instantly, on chat or WhatsApp.",
+        "href": "/products/ai-chat-platform"
+      },
+      {
+        "name": "AI Knowledge Base",
+        "text": "Turns HR policies and handbooks into searchable answers with sources.",
+        "href": "/products/ai-knowledge-base"
+      },
+      {
+        "name": "AI Document Intelligence",
+        "text": "Reads resumes, ID documents and certificates and fills in employee records automatically.",
+        "href": "/products/ai-document-intelligence"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See HRMS in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Quote"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
@@ -1014,6 +1156,7 @@ const productContent: Record<string, ServiceContent> = {
   "ai-knowledge-base": aiKnowledgeBase,
   "ocr-platform": ocrPlatform,
   "workflow-automation-platform": workflowAutomation,
+  "hrms": hrms,
 };
 
 export default productContent;
