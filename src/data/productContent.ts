@@ -288,9 +288,152 @@ const aiCrm: ServiceContent = {
   }
 };
 
+const aiVoiceAgent: ServiceContent = {
+  "slug": "ai-voice-agent",
+  "h1": "AI Voice Agents That Answer Every Call, Day or Night",
+  "tagline": "Natural phone conversations for sales, support and operations teams.",
+  "intro": "AI Voice Agent is Webisdom's conversational AI platform for businesses that need to handle high call volumes without growing their call centre. Our AI voice agents answer inbound calls, make outbound calls and complete tasks such as booking appointments, qualifying leads and sending payment reminders, all in natural spoken conversation. It's built for sales, support and operations teams that miss calls, keep customers waiting for callbacks or spend agent time on repetitive questions.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Multilingual"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "Conversational AI That Ends Missed Calls and Repeat Questions",
+    "text": "Every missed call is a lost lead or a frustrated customer. Every repeated question, like \"Where is my order?\", takes up an agent who could be handling harder issues. Menu-based phone systems push callers away, and hiring for peak hours leaves you overstaffed for the rest of the day. This AI voice assistant picks up straight away, understands what the caller wants and resolves routine requests. Complex calls go to a person, along with the full context."
+  },
+  "services": {
+    "title": "AI Voice Agent Features",
+    "intro": "Four capabilities cover the call from the first hello to the finished task.",
+    "items": [
+      {
+        "title": "Natural Conversation",
+        "text": "Understands free-flowing speech, interruptions and accents, so callers can talk normally instead of pressing menu options."
+      },
+      {
+        "title": "Multilingual Support",
+        "text": "Speaks and understands regional and global languages, so customers are served in the language they prefer."
+      },
+      {
+        "title": "Action Completion",
+        "text": "Books appointments, checks order status and updates records during the call rather than after it."
+      },
+      {
+        "title": "Smart Human Handoff",
+        "text": "Transfers sensitive or complex calls to an agent with a summary, so customers never have to repeat themselves."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Our AI Voice Agents Work",
+    "steps": [
+      {
+        "title": "1. Design",
+        "text": "We map your call types and build the conversation flows, tone and escalation rules with you. The agent is trained on your scripts, FAQs and business logic."
+      },
+      {
+        "title": "2. Connect",
+        "text": "The agent links to your phone system, CRM and booking or order systems, so it can look up records and take action during the call."
+      },
+      {
+        "title": "3. Run and Improve",
+        "text": "Calls are handled live, and transcripts, outcomes and sentiment are logged for review. We keep refining the agent using real call data."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From an AI Voice Assistant",
+    "intro": "Compare these with your current answer rate, handling time and cost per call. Typical results include:",
+    "items": [
+      "Calls answered without queues, even at peak times",
+      "After-hours calls covered without night shifts",
+      "Lower cost per routine call",
+      "New leads contacted within minutes of an enquiry",
+      "Fewer no-shows thanks to automated reminder calls",
+      "Full transcripts for quality and compliance review"
+    ]
+  },
+  "industries": {
+    "title": "Where AI Voice Agents Fit Best",
+    "items": [
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers use it for payment reminders, loan enquiry follow-ups, policy renewal calls and basic account questions. Calls are recorded and transcribed, and scripts stay consistent for compliance.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Hospitals and clinics use it to book and reschedule appointments, send pre-visit instructions and follow up after discharge. It takes the routine calls so front-desk staff can focus on the patients in front of them.",
+        "linkText": "Explore AI for Healthcare",
+        "href": "/industry/healthcare"
+      },
+      {
+        "title": "Hospitality",
+        "text": "Hotels and restaurants use it to take reservations, answer questions about rooms, menus and opening times, and confirm bookings by phone. Guests get a quick answer at any hour, and staff stay free for the guests on site.",
+        "linkText": "Explore AI for Hospitality",
+        "href": "/industry/hospitality"
+      }
+    ]
+  },
+  "faq": {
+    "title": "AI Voice Agent FAQs",
+    "items": [
+      {
+        "q": "What is AI Voice Agent and what does it do?",
+        "a": "AI Voice Agent is a conversational AI platform that holds spoken conversations with customers over the phone. It answers inbound calls and makes outbound calls to complete tasks such as booking, qualifying leads and sending reminders. Unlike a traditional IVR, it understands natural speech, so callers don't have to work through menus."
+      },
+      {
+        "q": "What is conversational AI?",
+        "a": "Conversational AI is technology that lets software understand people and reply to them in natural language, by voice or text. On a phone call, it listens to what the caller says, works out what they need and answers in a natural voice instead of reading out a fixed menu."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to your phone or contact centre setup through SIP and APIs, and to CRMs, calendars and order or ticketing systems. The agent can then look up and update records during the call, without you replacing your current systems."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Sales, support and operations teams with high call volumes, or with calls that are routine, time-sensitive or often missed. It suits organisations that want wider coverage and faster responses without a matching rise in headcount."
+      },
+      {
+        "q": "How is it different from Custom AI Products?",
+        "a": "AI Voice Agent is a ready-to-deploy product that we configure to your call flows, languages and systems, so you go live faster. Custom AI Products are built from scratch for needs that no packaged product covers. Many teams start with the voice agent and extend it later."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI CRM",
+        "text": "Stores every call transcript and outcome against the contact and triggers the next follow-up.",
+        "href": "/products/ai-crm"
+      },
+      {
+        "name": "AI Chat Platform",
+        "text": "Brings the same conversation logic to your website and WhatsApp for customers who prefer text.",
+        "href": "/products/ai-chat-platform"
+      },
+      {
+        "name": "Customer Support Platform",
+        "text": "Receives escalated calls with full context, so human agents carry on without repeating questions.",
+        "href": "/products/customer-support-platform"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Hear Our AI Voice Agents in Action",
+    "text": "We'll show you how they fit into the way your team already handles calls.",
+    "button": "Request a Demo"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
+  "ai-voice-agent": aiVoiceAgent,
 };
 
 export default productContent;
