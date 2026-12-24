@@ -430,10 +430,155 @@ const aiVoiceAgent: ServiceContent = {
   }
 };
 
+const aiChatPlatform: ServiceContent = {
+  "slug": "ai-chat-platform",
+  "h1": "AI Chatbot Platform That Answers Every Customer Instantly",
+  "tagline": "Automate customer conversations on your website, WhatsApp and app.",
+  "intro": "AI Chat Platform is Webisdom's AI chatbot platform for businesses that want to automate customer conversations on their website, WhatsApp and mobile app. It answers questions using your own content, qualifies leads and hands complex chats to your team with the full history. It's built for support, sales and HR teams that spend hours on repeat questions and lose enquiries outside working hours.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Multichannel"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "An AI Chat Bot for the Questions Your Team Answers All Day",
+    "text": "Most support and sales teams spend their day on the same few questions about pricing, delivery, eligibility and opening hours. Visitors who don't get a quick answer leave. On top of that, a typical chat bot project can take months of engineering before a single customer benefits. This AI chat bot is set up on your content and goes live in weeks. Repeat questions get answered instantly, and your team handles the conversations that need a person."
+  },
+  "services": {
+    "title": "AI Chatbot Platform Features",
+    "intro": "Four capabilities turn a chat widget into a working part of your customer operations.",
+    "items": [
+      {
+        "title": "Answers From Your Content",
+        "text": "Answers questions using your documents, FAQs and product data, so replies stay accurate and on-brand."
+      },
+      {
+        "title": "Every Channel",
+        "text": "Runs on your website, WhatsApp and mobile app from a single setup, so customers can reach you wherever they are."
+      },
+      {
+        "title": "Human Handoff",
+        "text": "Passes complex or sensitive chats to your team with the full history, so customers never have to repeat themselves."
+      },
+      {
+        "title": "Conversation Analytics",
+        "text": "Shows the top questions, unanswered gaps and resolution rates, so you know what to improve next."
+      }
+    ]
+  },
+  "process": {
+    "title": "How AI Chat Platform Works",
+    "steps": [
+      {
+        "title": "1. Train",
+        "text": "Upload your FAQs, policies, product pages and manuals. The bot learns from them, and you set its tone, its scope and the topics it should never answer."
+      },
+      {
+        "title": "2. Deploy",
+        "text": "Launch it as a website widget, a WhatsApp number or an AI bot app embedded in your mobile app, with the same logic across all three."
+      },
+      {
+        "title": "3. Improve",
+        "text": "Review real conversations, fill gaps in the knowledge base and adjust the handoff rules. Accuracy improves with every week of live use."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From Your AI Chatbot",
+    "intro": "Measure the results against your current response time, ticket volume and lead capture rate. Typical results include:",
+    "items": [
+      "Replies to customers in seconds, at any hour",
+      "Fewer repeat questions in your support queue",
+      "Leads captured that would otherwise have gone unanswered",
+      "Lower cost per resolved conversation",
+      "Consistent answers across every channel",
+      "A clear view of what customers keep asking"
+    ]
+  },
+  "industries": {
+    "title": "Where AI Chat Platform Fits Best",
+    "items": [
+      {
+        "title": "Retail",
+        "text": "Retail and e-commerce teams use it for order tracking, returns, product questions and store information. Shoppers get answers while they browse, which makes them less likely to abandon their baskets.",
+        "linkText": "Explore AI for Retail",
+        "href": "/industry/retail"
+      },
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers use it to answer questions about products, eligibility and application status, and to collect initial lead details. Scope controls keep the bot to approved information, and every chat is logged for review.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "HR Teams",
+        "text": "HR teams use it as an internal helpdesk for questions about leave, payroll, benefits and onboarding. Employees get instant answers, and HR staff can spend their time on cases that need a person."
+      }
+    ]
+  },
+  "faq": {
+    "title": "AI Chatbot Platform FAQs",
+    "items": [
+      {
+        "q": "What is AI Chat Platform and what does it do?",
+        "a": "AI Chat Platform is a conversational AI platform for building and running chatbots on your website, WhatsApp and apps. It answers customer questions from your own content, captures leads and passes conversations to your team when needed. Unlike rule-based bots, it understands free-form questions, so users aren't forced through menus."
+      },
+      {
+        "q": "What is an AI chatbot platform?",
+        "a": "An AI chatbot platform is software for building, launching and managing chatbots that understand natural language. Instead of following fixed scripts, the chatbot uses AI to work out what a person is asking and answers from the information you give it."
+      },
+      {
+        "q": "What does a chatbot project with Webisdom involve?",
+        "a": "There are three stages. We train the bot on your content and set its rules, deploy it on the channels you choose, then review live conversations to keep improving it. Because the platform is ready-made, the project takes weeks rather than the months a custom build usually needs."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to CRMs, helpdesks, ticketing tools and internal databases through APIs, webhooks and ready-made connectors. The bot can then look up order or account details, create tickets and pass on leads, without you replacing your current tools."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Customer support, sales and HR teams that handle a high volume of repeat questions across channels. It suits organisations that want faster responses and wider coverage without hiring in line with enquiry volumes."
+      },
+      {
+        "q": "How is it different from Custom AI Products?",
+        "a": "AI Chat Platform is a ready-to-deploy product that we configure with your content, channels and rules, so you go live faster than with a from-scratch build. Custom AI Products are for needs that no packaged product covers. Many teams start here and extend later."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI Voice Agent",
+        "text": "Brings the same conversation logic to phone calls, for customers who prefer to speak.",
+        "href": "/products/ai-voice-agent"
+      },
+      {
+        "name": "AI CRM",
+        "text": "Stores every chat and captured lead against the contact and triggers follow-ups.",
+        "href": "/products/ai-crm"
+      },
+      {
+        "name": "Customer Support Platform",
+        "text": "Receives escalated chats with full context, so agents pick up where the bot left off.",
+        "href": "/products/customer-support-platform"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See AI Chat Platform in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Demo"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
   "ai-voice-agent": aiVoiceAgent,
+  "ai-chat-platform": aiChatPlatform,
 };
 
 export default productContent;
