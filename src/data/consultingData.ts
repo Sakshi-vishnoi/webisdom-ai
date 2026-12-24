@@ -329,51 +329,143 @@ const consultingData: ConsultingData[] = [
     number: "03",
     category: "Technology Consulting",
     title: "Technology",
-    tagline:
-      "Build a technology foundation designed for what's next.",
-    description:
-      "Create technology strategies and engineering foundations that align your systems, applications, infrastructure, and business objectives.",
-
+    tagline: "Make every technology decision support the business plan.",
+    h1: "Technology Consulting That Aligns Your IT With Where the Business Is Going",
+    description: "Webisdom's technology consulting helps businesses decide which systems to keep, replace or add, and how to run them securely and cost-effectively. Our consultants review your current IT, connect it to your business goals and turn the findings into a practical roadmap. The result is a technology estate that supports growth instead of slowing it down.",
+    overview: {
+      title: "IT Consulting That Builds a Stronger Foundation for Growth",
+      paragraphs: [
+        "Most technology estates grow one purchase at a time. Over the years, that leaves overlapping tools, ageing systems nobody wants to touch and IT costs that are hard to explain. Our IT consulting services bring order to that estate, so every system has a clear purpose and a plan for what happens next.",
+        "We combine business thinking, technology expertise and practical execution. Our consultants talk to the people who use your systems as well as the people who run them, weigh options without favouring any vendor, and stay involved while the roadmap is put into practice.",
+      ],
+    },
+    capabilities: {
+      title: "How Our Technology Consulting Can Help",
+      intro: "Our IT consulting services cover the decisions that shape your technology for the next few years.",
+    },
     features: [
       {
-        title: "Technology Strategy",
-        description:
-          "Develop technology strategies that support current business needs while preparing for future growth.",
+        title: "Technology Strategy and Roadmaps",
+        description: "A clear plan that links technology investments to business goals, with priorities, budgets and timelines agreed up front.",
       },
       {
-        title: "Technology Assessment",
-        description:
-          "Evaluate your existing technology landscape to identify risks, inefficiencies, and opportunities.",
+        title: "IT Assessment and Modernisation",
+        description: "A review of your systems, infrastructure and costs that shows what to keep, upgrade, consolidate or retire.",
       },
       {
-        title: "Architecture Design",
-        description:
-          "Design scalable technology architectures that connect applications, systems, data, and infrastructure.",
+        title: "Platform and Vendor Selection",
+        description: "Independent comparisons of software, cloud and service providers, from requirements and shortlists to contract terms.",
       },
       {
-        title: "Technology Roadmaps",
-        description:
-          "Create prioritized technology roadmaps that guide modernization and investment decisions.",
+        title: "IT Risk, Security and Governance",
+        description: "Policies, controls and assessments that reduce security and compliance risk without slowing your teams down.",
       },
     ],
-
+    process: {
+      title: "How Our Technology Consulting Engagements Work",
+      steps: [
+        {
+          title: "1. Assess",
+          text: "We map your current systems, infrastructure, costs and risks, and talk to the teams who rely on them. You get an honest view of what's working, what's costing too much and where the gaps are.",
+        },
+        {
+          title: "2. Plan",
+          text: "We agree priorities with your leadership and turn them into a phased roadmap, with a business case, a budget and an owner for each initiative.",
+        },
+        {
+          title: "3. Deliver",
+          text: "We help your team put the roadmap into practice, from vendor negotiations to migration planning, and track progress against the goals we agreed.",
+        },
+      ],
+    },
+    outcomes: {
+      title: "Measurable Outcomes From Technology Consulting",
+      intro: "Every recommendation is tied to a cost, risk or performance goal. Typical outcomes include:",
+    },
     benefits: [
-      "Align technology with business goals",
-      "Reduce technology complexity",
-      "Improve system scalability",
-      "Modernize technology environments",
-      "Improve technology investment decisions",
-      "Build future-ready architecture",
+      "Fewer overlapping tools and software licences",
+      "IT spending linked to clear business priorities",
+      "Ageing systems replaced on a planned schedule",
+      "Better vendor terms from informed negotiations",
+      "Security and compliance gaps closed early",
+      "Faster, more confident technology decisions",
     ],
-
-    useCases: [
-      "Technology strategy",
-      "Architecture assessment",
-      "Application modernization",
-      "Technology roadmap",
-      "Legacy modernization",
-      "Digital platforms",
-    ],
+    useCases: [],
+    industries: {
+      title: "Where Technology Consulting Fits Best",
+      intro: "We help businesses whose technology decisions carry real cost and real risk.",
+      items: [
+        {
+          title: "Fintech and BFSI",
+          text: "Banks, lenders and insurers face hard choices about core systems, vendors and security controls, often under regulatory deadlines. We help them compare options, plan upgrades and keep IT risk within what regulators expect.",
+          linkText: "Explore AI for BFSI",
+          href: "/industry/bfsi",
+        },
+        {
+          title: "Healthcare",
+          text: "Healthcare providers often run clinical, billing and scheduling systems that don't talk to each other. We help them plan integrations and replacements that improve how information flows while protecting patient data.",
+          linkText: "Explore AI for Healthcare",
+          href: "/industry/healthcare",
+        },
+        {
+          title: "Hospitality",
+          text: "Hotels and hospitality groups tend to collect booking, property and guest tools over time, each from a different vendor. We help them rationalise that stack, choose platforms that work together and cut costs that add no value.",
+          linkText: "Explore AI for Hospitality",
+          href: "/industry/hospitality",
+        },
+      ],
+    },
+    faq: {
+      title: "Technology Consulting FAQs",
+      items: [
+        {
+          q: "What does technology consulting involve?",
+          a: "Technology consulting is expert advice on how a business should plan, choose, run and secure its technology. It usually covers a review of current systems, a technology strategy and roadmap, platform and vendor selection, and IT risk and governance. The aim is technology that supports business goals at a sensible cost.",
+        },
+        {
+          q: "What is the difference between technology consulting and IT consulting?",
+          a: "The terms are often used interchangeably. IT consulting traditionally focuses on infrastructure, systems and support, while technology consulting takes a wider view that includes strategy, digital platforms, data and security. Our work covers both, starting from your business goals rather than from the technology itself.",
+        },
+        {
+          q: "How is technology consulting different from Managed IT Services?",
+          a: "Consulting decides what your IT should look like and how to get there. Managed IT Services runs and supports that technology day to day after the decisions are made. Some clients use consulting to set the plan and managed services to keep things running.",
+        },
+        {
+          q: "What should you look for in tech consulting firms?",
+          a: "Look for a firm that gives vendor-neutral advice, understands your industry's rules and talks to the people who use your systems, not just IT leaders. It also helps if the firm can support delivery, so recommendations don't stop at a slide deck.",
+        },
+        {
+          q: "What do you get at the end of an engagement?",
+          a: "You get a clear assessment of your current technology, a prioritised roadmap with business cases and budgets, and recommendations on platforms, vendors and risk controls. Where it makes sense, we also help start the first initiatives so momentum isn't lost.",
+        },
+      ],
+    },
+    related: {
+      title: "Related Consulting & Services",
+      items: [
+        {
+          name: "Digital Transformation Consulting",
+          text: "For wider change across processes, customers and operations.",
+          href: "/consulting/digital-transformation",
+        },
+        {
+          name: "Enterprise Architecture Consulting",
+          text: "Designs how your systems, data and applications fit together.",
+          href: "/consulting/enterprise-architecture",
+        },
+        {
+          name: "Managed IT Services",
+          text: "Runs and supports your technology once the plan is in place.",
+          href: "/consulting/managed-it-services",
+        },
+        {
+          name: "Cloud Consulting",
+          text: "Plans moving workloads to the cloud and keeping cloud costs under control.",
+          href: "/consulting/cloud",
+        },
+      ],
+    },
+    ctaText: "Tell us about your challenge, your goals and where you want your technology to take you. We'll help you find the right path forward.",
   },
 
   {
