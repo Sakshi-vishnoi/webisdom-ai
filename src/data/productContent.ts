@@ -1295,6 +1295,151 @@ const erp: ServiceContent = {
   }
 };
 
+const lms: ServiceContent = {
+  "slug": "lms",
+  "h1": "LMS: The Learning Management System for Training You Can Track and Prove",
+  "tagline": "Courses, assessments and certificates in one place.",
+  "intro": "LMS is Webisdom's learning management system for companies, training providers and institutions that need to deliver courses, track completion and certify skills online. It brings content, assessments, learner tracking and reporting into one platform, with AI that personalises learning paths and answers learner questions. It's built for HR, learning and development, and training teams that still run training through slide decks, shared drives and attendance sheets.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Mobile-First"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "LMS Software That Replaces Attendance Sheets",
+    "text": "Most training still lives in scattered decks, videos and spreadsheets. Nobody can say who finished which course, who passed, or whether the training changed anything on the job. This LMS software keeps courses, learners and results in one place. Assignments go out automatically, reminders chase overdue learners and certificates are issued on completion, so L&D teams spend their time improving training instead of tracking it."
+  },
+  "services": {
+    "title": "LMS Platform Features",
+    "intro": "Four capabilities cover the path from creating a course to certifying a skill.",
+    "items": [
+      {
+        "title": "Course Builder",
+        "text": "Creates courses from videos, documents, quizzes and live sessions, with no developer needed."
+      },
+      {
+        "title": "Assessments and Certificates",
+        "text": "Tests learners with quizzes and assignments, then issues certificates and renewal reminders automatically."
+      },
+      {
+        "title": "AI Learning Paths",
+        "text": "Recommends the next course based on role, skill gaps and past results, so each learner follows a path that's relevant to them."
+      },
+      {
+        "title": "Tracking and Reports",
+        "text": "Shows completion, scores and time spent by learner, team and course, with exports for audits."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Our LMS Works",
+    "steps": [
+      {
+        "title": "1. Build",
+        "text": "Upload existing material or create new courses, then group them into learning paths by role, team or programme. Content can be self-paced, live or a mix of both."
+      },
+      {
+        "title": "2. Assign",
+        "text": "Enrol learners one by one, by group, or automatically when someone joins a team or changes role. Deadlines, reminders and retake rules are set once."
+      },
+      {
+        "title": "3. Measure",
+        "text": "Learners study on mobile or desktop, and results flow into dashboards. Managers see who's falling behind, and L&D sees which courses work and which need revising."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From a Training Management System",
+    "intro": "Compare results with your current completion rates, training costs and onboarding time. Typical results include:",
+    "items": [
+      "Higher course completion, helped by automatic reminders",
+      "Shorter onboarding for new hires",
+      "Less time spent on training admin",
+      "Audit-ready proof of mandatory training",
+      "A clear view of which courses improve assessment scores",
+      "Lower cost per trained learner"
+    ]
+  },
+  "industries": {
+    "title": "Where Our LMS Solution Fits Best",
+    "items": [
+      {
+        "title": "HR and Corporate L&D",
+        "text": "HR teams use it for onboarding, compliance training and role-based upskilling across locations. Managers see team progress without chasing anyone, and new joiners follow a clear learning path from day one."
+      },
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers use it for mandatory compliance training, product knowledge and certification renewals. Completion records are kept for audits, and refresher courses are assigned automatically before certificates expire.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "Training Providers and Institutes",
+        "text": "Coaching centres, bootcamps and training companies use it to sell and deliver courses to external learners. They can manage batches, collect fees, issue certificates and report on learner progress, all in one platform.",
+        "linkText": "Explore AI for Education",
+        "href": "/industry/education"
+      }
+    ]
+  },
+  "faq": {
+    "title": "LMS FAQs",
+    "items": [
+      {
+        "q": "What is LMS and what does it do?",
+        "a": "An LMS, or learning management system, is software for delivering, tracking and reporting on training. Webisdom's LMS platform hosts courses, runs assessments, issues certificates and shows completion data by learner and team. It also uses AI to suggest learning paths and answer learner questions."
+      },
+      {
+        "q": "What is the difference between an LMS and a training management system?",
+        "a": "A training management system usually focuses on running training operations, such as scheduling instructor-led sessions, managing trainers and handling registrations and budgets. An LMS focuses on delivering learning content and tracking results. Webisdom's LMS covers the core of both. It delivers online courses and assessments, and it also manages live sessions, batches, enrolments and fees."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to your HRMS, single sign-on, video-conferencing tools, payment gateways and content libraries through APIs and connectors. Existing courses and learner records can be moved across, so your current training material isn't wasted."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "HR, L&D, compliance and training teams in companies, and institutes that sell courses online. It suits you if training runs on spreadsheets and shared folders, or if you need to prove completion for audits or customers. If you're comparing LMS solutions, we start with a demo built around your own courses and learners."
+      },
+      {
+        "q": "How is it different from AI Knowledge Base and Custom AI Products?",
+        "a": "LMS is for structured training with assignments, assessments and certificates. AI Knowledge Base answers everyday questions from your documents, without a course. Custom AI Products are for needs that no packaged product covers. Many teams use LMS and AI Knowledge Base together."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "HRMS",
+        "text": "Assigns training automatically when someone joins, changes role or needs a renewal.",
+        "href": "/products/hrms"
+      },
+      {
+        "name": "AI Knowledge Base",
+        "text": "Gives learners quick answers from company documents between courses.",
+        "href": "/products/ai-knowledge-base"
+      },
+      {
+        "name": "AI Chat Platform",
+        "text": "Lets learners ask course questions and get reminders on chat and WhatsApp.",
+        "href": "/products/ai-chat-platform"
+      },
+      {
+        "name": "Workflow Automation Platform",
+        "text": "Automates enrolment, approvals and certification handoffs across systems.",
+        "href": "/products/workflow-automation-platform"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See LMS in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Demo"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
@@ -1305,6 +1450,7 @@ const productContent: Record<string, ServiceContent> = {
   "workflow-automation-platform": workflowAutomation,
   "hrms": hrms,
   "erp": erp,
+  "lms": lms,
 };
 
 export default productContent;
