@@ -722,12 +722,159 @@ const aiKnowledgeBase: ServiceContent = {
   }
 };
 
+const ocrPlatform: ServiceContent = {
+  "slug": "ocr-platform",
+  "h1": "OCR Software That Makes Every Scan, Photo and PDF Searchable",
+  "tagline": "Turn paper and image files into text you can search, edit and use.",
+  "intro": "OCR Platform is Webisdom's OCR software that converts scanned documents, photos and image-based PDFs into accurate, searchable, editable text. It's built for operations, records and digitisation teams that need to process large volumes of paper and image files in several languages without retyping them. You can get output as a searchable PDF, plain text or structured data, by batch upload or API.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Multilingual"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "OCR Technology That Turns Paper Into Searchable Text",
+    "text": "Scanned files look like documents but behave like pictures. You can't search them, copy from them or feed them into another system. Teams end up retyping pages, or storing archives nobody can find anything in. Our OCR software reads the text in each image and returns it in a usable form, so a backlog of paper becomes an archive you can search in seconds."
+  },
+  "services": {
+    "title": "OCR Software Features",
+    "intro": "Four capabilities cover the path from a messy image to usable text.",
+    "items": [
+      {
+        "title": "Multi-Format Input",
+        "text": "Reads scans, phone photos, PDFs and images, so poor file quality stops holding up digitisation."
+      },
+      {
+        "title": "Handwriting and Languages",
+        "text": "Recognises printed and handwritten text in several languages, including regional scripts, in a single pass."
+      },
+      {
+        "title": "Layout Preservation",
+        "text": "Keeps tables, columns and formatting intact, so the output matches the original page instead of becoming a block of text."
+      },
+      {
+        "title": "Batch and API Processing",
+        "text": "Processes thousands of pages through bulk upload or API, with searchable PDF and text output."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Our OCR Software Works",
+    "steps": [
+      {
+        "title": "1. Upload",
+        "text": "Send files by drag-and-drop, bulk upload, watched folders or API. Skewed, low-contrast and noisy images are cleaned up automatically before reading."
+      },
+      {
+        "title": "2. Recognise",
+        "text": "The engine finds the text regions, reads each character and rebuilds the page structure, including tables and columns. Every word gets a confidence score."
+      },
+      {
+        "title": "3. Export",
+        "text": "Download results or send them on as searchable PDF, Word, plain text or JSON. Low-confidence words can be flagged for a quick manual check."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From OCR",
+    "intro": "Compare results with your current retyping hours, retrieval time and digitisation backlog. Typical results include:",
+    "items": [
+      "Fewer hours spent retyping scanned pages",
+      "Archives you can search by any word",
+      "Digitisation backlogs cleared faster, without extra staff",
+      "Documents in several languages handled in one workflow",
+      "Fewer errors from manual copying",
+      "Clean text sent straight into other systems"
+    ]
+  },
+  "industries": {
+    "title": "Where OCR Platform Fits Best",
+    "items": [
+      {
+        "title": "Logistics",
+        "text": "Logistics teams digitise bills of lading, delivery challans, customs forms and proof-of-delivery photos taken on the road. Shipment details become searchable text, so disputes and audits no longer depend on paper trails.",
+        "linkText": "Explore AI for Logistics",
+        "href": "/industry/logistics"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Hospitals and labs convert old patient files, prescriptions and lab reports into searchable records. Staff can find a past record by name or date instead of paging through folders, with access controls suited to sensitive data.",
+        "linkText": "Explore AI for Healthcare",
+        "href": "/industry/healthcare"
+      },
+      {
+        "title": "Legal and Compliance Teams",
+        "text": "Legal and compliance teams digitise contracts, court filings and regulatory records for full-text search. Finding a clause or reference across thousands of pages takes seconds instead of days.",
+        "linkText": "Explore AI for Legal",
+        "href": "/industries"
+      }
+    ]
+  },
+  "faq": {
+    "title": "OCR Software FAQs",
+    "items": [
+      {
+        "q": "What is OCR Platform and what does it do?",
+        "a": "OCR Platform is OCR software that turns images and scanned PDFs into editable, searchable text. It reads any image file at scale, including handwriting and documents in several languages, and returns the result as a searchable PDF, text or structured data."
+      },
+      {
+        "q": "What is optical character recognition (OCR)?",
+        "a": "Optical character recognition is technology that finds text in an image, such as a scan, photo or image-based PDF, and converts it into machine-readable characters. Modern OCR technology uses AI to handle messy scans, handwriting and complex layouts that older systems struggled with."
+      },
+      {
+        "q": "What is an optical character reader?",
+        "a": "An optical character reader was originally a physical scanner built to read printed characters, often on forms or cheques. Today the same job is done by software. You can use any ordinary scanner or phone camera, and the OCR software does the reading."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to document stores, ERPs and archives through REST APIs, watched folders and connectors. Results come back as searchable PDFs or structured text, so your current storage and workflows stay as they are."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Operations, records, IT and digitisation teams with large volumes of paper or image-based files. It suits you if your main problem is getting text out of files, such as archives, scans and field photos, rather than interpreting what that text means."
+      },
+      {
+        "q": "How is it different from AI Document Intelligence?",
+        "a": "OCR Platform reads the text on a page and returns it in a usable form. AI Document Intelligence goes further: it classifies documents, extracts specific fields such as invoice totals and checks them against your rules. Many teams start with OCR for digitisation and add Document Intelligence for automation."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI Document Intelligence",
+        "text": "Extracts and checks specific fields from the text OCR produces.",
+        "href": "/products/ai-document-intelligence"
+      },
+      {
+        "name": "AI Knowledge Base",
+        "text": "Lets people ask questions about digitised archives in plain language, with sources.",
+        "href": "/products/ai-knowledge-base"
+      },
+      {
+        "name": "Custom AI Products",
+        "text": "Covers unusual document types or scripts that need a purpose-built model.",
+        "href": "/products/custom-ai-products"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See OCR Platform in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Demo"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
   "ai-voice-agent": aiVoiceAgent,
   "ai-chat-platform": aiChatPlatform,
   "ai-knowledge-base": aiKnowledgeBase,
+  "ocr-platform": ocrPlatform,
 };
 
 export default productContent;
