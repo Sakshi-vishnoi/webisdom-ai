@@ -1440,6 +1440,153 @@ const lms: ServiceContent = {
   }
 };
 
+const customerSupport: ServiceContent = {
+  "slug": "customer-support-platform",
+  "h1": "Customer Service Software That Resolves More Tickets With the Team You Have",
+  "tagline": "Every channel, every ticket, one shared inbox.",
+  "intro": "Customer Support Platform is Webisdom's customer service software that brings email, chat, WhatsApp, calls and social messages into one shared inbox, then uses AI to sort, prioritise and help resolve every ticket. It's built for support and customer experience teams handling growing request volumes with scattered inboxes, no clear ownership and no view of response times. Customers get faster answers, and managers see exactly where tickets stall.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Omnichannel"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "A Customer Service Platform Where No Ticket Gets Lost",
+    "text": "When support runs through shared mailboxes, WhatsApp groups and spreadsheets, requests get duplicated, dropped or answered twice. Agents search for context while customers wait, and managers only hear about missed deadlines after a complaint. This customer service platform turns every message into a ticket with an owner, a deadline and the full customer history in view, so nothing slips through."
+  },
+  "services": {
+    "title": "Customer Service Software Features",
+    "intro": "Four capabilities cover the path from the first message to a closed ticket.",
+    "items": [
+      {
+        "title": "Unified Inbox",
+        "text": "Collects email, chat, WhatsApp, calls and social messages in one queue, so no channel gets missed."
+      },
+      {
+        "title": "AI Triage and Routing",
+        "text": "Reads each request, tags its topic and urgency, and routes it to the right agent or team."
+      },
+      {
+        "title": "Agent Assist",
+        "text": "Suggests replies and relevant articles from your knowledge base, so agents answer faster and more consistently."
+      },
+      {
+        "title": "SLA and Performance Tracking",
+        "text": "Tracks response and resolution deadlines, and sends alerts before a ticket breaches its target."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Customer Support Automation Works",
+    "steps": [
+      {
+        "title": "1. Capture",
+        "text": "Every incoming message becomes a ticket linked to the customer's profile, past orders and previous conversations. Duplicates are merged automatically."
+      },
+      {
+        "title": "2. Route and Resolve",
+        "text": "AI sorts tickets by topic and urgency and assigns them by skill, language or workload. Routine requests, such as order status or password resets, are resolved automatically, and complex ones go to agents with suggested replies."
+      },
+      {
+        "title": "3. Review",
+        "text": "Dashboards show volumes, response times, resolution rates and customer satisfaction scores. Recurring issues are flagged, so you can fix the cause and not just the tickets."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From Better Customer Support Software",
+    "intro": "Compare results with your current first-response time, resolution time and tickets per agent. Typical results include:",
+    "items": [
+      "Shorter first-response and resolution times",
+      "Routine tickets resolved through automation",
+      "Fewer tickets lost between channels",
+      "More tickets handled per agent each day",
+      "Fewer SLA breaches, thanks to early alerts",
+      "A clear view of which issues drive the most tickets"
+    ]
+  },
+  "industries": {
+    "title": "Where Customer Support Platform Fits Best",
+    "items": [
+      {
+        "title": "Retail and E-commerce",
+        "text": "Retail and e-commerce teams handle order tracking, returns, refunds and delivery complaints across email, chat and marketplaces. Order data sits beside each ticket, and automation absorbs peak-season spikes instead of extra hires.",
+        "linkText": "Explore AI for Retail",
+        "href": "/industry/retail"
+      },
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers manage service requests, complaints and disputes with strict response deadlines. Every ticket carries a timestamped history for audits, and sensitive cases go only to authorised agents.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Hospitals, clinics and diagnostics providers handle appointment changes, billing queries, report requests and feedback across channels. Requests reach the right department quickly, and access controls protect patient information.",
+        "linkText": "Explore AI for Healthcare",
+        "href": "/industry/healthcare"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Customer Service Software FAQs",
+    "items": [
+      {
+        "q": "What is Customer Support Platform and what does it do?",
+        "a": "Customer Support Platform is customer support software that turns messages from every channel into tracked tickets, routes them with AI and helps agents resolve them faster. It combines a shared inbox, customer history, SLA tracking and reporting, so teams can manage requests in one place."
+      },
+      {
+        "q": "What is customer service management software?",
+        "a": "Customer service management software helps a business receive, organise, track and resolve customer requests across channels. It usually includes a shared inbox or ticketing system, routing rules, service-level tracking and reporting. Customer Support Platform covers all four and adds AI for triage, agent assist and automation."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to your CRM, e-commerce platform, ERP, telephony, WhatsApp and email through APIs, webhooks and ready-made connectors. Ticket screens can show order, account or policy details from those systems, so agents don't have to switch tabs to find them."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Support, customer experience and operations teams that handle high or growing request volumes across several channels. It suits you if tickets get lost, response times are hard to measure, or you want customer support automation that still leaves complex cases to people."
+      },
+      {
+        "q": "How is it different from AI Chat Platform and AI Voice Agent?",
+        "a": "AI Chat Platform and AI Voice Agent handle the conversation itself, on chat and on calls. Customer Support Platform is the system behind them: it tracks tickets, assigns owners, enforces deadlines and reports results. Most teams use them together, with bots resolving simple requests and passing the rest here."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI Chat Platform",
+        "text": "Answers routine questions on your website and WhatsApp, and hands complex chats here with full context.",
+        "href": "/products/ai-chat-platform"
+      },
+      {
+        "name": "AI Voice Agent",
+        "text": "Handles routine calls and creates tickets for anything that needs a person.",
+        "href": "/products/ai-voice-agent"
+      },
+      {
+        "name": "AI Knowledge Base",
+        "text": "Gives agents and customers cited answers from your approved content.",
+        "href": "/products/ai-knowledge-base"
+      },
+      {
+        "name": "AI CRM",
+        "text": "Shares customer history, so support and sales see the same record.",
+        "href": "/products/ai-crm"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See Customer Support Platform in Action",
+    "text": "We'll show you how our customer service software fits into the way your team already works.",
+    "button": "Request a Quote"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
@@ -1451,6 +1598,7 @@ const productContent: Record<string, ServiceContent> = {
   "hrms": hrms,
   "erp": erp,
   "lms": lms,
+  "customer-support-platform": customerSupport,
 };
 
 export default productContent;
