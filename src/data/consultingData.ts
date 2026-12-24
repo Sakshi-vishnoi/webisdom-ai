@@ -617,51 +617,143 @@ const consultingData: ConsultingData[] = [
     number: "05",
     category: "Cloud Consulting",
     title: "Cloud",
-    tagline:
-      "Build secure, scalable, and efficient cloud environments.",
-    description:
-      "Design and modernize cloud environments that improve scalability, agility, reliability, and operational efficiency.",
-
+    tagline: "Know what to move, where to run it and what it will cost.",
+    h1: "Cloud Consulting That Gets Your Cloud Strategy Right Before You Spend",
+    description: "Webisdom's cloud consulting helps businesses decide which workloads belong in the cloud, which provider and setup fit best, and how to move without disrupting operations or overspending. Our consultants weigh cost, security, compliance and performance together, then turn the findings into a phased plan your team can follow. The result is a cloud environment that supports growth and AI, with costs you can predict.",
+    overview: {
+      title: "Cloud Strategy Consulting That Builds a Stronger Foundation",
+      paragraphs: [
+        "Many cloud moves start with a migration and only later ask what the cloud was meant to achieve. That's how businesses end up with higher bills, scattered accounts and security gaps nobody planned for. Our cloud strategy consulting starts with your business goals and works back to the right mix of platforms, so every move has a clear purpose.",
+        "We combine business thinking, technology expertise and practical execution. Our cloud consultants assess your applications and data, compare providers without favouring any of them, and stay involved while your team or ours carries out the plan.",
+      ],
+    },
+    capabilities: {
+      title: "How Our Cloud Consulting Services Can Help",
+      intro: "Our cloud consulting services cover the decisions that shape your cloud for years to come.",
+    },
     features: [
       {
-        title: "Cloud Strategy",
-        description:
-          "Develop a cloud adoption strategy based on business requirements, workloads, security, and cost considerations.",
+        title: "Cloud Strategy and Readiness",
+        description: "An assessment of your applications, data and skills, with a clear view of what is ready for the cloud and why.",
       },
       {
-        title: "Cloud Migration",
-        description:
-          "Plan and execute migration of applications, infrastructure, and workloads to modern cloud environments.",
+        title: "Cloud Migration Planning",
+        description: "A phased plan for each workload, whether it should be moved as it is, rebuilt, replaced or kept where it is.",
       },
       {
-        title: "Cloud Architecture",
-        description:
-          "Design secure and scalable cloud architectures built around your business and technology requirements.",
+        title: "Cloud Cost Optimisation",
+        description: "Reviews of usage, pricing and architecture that cut waste and make monthly cloud bills easier to predict.",
       },
       {
-        title: "Cloud Optimization",
-        description:
-          "Improve cloud performance, reliability, security, and cost efficiency through continuous optimization.",
+        title: "Cloud Security and Governance",
+        description: "Access rules, data residency controls and policies that keep your cloud secure and compliant as it grows.",
       },
     ],
-
+    process: {
+      title: "How Our Cloud Consulting Engagements Work",
+      steps: [
+        {
+          title: "1. Assess",
+          text: "We review your current infrastructure, applications, costs and compliance needs, and talk to the teams who run them. You get a clear picture of what to move, what to keep and what it will cost.",
+        },
+        {
+          title: "2. Plan",
+          text: "We recommend the right provider and setup, whether public, private, hybrid or multi-cloud, and set out a phased migration plan with a business case and owners.",
+        },
+        {
+          title: "3. Guide Delivery",
+          text: "We support your team, or our Cloud & Infrastructure team, through each migration wave, then review costs and security once workloads are live.",
+        },
+      ],
+    },
+    outcomes: {
+      title: "Measurable Outcomes From Cloud Consulting",
+      intro: "Every recommendation is tied to a cost, risk or performance target. Typical outcomes include:",
+    },
     benefits: [
-      "Improve scalability",
-      "Reduce infrastructure complexity",
-      "Improve cloud performance",
-      "Optimize technology costs",
-      "Improve reliability",
-      "Build cloud-ready applications",
+      "A clear business case for every workload",
+      "Lower, more predictable monthly cloud bills",
+      "Migrations planned to avoid business downtime",
+      "Fewer unused or oversized cloud resources",
+      "Security and data residency rules in place",
+      "A cloud foundation ready for AI workloads",
     ],
-
-    useCases: [
-      "Cloud migration",
-      "Cloud modernization",
-      "Cloud architecture",
-      "Cloud optimization",
-      "Hybrid cloud",
-      "Cloud-native applications",
-    ],
+    useCases: [],
+    industries: {
+      title: "Where Cloud Consulting Fits Best",
+      intro: "We help businesses where cloud decisions carry real cost, compliance or uptime risk.",
+      items: [
+        {
+          title: "Fintech and BFSI",
+          text: "Banks, lenders and insurers need cloud setups that meet regulatory, data residency and uptime requirements. We help them decide which systems can move, how to keep sensitive data in approved locations and how to stay audit-ready.",
+          linkText: "Explore AI for BFSI",
+          href: "/industry/bfsi",
+        },
+        {
+          title: "Healthcare",
+          text: "Healthcare providers want the flexibility of the cloud without risking patient data. We help them choose compliant platforms, plan migrations around clinical systems and put access controls in place from the start.",
+          linkText: "Explore AI for Healthcare",
+          href: "/industry/healthcare",
+        },
+        {
+          title: "Growing SaaS and Digital Businesses",
+          text: "Fast-growing digital businesses often see cloud costs rise faster than revenue. We help them review their architecture, cut waste and plan for the next stage of growth without a costly rebuild.",
+          linkText: "Explore our Digital Engineering service",
+          href: "/services/digital-engineering",
+        },
+      ],
+    },
+    faq: {
+      title: "Cloud Consulting FAQs",
+      items: [
+        {
+          q: "What does cloud consulting involve?",
+          a: "Cloud consulting is expert advice on how a business should use cloud computing. It usually covers a readiness assessment, cloud strategy, provider and architecture choices, migration planning, cost optimisation and security. The aim is a cloud setup that supports business goals at a predictable cost.",
+        },
+        {
+          q: "How is cloud consulting different from your Cloud & Infrastructure service?",
+          a: "Cloud consulting decides what to move, where to run it and how to govern it. Our Cloud & Infrastructure service carries out the migration and runs the environment afterwards. Many clients use consulting to make the plan and the infrastructure team to deliver it.",
+        },
+        {
+          q: "What is cloud migration consulting?",
+          a: "Cloud migration consulting helps you plan a move to the cloud before any workloads are moved. It covers which applications to migrate, the best approach for each one, the order of migration, the expected costs and how to avoid downtime along the way.",
+        },
+        {
+          q: "What should you look for in cloud consultants?",
+          a: "Look for consultants who give provider-neutral advice, understand the compliance rules in your industry and plan for costs after migration as well as before it. It also helps if they can support delivery, so the plan doesn't stall once it's approved.",
+        },
+        {
+          q: "What do you get at the end of a cloud consulting engagement?",
+          a: "You get an assessment of your current environment, a recommended cloud strategy and architecture, a phased migration plan with costs, and security and governance guidelines. Where it makes sense, the first migration wave is already planned in detail.",
+        },
+      ],
+    },
+    related: {
+      title: "Related Consulting & Services",
+      items: [
+        {
+          name: "Cloud & Infrastructure",
+          text: "Ready to migrate or modernise? Our team carries out and runs the work.",
+          href: "/services/cloud-infrastructure",
+        },
+        {
+          name: "Technology Consulting",
+          text: "Aligns your wider IT estate and vendor choices with business goals.",
+          href: "/consulting/technology",
+        },
+        {
+          name: "Data Consulting",
+          text: "Plans how your data will be structured and managed in the cloud.",
+          href: "/consulting/data",
+        },
+        {
+          name: "Managed IT Services",
+          text: "Keeps your cloud environment running and supported day to day.",
+          href: "/consulting/managed-it-services",
+        },
+      ],
+    },
+    ctaText: "Tell us about your challenge, your goals and where you want your cloud to take you. We'll help you find the right path forward.",
   },
 
   {
