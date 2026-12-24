@@ -1,3 +1,4 @@
+
 import type { ServiceContent } from "./serviceContent";
 
 const aiDocumentIntelligence: ServiceContent = {
@@ -151,141 +152,149 @@ const aiDocumentIntelligence: ServiceContent = {
 };
 
 const aiCrm: ServiceContent = {
-  "slug": "ai-crm",
-  "h1": "AI CRM Software for Sales Teams That Can't Afford Slow Follow-Up",
-  "tagline": "Respond faster, follow up better and forecast with confidence.",
-  "intro": "AI CRM is Webisdom's AI-powered CRM for sales teams that need to reply to leads faster and see their pipeline clearly. It captures enquiries from every channel, scores them by buying intent, automates follow-ups and predicts which deals will close. It's built for sales heads, revenue teams and relationship managers who are tired of updating spreadsheets and chasing reps for updates.",
-  "badge": [
-    "AI-Powered",
-    "Enterprise-Ready",
-    "Fully Customisable"
-  ],
-  "primaryCta": "Request a Demo",
-  "secondaryCta": "Talk to Sales",
-  "approach": {
-    "title": "An AI Sales CRM That Stops Leads Going Cold",
-    "text": "The first team to respond usually wins the deal. Yet most leads wait hours for a reply, because enquiries are scattered across forms, inboxes and chat apps. This AI CRM software brings every lead into one system, replies straight away and shows reps who is ready to buy. Managers see a pipeline built from real activity rather than whatever reps remember to log."
+  slug: "ai-crm",
+
+  h1: "AI CRM Software for Sales Teams That Can't Afford Slow Follow-Up",
+  tagline: "Respond faster, follow up better and forecast with confidence.",
+  intro:
+    "AI CRM is Webisdom's AI-powered CRM for sales teams that need to reply to leads faster and see their pipeline clearly. It captures enquiries from every channel, scores them by buying intent, automates follow-ups and predicts which deals will close. It's built for sales heads, revenue teams and relationship managers who are tired of updating spreadsheets and chasing reps for updates.",
+  badge: ["AI-Powered", "Enterprise-Ready", "Fully Customisable"],
+  primaryCta: "Request a Demo",
+  secondaryCta: "Talk to Sales",
+
+  approach: {
+    title: "An AI Sales CRM That Stops Leads Going Cold",
+    text: "The first team to respond usually wins the deal. Yet most leads wait hours for a reply, because enquiries are scattered across forms, inboxes and chat apps. This AI CRM software brings every lead into one system, replies straight away and shows reps who is ready to buy. Managers see a pipeline built from real activity rather than whatever reps remember to log.",
   },
-  "services": {
-    "title": "AI CRM Features",
-    "intro": "Four capabilities run this AI sales CRM, from the first enquiry to the final forecast.",
-    "items": [
+
+  services: {
+    title: "AI CRM Features",
+    intro:
+      "Four capabilities run this AI sales CRM, from the first enquiry to the final forecast.",
+    items: [
       {
-        "title": "Intent-Based Lead Scoring",
-        "text": "Ranks leads by buying intent and fit, so reps spend their time where deals are most likely."
+        title: "Intent-Based Lead Scoring",
+        text: "Ranks leads by buying intent and fit, so reps spend their time where deals are most likely.",
       },
       {
-        "title": "Instant Auto-Responses",
-        "text": "Replies to new enquiries on email and WhatsApp within seconds, even outside working hours."
+        title: "Instant Auto-Responses",
+        text: "Replies to new enquiries on email and WhatsApp within seconds, even outside working hours.",
       },
       {
-        "title": "Unified Contact Timeline",
-        "text": "Shows every call, message and deal change in one history, so no rep goes into a conversation cold."
+        title: "Unified Contact Timeline",
+        text: "Shows every call, message and deal change in one history, so no rep goes into a conversation cold.",
       },
       {
-        "title": "Deal Risk and Forecasting",
-        "text": "Flags stalled deals early and forecasts revenue from live pipeline movement."
-      }
-    ]
+        title: "Deal Risk and Forecasting",
+        text: "Flags stalled deals early and forecasts revenue from live pipeline movement.",
+      },
+    ],
   },
-  "process": {
-    "title": "How AI CRM Works",
-    "steps": [
+
+  process: {
+    title: "How AI CRM Works",
+    steps: [
       {
-        "title": "1. Capture",
-        "text": "Leads come in from your website, ad campaigns, WhatsApp, email and phone system. Duplicate contacts are merged into one record automatically."
+        title: "1. Capture",
+        text: "Leads come in from your website, ad campaigns, WhatsApp, email and phone system. Duplicate contacts are merged into one record automatically.",
       },
       {
-        "title": "2. Qualify and Assign",
-        "text": "The AI scores each lead and sends it to the right rep, using rules for region, product, deal size or language."
+        title: "2. Qualify and Assign",
+        text: "The AI scores each lead and sends it to the right rep, using rules for region, product, deal size or language.",
       },
       {
-        "title": "3. Follow Up and Forecast",
-        "text": "Automated sequences and next-step prompts keep every lead moving. Dashboards show conversion by channel, rep and stage."
-      }
-    ]
+        title: "3. Follow Up and Forecast",
+        text: "Automated sequences and next-step prompts keep every lead moving. Dashboards show conversion by channel, rep and stage.",
+      },
+    ],
   },
-  "outcomes": {
-    "title": "Measurable Results From an AI-Powered CRM",
-    "intro": "Compare the results with your current response time, conversion rate and forecast accuracy. Typical results include:",
-    "items": [
+
+  outcomes: {
+    title: "Measurable Results From an AI-Powered CRM",
+    intro:
+      "Compare the results with your current response time, conversion rate and forecast accuracy. Typical results include:",
+    items: [
       "Faster first response to new leads",
       "Higher lead-to-opportunity conversion",
       "Fewer leads lost to forgotten follow-ups",
       "Hours of manual CRM updates removed",
       "More accurate forecasts for sales leadership",
-      "A clear view of which campaigns produce real revenue"
-    ]
+      "A clear view of which campaigns produce real revenue",
+    ],
   },
-  "industries": {
-    "title": "Where an Intelligent CRM Fits Best",
-    "items": [
+
+  industries: {
+    title: "Where an Intelligent CRM Fits Best",
+    items: [
       {
-        "title": "BFSI",
-        "text": "Banks, NBFCs and insurers use it to manage loan, policy and investment enquiries that take weeks and many touchpoints to close. Every interaction is logged for audit, and relationship managers see a client's full history before each call.",
-        "linkText": "Explore AI for BFSI",
-        "href": "/industry/bfsi"
+        title: "BFSI",
+        text: "Banks, NBFCs and insurers use it to manage loan, policy and investment enquiries that take weeks and many touchpoints to close. Every interaction is logged for audit, and relationship managers see a client's full history before each call.",
+        linkText: "Explore AI for BFSI",
+        href: "/industry/bfsi",
       },
       {
-        "title": "Healthcare",
-        "text": "Hospitals and diagnostic chains use it for appointment enquiries, health-package leads and patient follow-ups across channels. Automated reminders cut no-shows, and enquiries reach the right department quickly.",
-        "linkText": "Explore AI for Healthcare",
-        "href": "/industry/healthcare"
+        title: "Healthcare",
+        text: "Hospitals and diagnostic chains use it for appointment enquiries, health-package leads and patient follow-ups across channels. Automated reminders cut no-shows, and enquiries reach the right department quickly.",
+        linkText: "Explore AI for Healthcare",
+        href: "/industry/healthcare",
       },
       {
-        "title": "Retail",
-        "text": "Retail and FMCG companies use it to manage dealer networks, bulk buyers and franchise enquiries. Order history and buying patterns help teams plan outreach and time repeat-purchase campaigns.",
-        "linkText": "Explore AI for Retail",
-        "href": "/industry/retail"
-      }
-    ]
+        title: "Retail",
+        text: "Retail and FMCG companies use it to manage dealer networks, bulk buyers and franchise enquiries. Order history and buying patterns help teams plan outreach and time repeat-purchase campaigns.",
+        linkText: "Explore AI for Retail",
+        href: "/industry/retail",
+      },
+    ],
   },
-  "faq": {
-    "title": "AI CRM FAQs",
-    "items": [
+
+  faq: {
+    title: "AI CRM FAQs",
+    items: [
       {
-        "q": "What is AI CRM and what does it do?",
-        "a": "AI CRM is customer relationship management software that uses AI to score leads, automate follow-ups and forecast revenue. A traditional CRM depends on reps to enter data. An AI-powered CRM captures it automatically and recommends the next step on each deal."
+        q: "What is AI CRM and what does it do?",
+        a: "AI CRM is customer relationship management software that uses AI to score leads, automate follow-ups and forecast revenue. A traditional CRM depends on reps to enter data. An AI-powered CRM captures it automatically and recommends the next step on each deal.",
       },
       {
-        "q": "How does it integrate with our existing systems?",
-        "a": "It connects to email, WhatsApp, phone systems, ad platforms, ERPs and marketing tools through APIs, webhooks and ready-made connectors. We move your existing contacts and deal history across, so your team doesn't start from scratch."
+        q: "How does it integrate with our existing systems?",
+        a: "It connects to email, WhatsApp, phone systems, ad platforms, ERPs and marketing tools through APIs, webhooks and ready-made connectors. We move your existing contacts and deal history across, so your team doesn't start from scratch.",
       },
       {
-        "q": "Who is it built for?",
-        "a": "Sales teams, revenue operations and relationship managers in organisations with high enquiry volumes or long, multi-step sales cycles. It's a good fit if you've outgrown spreadsheets or a basic CRM and need an intelligent CRM that shows what's driving revenue."
+        q: "Who is it built for?",
+        a: "Sales teams, revenue operations and relationship managers in organisations with high enquiry volumes or long, multi-step sales cycles. It's a good fit if you've outgrown spreadsheets or a basic CRM and need an intelligent CRM that shows what's driving revenue.",
       },
       {
-        "q": "How is it different from Custom AI Products?",
-        "a": "AI CRM is a ready-to-deploy product, configured to your pipeline stages, fields and workflows. Custom AI Products are built from scratch for needs that no packaged product covers. Many teams start with AI CRM and add custom modules later."
-      }
-    ]
+        q: "How is it different from Custom AI Products?",
+        a: "AI CRM is a ready-to-deploy product, configured to your pipeline stages, fields and workflows. Custom AI Products are built from scratch for needs that no packaged product covers. Many teams start with AI CRM and add custom modules later.",
+      },
+    ],
   },
-  "related": {
-    "title": "Related Products",
-    "items": [
+
+  related: {
+    title: "Related Products",
+    items: [
       {
-        "name": "AI Chat Platform",
-        "text": "Qualifies website and WhatsApp visitors and sends warm leads straight into the CRM.",
-        "href": "/products/ai-chat-platform"
+        name: "AI Chat Platform",
+        text: "Qualifies website and WhatsApp visitors and sends warm leads straight into the CRM.",
+        href: "/products/ai-chat-platform",
       },
       {
-        "name": "AI Voice Agent",
-        "text": "Calls new enquiries within minutes and logs each conversation against the contact.",
-        "href": "/products/ai-voice-agent"
+        name: "AI Voice Agent",
+        text: "Calls new enquiries within minutes and logs each conversation against the contact.",
+        href: "/products/ai-voice-agent",
       },
       {
-        "name": "AI Document Intelligence",
-        "text": "Reads application forms and contracts and fills in the right CRM fields automatically.",
-        "href": "/products/ai-document-intelligence"
-      }
-    ]
+        name: "AI Document Intelligence",
+        text: "Reads application forms and contracts and fills in the right CRM fields automatically.",
+        href: "/products/ai-document-intelligence",
+      },
+    ],
   },
-  "cta": {
-    "title": "See AI CRM in Action",
-    "text": "We'll show you how it fits into the way your sales team already works.",
-    "button": "Request a Demo"
-  }
+
+  cta: {
+    title: "See AI CRM in Action",
+    text: "We'll show you how it fits into the way your sales team already works.",
+    button: "Request a Demo",
+  },
 };
 
 const aiVoiceAgent: ServiceContent = {
@@ -1732,6 +1741,161 @@ const biDashboard: ServiceContent = {
   }
 };
 
+const customAiProducts: ServiceContent = {
+  slug: "custom-ai-products",
+
+  h1: "Custom AI Solutions Built Around Your Process",
+  tagline: "From a clear business problem to a working system in production.",
+  intro:
+    "Custom AI Products is Webisdom's custom AI development service for businesses whose needs a packaged tool can't meet. We design, build and deploy custom AI solutions such as prediction models, document and language systems, agents and automations, and connect them to your data and software. It's built for operations, technology and product leaders who have a clear business problem and want a working system in production, not a demo.",
+  badge: ["AI-Powered", "Built to Spec", "Production-Ready"],
+  primaryCta: "Request a Demo",
+  secondaryCta: "Talk to Sales",
+
+  approach: {
+    title: "Custom AI Software for Work That Off-the-Shelf Tools Can't Handle",
+    text: "Off-the-shelf software works until your workflow, data or rules are different from everyone else's. Then teams build workarounds, export to spreadsheets and pay for features they never use. Custom AI software starts from your process instead. We build what it needs, connect it to the systems you already run, and leave out what you don't need.",
+  },
+
+  services: {
+    title: "Our Custom AI Development Capabilities",
+    intro:
+      "Four capabilities cover the path from business problem to running system.",
+    items: [
+      {
+        title: "AI Use-Case Scoping",
+        text: "Turns a vague AI idea into a clear, costed brief with success measures before any code is written.",
+      },
+      {
+        title: "Model and Agent Development",
+        text: "Builds prediction models, language systems and AI agents trained on your own data and rules.",
+      },
+      {
+        title: "System Integration",
+        text: "Connects the AI to your ERP, CRM, databases and apps, so results appear where your team already works.",
+      },
+      {
+        title: "Monitoring and Support",
+        text: "Tracks accuracy and cost in production, and retrains the system as your data and business change.",
+      },
+    ],
+  },
+
+  process: {
+    title: "How We Build Custom AI Solutions",
+    steps: [
+      {
+        title: "1. Scope",
+        text: "We map the problem, the data you have, the systems involved and what success looks like. The result is a short plan with the scope, a timeline and a measurable target.",
+      },
+      {
+        title: "2. Prototype",
+        text: "We build a working proof of concept on a sample of your data. You see real results and decide whether to continue before committing to a full build.",
+      },
+      {
+        title: "3. Deploy and Support",
+        text: "We harden the solution for production, integrate it with your systems and train your team. After launch, we monitor performance and improve the system based on real usage.",
+      },
+    ],
+  },
+
+  outcomes: {
+    title: "Measurable Results From Custom AI Software",
+    intro:
+      "We agree the target metric at the scoping stage and measure the system against it. Typical results include:",
+    items: [
+      "Repetitive, rules-heavy tasks automated from start to finish",
+      "More accurate forecasts and decisions based on your own data",
+      "Less manual effort in a defined workflow",
+      "Software that fits your process",
+      "Sensitive data kept inside your agreed environment",
+      "A working prototype before full spend",
+    ],
+  },
+
+  industries: {
+    title: "Where Custom AI Products Fit Best",
+    items: [
+      {
+        title: "BFSI",
+        text: "Banks, NBFCs and insurers use custom models for credit and fraud scoring, claims triage, collections prioritisation and document review against internal policy. Each model is built on the institution's own data, with audit trails and access controls from the start.",
+        linkText: "Explore AI for BFSI",
+        href: "/industry/bfsi",
+      },
+      {
+        title: "Healthcare",
+        text: "Hospitals and health-service providers use custom AI to triage referrals, check coding and billing, forecast appointment demand and summarise long records for staff. Solutions are designed around data privacy rules and keep a clinician or administrator in charge of the final decision.",
+        linkText: "Explore AI for Healthcare",
+        href: "/industry/healthcare",
+      },
+      {
+        title: "Manufacturing and Logistics",
+        text: "Manufacturers and logistics firms use custom AI for demand and inventory forecasting, predictive maintenance, route and load planning, and quality inspection from images. Models learn from your plant, fleet or warehouse data rather than generic benchmarks.",
+        linkText: "Explore AI for Manufacturing",
+        href: "/industries",
+      },
+    ],
+  },
+
+  faq: {
+    title: "Custom AI Solutions FAQs",
+    items: [
+      {
+        q: "What is Custom AI Products and what does it do?",
+        a: "Custom AI Products is Webisdom's custom AI development service. We build AI software to your specifications, such as a forecasting model, a document-reading system, a chatbot or agent, or an automated workflow, and integrate it into your operations. You get a working system, plus the support to keep it accurate.",
+      },
+      {
+        q: "What should I look for in a custom AI development company?",
+        a: "Look for a partner that scopes the problem and tests it on your own data before asking for a full budget, connects to the systems you already run, and stays on to monitor and retrain the model after launch. That's how we work. We start with a short scoping call to check whether a custom build is the right choice for your problem and budget.",
+      },
+      {
+        q: "How does it integrate with our existing systems?",
+        a: "We connect custom AI to your ERP, CRM, databases, document stores and internal apps through APIs and secure connectors. The AI works inside your current tools, so staff don't have to learn a separate system, and your existing software stays in place.",
+      },
+      {
+        q: "Who is it built for?",
+        a: "Operations, technology, data and product leaders who have a specific problem that a packaged product can't solve, or who want AI as part of their own product.",
+      },
+      {
+        q: "How is it different from your ready-made AI products?",
+        a: "Our packaged products, such as AI CRM, AI Chat Platform and AI Document Intelligence, are ready to deploy and configured to your setup, so they go live faster and cost less. Custom AI Products are built from scratch for needs that no packaged product covers. Many clients begin with a ready-made product and add custom modules where they need them.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Related Products",
+    items: [
+      {
+        name: "AI Document Intelligence",
+        text: "A ready-to-deploy option if you need to read and extract data from documents.",
+        href: "/products/ai-document-intelligence",
+      },
+      {
+        name: "AI Chat Platform",
+        text: "A faster route if you want a customer-facing chatbot built on your own content.",
+        href: "/products/ai-chat-platform",
+      },
+      {
+        name: "Workflow Automation Platform",
+        text: "A packaged option for approvals and process automation to consider before a custom build.",
+        href: "/products/workflow-automation-platform",
+      },
+      {
+        name: "Business Intelligence Dashboard",
+        text: "Shows your data and the results of your custom models in one place.",
+        href: "/products/business-intelligence-dashboard",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to Scope Your Custom AI Solution?",
+    text: "Tell us about the problem you want to solve. We'll show you how a custom build would fit into the way your team already works.",
+    button: "Request a Quote",
+  },
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
@@ -1745,6 +1909,7 @@ const productContent: Record<string, ServiceContent> = {
   "lms": lms,
   "customer-support-platform": customerSupport,
   "business-intelligence-dashboard": biDashboard,
+  "custom-ai-products": customAiProducts,
 };
 
 export default productContent;
