@@ -514,7 +514,9 @@ const aiChatPlatform: ServiceContent = {
       },
       {
         "title": "HR Teams",
-        "text": "HR teams use it as an internal helpdesk for questions about leave, payroll, benefits and onboarding. Employees get instant answers, and HR staff can spend their time on cases that need a person."
+        "text": "HR teams use it as an internal helpdesk for questions about leave, payroll, benefits and onboarding. Employees get instant answers, and HR staff can spend their time on cases that need a person.",
+        "linkText": "Explore AI for HR",
+        "href": "/products/hrms"
       }
     ]
   },
@@ -574,11 +576,158 @@ const aiChatPlatform: ServiceContent = {
   }
 };
 
+const aiKnowledgeBase: ServiceContent = {
+  "slug": "ai-knowledge-base",
+  "h1": "AI Knowledge Base That Gives Every Employee and Customer Instant Answers",
+  "tagline": "One searchable source of answers, with every source cited.",
+  "intro": "AI Knowledge Base is Webisdom's AI-powered knowledge base that turns your documents, policies, FAQs and wikis into one searchable source of answers. Employees and customers ask questions in plain language and get a direct answer with a link to the source, instead of a list of files to open. It's built for support, HR, IT and operations teams whose knowledge is scattered across drives, inboxes and PDFs that nobody can find in time.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Source-Cited"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "Knowledge Base AI That Answers Instead of Searching",
+    "text": "Most companies already have the answers. They sit in outdated wikis, shared drives and the heads of a few senior people, so the same questions reach the same experts every day. A traditional keyword search returns ten documents and leaves the reading to you. Our knowledge base AI reads your content, understands the question and returns one clear answer with its source. People can stop interrupting colleagues to find things out."
+  },
+  "services": {
+    "title": "AI Knowledge Base Features",
+    "intro": "Four capabilities turn scattered content into a knowledge base people trust.",
+    "items": [
+      {
+        "title": "Natural-Language Answers",
+        "text": "Understands questions asked in everyday words and replies directly, so nobody needs to guess the right keyword."
+      },
+      {
+        "title": "Source Citations",
+        "text": "Shows which document and section each answer came from, so people can check it before acting on it."
+      },
+      {
+        "title": "Access Controls",
+        "text": "Respects your existing permissions, so staff and customers only see content they're allowed to see."
+      },
+      {
+        "title": "Content Health Alerts",
+        "text": "Flags outdated, conflicting and missing articles, so your knowledge stays accurate over time."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Our AI Knowledge Base Works",
+    "steps": [
+      {
+        "title": "1. Connect",
+        "text": "Link your sources, such as SharePoint, Google Drive, Confluence, helpdesk articles, PDFs and internal databases. Permissions carry over from each source."
+      },
+      {
+        "title": "2. Index",
+        "text": "The platform reads and organises your content, then keeps it in sync as documents change. Duplicates and conflicting versions are flagged for your content owners."
+      },
+      {
+        "title": "3. Answer",
+        "text": "People ask questions through chat, search or the tools they already use. Each answer comes only from your approved content, with citations, and the system says plainly when it doesn't know."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From Knowledge-Based AI",
+    "intro": "Measure results against your current search time, ticket volume and onboarding speed. Typical results include:",
+    "items": [
+      "Less time spent searching for information",
+      "Fewer repeat questions for senior staff",
+      "Routine tickets kept away from support and IT",
+      "Faster onboarding for new hires",
+      "Consistent answers across teams and channels",
+      "A clear view of which topics lack documentation"
+    ]
+  },
+  "industries": {
+    "title": "Where AI Knowledge Base Fits Best",
+    "items": [
+      {
+        "title": "Customer Support Teams",
+        "text": "Support teams use it to give agents instant, accurate answers during live chats and calls, and to power self-service for customers. New agents get up to speed faster, and the quality of a resolution no longer depends on who picks up.",
+        "linkText": "Explore AI for Customer Support",
+        "href": "/products/customer-support-platform"
+      },
+      {
+        "title": "BFSI",
+        "text": "Banks, NBFCs and insurers use it to find answers across product guides, policy documents and compliance circulars. Relationship managers and operations staff get answers tied to the approved source, which cuts the risk of advice based on outdated rules.",
+        "linkText": "Explore AI for BFSI",
+        "href": "/industry/bfsi"
+      },
+      {
+        "title": "HR and IT Teams",
+        "text": "HR and IT teams use it as an internal helpdesk for leave policies, payroll, benefits, access requests and troubleshooting steps. Employees get an answer straight away, and the team saves its time for cases that need judgement.",
+        "linkText": "Explore AI for HR",
+        "href": "/products/hrms"
+      }
+    ]
+  },
+  "faq": {
+    "title": "AI Knowledge Base FAQs",
+    "items": [
+      {
+        "q": "What is AI Knowledge Base and what does it do?",
+        "a": "AI Knowledge Base is a knowledge-based AI platform that brings together your company's documents and answers questions from them in natural language. It draws only on content you approve and cites its sources. Unlike a standard search tool, it gives you an answer rather than a list of links."
+      },
+      {
+        "q": "What is a knowledge-based system in artificial intelligence?",
+        "a": "A knowledge-based system is an AI system that answers questions or solves problems by reasoning over a stored body of knowledge, rather than relying only on general patterns. Classic expert systems are an early example. AI Knowledge Base applies the same idea to your organisation's own documents, policies and FAQs."
+      },
+      {
+        "q": "What are knowledge-based agents in AI?",
+        "a": "A knowledge-based agent in AI keeps a store of facts about its world, reasons over them and uses the result to decide what to say or do. AI Knowledge Base can be that store for your AI agents and chatbots. It gives them approved facts to answer from, so they don't have to guess."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to document stores, wikis, helpdesks and databases through ready-made connectors and APIs, and it respects the access permissions already set there. You can show answers in chat, on your intranet or inside your support tools, without moving your content."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Support, HR, IT, compliance and operations teams in organisations with large amounts of internal or customer-facing information. It also suits teams building AI agents that need a reliable source of approved facts."
+      },
+      {
+        "q": "How is it different from AI Chat Platform and Custom AI Products?",
+        "a": "AI Knowledge Base is the layer that organises and serves your content. AI Chat Platform is the conversation channel that customers talk to, and many teams use the two together. Custom AI Products are built from scratch for needs a packaged product can't cover."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI Chat Platform",
+        "text": "Puts your knowledge base in front of customers on your website and WhatsApp.",
+        "href": "/products/ai-chat-platform"
+      },
+      {
+        "name": "AI Document Intelligence",
+        "text": "Turns scanned and unstructured files into searchable content for the knowledge base.",
+        "href": "/products/ai-document-intelligence"
+      },
+      {
+        "name": "Customer Support Platform",
+        "text": "Gives agents answers from the knowledge base inside every ticket.",
+        "href": "/products/customer-support-platform"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See AI Knowledge Base in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Quote"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
   "ai-voice-agent": aiVoiceAgent,
   "ai-chat-platform": aiChatPlatform,
+  "ai-knowledge-base": aiKnowledgeBase,
 };
 
 export default productContent;
