@@ -1148,6 +1148,153 @@ const hrms: ServiceContent = {
   }
 };
 
+const erp: ServiceContent = {
+  "slug": "erp",
+  "h1": "ERP Software That Runs Finance, Inventory, Production and Orders in One System",
+  "tagline": "Every team working from the same live numbers.",
+  "intro": "ERP is Webisdom's ERP software that connects finance, inventory, procurement, production, sales and reporting in one system. It's built for manufacturers, distributors and growing multi-location businesses that run on disconnected accounting tools, spreadsheets and manual reconciliations. Every team works from the same live data, and AI-powered forecasts and alerts point out problems before they turn into stock-outs or cash gaps.",
+  "badge": [
+    "AI-Powered",
+    "Enterprise-Ready",
+    "Modular"
+  ],
+  "primaryCta": "Request a Demo",
+  "secondaryCta": "Talk to Sales",
+  "approach": {
+    "title": "One ERP System Instead of Disconnected Spreadsheets",
+    "text": "When sales, stores and finance each keep their own numbers, the month-end close turns into days of matching spreadsheets. Stock counts disagree with the books, purchase orders get placed on outdated data, and nobody trusts the margin report. This ERP system keeps one record for every order, item and payment, so the figures agree across departments without anyone cross-checking them by hand."
+  },
+  "services": {
+    "title": "ERP Modules and Features",
+    "intro": "Four modules cover the path from purchase order to final invoice.",
+    "items": [
+      {
+        "title": "Finance and Accounting",
+        "text": "Posts invoices, payments and tax entries automatically from live transactions, which shortens the month-end close."
+      },
+      {
+        "title": "Inventory and Procurement",
+        "text": "Tracks stock by location and raises purchase orders at reorder levels, so shelves stay stocked without overbuying."
+      },
+      {
+        "title": "Production Planning",
+        "text": "Schedules work orders, materials and capacity together, so production plans reflect what's actually in stock."
+      },
+      {
+        "title": "AI Forecasting and Reports",
+        "text": "Predicts demand and flags cash-flow and stock risks, with dashboards that update as transactions happen."
+      }
+    ]
+  },
+  "process": {
+    "title": "How Our ERP Implementation Works",
+    "steps": [
+      {
+        "title": "1. Map",
+        "text": "We review your current processes, reporting needs, and tax and compliance rules, then agree which modules you need first. A phased plan means you don't have to switch everything at once."
+      },
+      {
+        "title": "2. Configure and Migrate",
+        "text": "We set up workflows, approvals and user roles, and move across your items, customers, vendors and opening balances. All data is checked against your existing books before go-live."
+      },
+      {
+        "title": "3. Go Live and Improve",
+        "text": "Teams work from one live system, with training and support through the first cycles. We then use the reports to fine-tune reorder levels, approvals and costing."
+      }
+    ]
+  },
+  "outcomes": {
+    "title": "Measurable Results From Your ERP",
+    "intro": "Compare results with your current close time, stock accuracy and order cycle. Typical results include:",
+    "items": [
+      "A shorter monthly financial close",
+      "More accurate stock counts across locations",
+      "Fewer stock-outs and less excess inventory",
+      "Faster turnaround from order to invoice",
+      "Live visibility of margins and costs",
+      "No duplicate data entry between departments"
+    ]
+  },
+  "industries": {
+    "title": "Where Our ERP Solution Fits Best",
+    "items": [
+      {
+        "title": "ERP for Manufacturing",
+        "text": "Manufacturers use it to link bills of materials, production schedules and purchasing, so materials arrive when work orders need them. Production cost is tracked per batch or product, which shows which lines are actually profitable.",
+        "linkText": "Explore AI for Manufacturing",
+        "href": "/industries"
+      },
+      {
+        "title": "Retail and Distribution",
+        "text": "Retail, FMCG and distribution teams manage stock across warehouses, stores and channels from one view. Replenishment follows sales, and invoicing, returns and dealer accounts stay in step with inventory.",
+        "linkText": "Explore AI for Retail",
+        "href": "/industry/retail"
+      },
+      {
+        "title": "Logistics",
+        "text": "Logistics firms track vendor bills, fleet and fuel costs, and customer billing against each shipment or contract. Margins by route or client become visible as you go, instead of surfacing at month-end.",
+        "linkText": "Explore AI for Logistics",
+        "href": "/industry/logistics"
+      }
+    ]
+  },
+  "faq": {
+    "title": "ERP Software FAQs",
+    "items": [
+      {
+        "q": "What is ERP and what does it do?",
+        "a": "ERP (enterprise resource planning) is software that runs a company's core operations in one system, including finance, inventory, procurement, production, sales and reporting. Webisdom's ERP solution adds AI-based forecasting and alerts, so teams can act on live data instead of month-old reports."
+      },
+      {
+        "q": "How do I choose the best ERP software for my business?",
+        "a": "Start with your own processes rather than a feature checklist. The best ERP software for one manufacturer can be a poor fit for a distributor, so look at how well a system handles your production, stock and compliance needs, and how it would be rolled out. That's why we begin with a scoped demo built around your own workflows."
+      },
+      {
+        "q": "How does it integrate with our existing systems?",
+        "a": "It connects to your CRM, HRMS, e-commerce platforms, banking and payment tools, and barcode or IoT devices through APIs and connectors. We move existing data across in phases, so you don't have to replace everything on day one."
+      },
+      {
+        "q": "Who is it built for?",
+        "a": "Finance, operations, supply chain and leadership teams at manufacturers, distributors and growing multi-site businesses that have outgrown spreadsheets or basic accounting software."
+      },
+      {
+        "q": "How is it different from Custom AI Products?",
+        "a": "ERP is a ready-to-deploy product that we configure to your processes, modules and compliance needs, so it goes live faster than a from-scratch build. Custom AI Products are built for needs that no packaged product covers. Many teams start with ERP and add custom AI modules later."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Products",
+    "items": [
+      {
+        "name": "AI CRM",
+        "text": "Passes won deals into ERP as orders, so sales and finance work from the same numbers.",
+        "href": "/products/ai-crm"
+      },
+      {
+        "name": "HRMS",
+        "text": "Sends payroll and headcount costs into the ERP finance module.",
+        "href": "/products/hrms"
+      },
+      {
+        "name": "Workflow Automation Platform",
+        "text": "Automates the approvals and handoffs around ERP, such as purchase and expense approvals.",
+        "href": "/products/workflow-automation-platform"
+      },
+      {
+        "name": "AI Document Intelligence",
+        "text": "Reads supplier invoices and delivery notes and posts the data into ERP automatically.",
+        "href": "/products/ai-document-intelligence"
+      }
+    ]
+  },
+  "cta": {
+    "title": "See ERP in Action",
+    "text": "We'll show you how it fits into the way your team already works.",
+    "button": "Request a Quote"
+  }
+};
+
 const productContent: Record<string, ServiceContent> = {
   "ai-document-intelligence": aiDocumentIntelligence,
   "ai-crm": aiCrm,
@@ -1157,6 +1304,7 @@ const productContent: Record<string, ServiceContent> = {
   "ocr-platform": ocrPlatform,
   "workflow-automation-platform": workflowAutomation,
   "hrms": hrms,
+  "erp": erp,
 };
 
 export default productContent;
